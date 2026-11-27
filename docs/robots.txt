@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hirokato-med.github.io/eiyo-igaku-pedia/sitemap.xml

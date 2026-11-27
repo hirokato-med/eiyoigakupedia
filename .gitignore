@@ -1,0 +1,5 @@
+# 公開するのはサイト本体（docs/）と README だけ。原稿・組み立て・版履歴は手元に置く
+/*
+!/docs/
+!/README.md
+!/.gitignore

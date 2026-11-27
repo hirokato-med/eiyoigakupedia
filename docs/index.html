@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>栄養医学ペディア｜医療者のための分子栄養医学メディア</title>
+<meta name="description" content="医療者のための分子栄養医学メディア。『分子栄養医学の教科書』の321項目をもとに、栄養素・検査値・病態ごとの知識を医師が監修して届けます。どの記事にも根拠の強さを4つの区分で示しています。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyo-igaku-pedia/">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="栄養医学ペディア｜医療者のための分子栄養医学メディア">
+<meta property="og:description" content="医療者のための分子栄養医学メディア。『分子栄養医学の教科書』の321項目をもとに、栄養素・検査値・病態ごとの知識を医師が監修して届けます。どの記事にも根拠の強さを4つの区分で示しています。"><meta property="og:url" content="https://hirokato-med.github.io/eiyo-igaku-pedia/"><meta property="og:image" content="https://hirokato-med.github.io/eiyo-igaku-pedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "栄養医学ペディア", "url": "https://hirokato-med.github.io/eiyo-igaku-pedia/", "description": "医療者のための分子栄養医学メディア。『分子栄養医学の教科書』の321項目をもとに、栄養素・検査値・病態ごとの知識を医師が監修して届けます。どの記事にも根拠の強さを4つの区分で示しています。", "inLanguage": "ja"}</script>
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="#top" data-jump="hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="#top" data-jump="find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main id="view-top">
+  <section class="hx3" id="hero">
+    <div class="wrap">
+      <div class="kv">
+        <img class="kv-img" src="assets/img/hero.jpg" alt="緑と水の未来の街に夕日が差す風景">
+        <div class="kv-in">
+          <p class="hx-en">NUTRITIONAL MEDICINE PEDIA</p>
+          <p class="hx-tag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></p>
+          <h1 class="hx-catch">その栄養の話、<br><span class="q">どこまで正しいか？</span></h1>
+          <p class="hx-lead">教科書321項目と論文1,685件にもとづいて書き、どの記事にも根拠の強さの区分をつけています。</p>
+          <div class="sbx">
+            <span class="sbx-tip">栄養・検査・不調の検索はここから</span>
+            <form class="sbx-f" id="kf" role="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <label for="kq" style="position:absolute;left:-9999px">検索</label>
+              <input id="kq" type="search" autocomplete="off" placeholder="フェリチン、HOMA-IR、副腎疲労 など">
+              <button type="submit">検索</button>
+            </form>
+            <div class="kw"><span>よく検索：</span><span id="kw"></span></div>
+            <div class="res" id="kres" hidden></div>
+          </div>
+        </div>
+      </div>
+      <div class="mosaic" id="mosaic"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="find">
+    <div class="wrap">
+      <div class="h2"><h2>知りたいことから探す</h2></div>
+      <div class="fx">
+        <div class="bodymap">
+          <div class="fx-h"><b>体の部位・不調から</b><span>気になるところを押してください</span></div>
+          <svg id="body" viewBox="0 0 470 440" role="img" aria-label="体の部位から探す図"></svg>
+        </div>
+        <div class="fx-r">
+          <div class="fx-h"><b>だれの栄養から</b><span>読まれている項目の例</span></div>
+          <div class="aud" id="who"></div>
+        </div>
+      </div>
+      <div class="fx-h" style="margin-top:30px"><b>栄養素から</b><span>教科書の章ごとの項目数</span></div>
+      <div class="nidx" id="nutr"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="h2"><h2>編集部のおすすめ特集</h2></div>
+      <div class="feat2">
+        <a class="sp g-micro" href="articles/vitamin-d.html">
+          <div class="sp-vis"><span class="sp-lb">特集</span><b class="sp-big">ビタミンD</b><span class="sp-en">VITAMIN D</span><span class="sp-num">98<small>%</small></span><span class="sp-cap">東京の健診受診者で30ng/mL未満</span></div>
+          <div class="sp-in"><h3>日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値</h3><p>判定指針の基準値、下がりやすい人、日光浴の時間の試算、保険で測れる条件まで。</p><span class="sp-meta">第8章 8-5</span></div>
+        </a>
+        <a class="sp g-gut" href="articles/gut-microbiota.html">
+          <div class="sp-vis"><span class="sp-lb">特集</span><b class="sp-big">腸と免疫</b><span class="sp-en">GUT &amp; IMMUNITY</span><span class="sp-num">0.2<small>kg</small></span><span class="sp-cap">腸内細菌の重さの推計</span></div>
+          <div class="sp-in"><h3>腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸</h3><p>腸内細菌の数と重さのいまの推計、日本人の菌叢の特徴、食事や抗菌薬でどう変わるか。</p><span class="sp-meta">第19章 19-1</span></div>
+        </a>
+        <a class="sp g-endo" href="articles/adrenal-fatigue.html">
+          <div class="sp-vis"><span class="sp-lb">特集</span><b class="sp-big">ホルモン</b><span class="sp-en">HORMONES</span><span class="sp-num">4<small>章</small></span><span class="sp-cap">副腎・甲状腺・女性・男性</span></div>
+          <div class="sp-in"><h3>「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</h3><p>「副腎疲労」という考え方の検証、唾液コルチゾールの限界、見逃してはいけない病気。</p><span class="sp-meta">第17章 17-1</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="h2"><h2>新着の記事を読む</h2></div>
+      <div class="cards" id="cards"></div>
+      
+    </div>
+  </section>
+
+  <section class="sec ev-band">
+    <div class="wrap">
+      <div class="h2"><h2>根拠の強さを4つに分けて書く</h2><a href="articles/vitamin-d.html">区分の付いた記事を読む ›</a></div>
+      <p class="sec-lead">栄養医学の情報は、確かめられたことと、臨床で言われてきただけのことが混ざりがちです。栄養医学ペディアでは、すべての記事で記述ごとに次の4つの区分をつけています。</p>
+      <div class="ev4g">
+        <div class="evc est"><span class="evn">01</span><b>確立した適応</b><p>ガイドラインや大規模試験で確かめられている</p><div class="ex"><small>例</small>25(OH)Dは30ng/mL以上で充足（日本の判定指針）</div></div>
+        <div class="evc pro"><span class="evn">02</span><b>ヒトで有望だが未確立</b><p>ヒトの研究はあるが、結論が出ていない</p><div class="ex"><small>例</small>TG/HDL比でインスリン抵抗性を拾う</div></div>
+        <div class="evc emp"><span class="evn">03</span><b>経験的な仮説</b><p>臨床で使われてきたが、確かめられていない</p><div class="ex"><small>例</small>25(OH)Dを40〜60ng/mLに保つ目標</div></div>
+        <div class="evc no"><span class="evn">04</span><b>本書として採用しない</b><p>根拠が乏しい、または害がありうる</p><div class="ex"><small>例</small>「副腎疲労」を病名として使う</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap two-col">
+      <div>
+        <div class="h2"><h2>検査値の読み方</h2></div>
+        <ul class="labs" id="labs"></ul>
+      </div>
+      <div>
+        <div class="h2"><h2>用語から引く</h2></div>
+        <div class="gl" id="gloss"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="h2"><h2>医療者からの質問</h2></div>
+      <div class="qa3">
+        <div class="qac g-micro"><div class="qq"><span>Q</span>ビタミンDの経過を追うとき、測る時期で気をつけることは？</div><div class="aa"><span>A</span><p>25(OH)Dは冬から春先に低く、夏から秋に高く出ます。前回と比べるときは、同じ季節の値どうしで比べます。</p><small>第8章 8-5「25(OH)Dで状態を読む」</small></div></div>
+        <div class="qac g-macro"><div class="qq"><span>Q</span>ω3（EPA・DHA）のサプリを多めに使うときの注意は？</div><div class="aa"><span>A</span><p>1日1gを超えると心房細動が1.49倍になったという解析があります。1gを超えて使う人では、動悸や脈の乱れを毎回聞きます。</p><small>第6章 6-5／第20章 20-4</small></div></div>
+        <div class="qac g-lab"><div class="qq"><span>Q</span>TG/HDL比の「3.0以上」は日本人にもそのまま使える？</div><div class="aa"><span>A</span><p>3.0は米国の過体重者で出された区切りです。日本人の研究ではmg/dLで計算して1.5〜2.2と低く、3.0未満でもインスリン抵抗性はありえます。</p><small>第6章 6-7「アポBとTG/HDL比の読み方」</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="h2"><h2>教科書の目次から読む</h2><a href="about.html">このサイトについて ›</a></div>
+      <div class="toc2">
+        <div><div class="tvol">基礎編<small>上巻 ・ 第1〜10章</small></div><ol class="tlist" id="toc1"></ol></div>
+        <div><div class="tvol">臨床編<small>下巻 ・ 第11〜29章</small></div><ol class="tlist" id="toc2"></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:8px">
+    <div class="wrap tri">
+      <div class="panel"><h3>よく読まれている記事</h3><ol class="rank" id="rank"></ol></div>
+      <div class="panel"><h3>監修医師</h3>
+        <div class="doc"><span class="av"><img src="assets/img/avatar.jpg" alt="加藤浩晃"></span><div><b>加藤浩晃 医師</b><p>医師、MBA。起業家・経営者、元厚生労働省医系技官。『分子栄養医学の教科書』（上・下、医学新社）著者。</p></div></div>
+      </div>
+      <div class="panel" id="books"><h3>書籍版</h3>
+        <div class="books"><img src="assets/img/cover-1.jpg" alt="上巻 基礎編の表紙"><img src="assets/img/cover-2.jpg" alt="下巻 臨床編の表紙"></div>
+        <p class="s">『分子栄養医学の教科書』上 基礎編・下 臨床編（各292ページ）。記事の根拠はこの本の項目と参考文献です。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec policy">
+    <div class="wrap">
+      <div class="h2"><h2>編集方針</h2></div>
+      <div class="pol4">
+        <div><b>教科書と論文にあたって書く</b><p>記事の数字は『分子栄養医学の教科書』の項目と、その参考文献にもとづきます。参考文献は記事の最後に載せます。</p></div>
+        <div><b>根拠の強さを示す</b><p>記述ごとに4つの区分をつけ、確かめられていないことは、そう書きます。</p></div>
+        <div><b>商品名を出さない</b><p>サプリメントや検査は一般名で書き、特定の商品をすすめません。</p></div>
+        <div><b>誤りは確かめて直す</b><p>誤りに気づいたら確かめて直し、更新日を残します。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:8px">
+    <div class="wrap">
+      <div class="h2"><h2>新着のお知らせ</h2></div>
+      <ul class="news">
+        <li class="g-base"><span class="d">【2026/11/27 UP】</span><b>栄養医学ペディアを公開しました</b></li>
+        <li class="g-micro"><span class="d">【2026/11/27 UP】</span><b><a href="articles/vitamin-d.html">日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値</a></b></li>
+        <li class="g-gut"><span class="d">【2026/11/27 UP】</span><b><a href="articles/gut-microbiota.html">腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸</a></b></li>
+        <li class="g-micro"><span class="d">【2026/11/27 UP】</span><b><a href="articles/ferritin.html">フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値</a></b></li>
+        <li class="g-endo"><span class="d">【2026/11/27 UP】</span><b><a href="articles/adrenal-fatigue.html">「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</a></b></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="index.html#find">だれの栄養から</a></li><li><a href="index.html#find">体の部位・不調から</a></li><li><a href="index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="about.html">このサイトについて</a></li><li><a href="about.html#evidence">根拠の4つの区分</a></li><li><a href="about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer>
+<script src="assets/items.js"></script>
+<script>
+ITEMS.forEach(i => { i.ct = i.ct.replace(/（GI-MAP・StoolOMX）/, ""); });   // 章名に入っている商品名はサイトでは出さない
+const GROUPS = ["base","cell","macro","micro","gut","lab","endo","neuro","skin"];
+const GNAME = {base:"考え方・外来",cell:"細胞とエネルギー",macro:"三大栄養素",micro:"ビタミン・ミネラル",gut:"腸・免疫",lab:"検査",endo:"代謝・ホルモン",neuro:"脳・神経",skin:"口・目・皮膚"};
+const CHG = {1:"base",2:"base",3:"cell",4:"cell",5:"macro",6:"macro",7:"macro",8:"micro",9:"micro",10:"gut",11:"lab",12:"lab",13:"lab",14:"lab",15:"lab",16:"endo",17:"endo",18:"endo",19:"gut",20:"gut",21:"neuro",22:"neuro",23:"endo",24:"endo",25:"neuro",26:"skin",27:"skin",28:"skin",29:"base"};
+const ART = [{"g": "micro", "sym": "D", "c1": "ビタミン・ミネラル ／ 第8章 8-5", "th": "98%が\n充足に届かない", "t": "日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値", "ev": ["est", "emp"], "href": "articles/vitamin-d.html"}, {"g": "gut", "sym": "菌", "c1": "腸・免疫 ／ 第19章 19-1", "th": "100兆個・2kg\nではなかった", "t": "腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸", "ev": ["est", "pro", "emp"], "href": "articles/gut-microbiota.html"}, {"g": "micro", "sym": "Fe", "c1": "ビタミン・ミネラル ／ 第9章 9-2", "th": "貧血でない\n鉄欠乏", "t": "フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値", "ev": ["est", "pro", "emp"], "href": "articles/ferritin.html"}, {"g": "endo", "sym": "副腎", "c1": "代謝・ホルモン ／ 第17章 17-1", "th": "「副腎疲労」は\n病気なの？", "t": "「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気", "ev": ["est", "no"], "href": "articles/adrenal-fatigue.html"}, {"g": "macro", "sym": "TG", "c1": "三大栄養素 ／ 第6章 6-7", "th": "高TG・低HDLは\nインスリン抵抗性？", "t": "中性脂肪が高くHDLが低いのはインスリン抵抗性のサイン？ アポBとTG/HDL比の読み方", "ev": ["est", "pro"], "href": "articles/tg-hdl-ratio.html"}, {"g": "gut", "sym": "炎", "c1": "腸・免疫 ／ 第20章 20-4", "th": "炎症が\n続く3つの理由", "t": "慢性炎症はなぜ続く？ 3つの理由と、生活からサプリまでの手当ての順番", "ev": ["pro", "emp", "no"], "href": "articles/chronic-inflammation.html"}, {"g": "endo", "sym": "DHEA", "c1": "代謝・ホルモン ／ 第25章 25-1", "th": "DHEA-Sが高いと\n長生き？", "t": "DHEAは「長寿ホルモン」？ 観察研究と、補充で長生きできるかを確かめた試験", "ev": ["pro", "emp", "est"], "href": "articles/dhea.html"}, {"g": "macro", "sym": "ω3", "c1": "三大栄養素 ／ 第6章 6-5", "th": "ω3で心血管病は\n減るのか？", "t": "ω3で心血管病は減る？ 大規模試験の結果と補充で増える心房細動", "ev": ["pro"], "href": "articles/omega-3.html"}, {"g": "gut", "sym": "腸", "c1": "腸・免疫 ／ 第19章 19-2", "th": "腸は本当に\n“漏れる”のか", "t": "腸のバリアは本当に“漏れる”のか？ 腸管透過性の研究でわかっている範囲", "ev": ["pro", "emp", "no"], "href": "articles/leaky-gut.html"}, {"g": "micro", "sym": "Zn", "c1": "ビタミン・ミネラル ／ 第9章 9-3", "th": "その低値は\n本当に欠乏？", "t": "亜鉛欠乏はどう見つける？ 血清亜鉛の読み方と、測るときの注意", "ev": ["est", "no"], "href": "articles/zinc.html"}];
+const ITEM2ART = {"25(OH)Dで状態を読む": "vitamin-d", "補い方と大規模試験": "vitamin-d", "腸内細菌叢と短鎖脂肪酸": "gut-microbiota", "フェリチン ― 貯蔵鉄の指標": "ferritin", "貧血でない鉄欠乏は治療の対象になる": "ferritin", "鉄を積極的に補うべき人": "ferritin", "「副腎疲労": "adrenal-fatigue", "見逃してはいけない病気": "adrenal-fatigue", "唾液コルチゾールと問診": "adrenal-fatigue", "インスリン抵抗性と脂質異常の三徴": "tg-hdl-ratio", "慢性炎症と自己免疫": "chronic-inflammation", "急性炎症が慢性になるしくみ": "chronic-inflammation", "自己免疫と慢性炎症の引き金を問診で拾う": "chronic-inflammation", "慢性炎症への手当ての順番とサプリ": "chronic-inflammation", "DHEA-Sと長寿・健康 ― 観察研究でわかったこと": "dhea", "DHEAを補う ― 試験の結果と使われる場面": "dhea", "DHEAを使うときの量・副作用・日本での扱い": "dhea", "油の選び方": "omega-3", "リーキーガットという考え方": "leaky-gut", "亜鉛欠乏を見つける": "zinc", "補い方 ― 量と銅とのバランス": "zinc", "亜鉛の働き": "zinc", "吸収と不足の原因": "zinc"};
+const EVL = {est:["ev-est","確立した適応"],pro:["ev-pro","ヒトで有望だが未確立"],emp:["ev-emp","経験的な仮説"],no:["ev-no","本書として採用しない"]};
+const RIB = [["micro","D","ビタミンD","25(OH)Dの読み方","ビタミンD"],["micro","Fe","鉄","フェリチンと鉄欠乏","鉄"],["gut","腸","腸内環境","リーキーガット・SIBO","腸"],["endo","H","ホルモン","副腎・甲状腺・性","ホルモン"],["macro","ω3","脂質","油の選び方","脂"],["neuro","脳","脳と神経","メチレーション","メチル"],["skin","肌","皮膚・髪","栄養と肌","皮膚"],["lab","検","検査","血液・便・有機酸","検査"]];
+const KW = [["ビタミンD","micro"],["フェリチン","micro"],["亜鉛","micro"],["ω3","macro"],["インスリン抵抗性","macro"],["副腎疲労","endo"],["DHEA","endo"]];
+const MOS = [["micro","Vitamin D","ビタミンD","ビタミンD"],["macro","Omega-3","ω3と<br>油の選び方","ω3"],["gut","Gut","腸内環境","腸"],["lab","Blood test","血液検査","血液"],null,["endo","Hormone","ホルモン","ホルモン"],["cell","Mitochondria","ミトコン<br>ドリア","ミトコンドリア"],["neuro","Methylation","メチレー<br>ション","メチル"],["skin","Skin & Hair","皮膚・髪","皮膚"]];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const count = n => ITEMS.filter(i => i.ch === n).length;
+const href = a => a.href || "#top";
+const ev = a => a.ev.map(e => `<span class="ev ${EVL[e][0]}">${EVL[e][1]}</span>`).join(" ");
+
+document.getElementById("topline").innerHTML = GROUPS.map(g => `<i class="g-${g}"></i>`).join("");
+document.getElementById("stripe").innerHTML = GROUPS.map(g => `<i class="g-${g}"></i>`).join("");
+document.getElementById("kw").innerHTML = KW.map(([w, g]) => `<a class="g-${g}" href="#top" data-q="${esc(w)}">${esc(w)}</a>`).join(" ");
+for (const id of ["lmark"]) document.getElementById(id).innerHTML = GROUPS.map(g => `<i class="g-${g}"></i>`).join("");
+document.getElementById("mosaic").innerHTML = MOS.map(m => m ? `<a class="mo g-${m[0]}" href="#top" data-q="${esc(m[3])}"><span>${esc(m[1])}</span><b>${m[2]}</b></a>` : `<div class="mo center"><div class="st"><small>ITEMS</small><strong>321<em>項目</em></strong></div><i class="hr"></i><div class="st"><small>REFERENCES</small><strong>1,685<em>件</em></strong></div></div>`).join("");
+document.getElementById("cards").innerHTML = ART.map(a => `<a class="card g-${a.g}" href="${href(a)}"><div class="th" data-sym="${esc(a.sym)}"><b>${esc(a.th).replace("\n", "<br>")}</b></div><div class="in"><div class="c1">${esc(a.c1)}</div><h3>${esc(a.t)}</h3><div class="ft"><span class="sup"><span class="av"><img src="assets/img/avatar.jpg" alt="加藤浩晃"></span>監修 加藤浩晃 医師</span>${ev(a)}</div></div></a>`).join("");
+const rk = [0, 3, 2, 6, 1].map(i => ART[i]).map(a => `<li><a href="${href(a)}">${esc(a.t)}</a></li>`).join("");
+document.getElementById("rank").innerHTML = rk;
+
+// 知りたいことから探す（v9）
+const AUD = [
+ ["skin","WOMEN","女性",i => i.ch === 23 && !/妊/.test(i.t),["一生でみる女性ホルモン ― 思春期から老年期まで","月経の不調と検査で読む","閉経後に体で起きること"]],
+ ["lab","MEN","男性",i => i.ch === 24,["一生でみるテストステロン","LOH症候群（加齢男性性腺機能低下症）","栄養素とテストステロン"]],
+ ["macro","PREGNANCY","妊活・妊娠",i => /妊/.test(i.t),["妊娠前からの栄養","不妊治療と栄養","ビタミンAの過剰 ― 妊娠と骨"]],
+ ["neuro","SENIORS","高齢者",i => i.ch === 25 || /サルコペニア/.test(i.t),["筋肉を守る ― サルコペニアと運動","修正できる危険因子と多因子介入","見逃してはいけない原因と診断の流れ"]]
+];
+document.getElementById("who").innerHTML = AUD.map(([g, en, ttl, f, ex], k) => `<a class="ac g-${g}" href="#top" data-aud="${k}"><div class="top"><span><span class="en">${en}</span><span class="ttl">${esc(ttl)}</span></span><span class="cnt"><b>${ITEMS.filter(f).length}</b>項目</span></div><ul>${ex.map(x => `<li>${esc(x)}</li>`).join("")}</ul><div class="go">${esc(ttl)}の項目をすべて見る →</div></a>`).join("");
+
+const SPOTS = [
+ ["neuro","脳・こころ",21,160,38,"L",30],["base","目",27,175,58,"R",42],["cell","口・歯",26,160,82,"L",92],
+ ["endo","甲状腺",18,160,110,"R",122],["micro","疲れ",17,145,162,"L",170],["macro","血糖・体重",16,184,214,"R",214],
+ ["gut","おなか・腸",19,158,252,"L",262],["skin","皮膚・髪",28,250,236,"R",306]];
+(function drawBody() {
+  const X = 75, W = 470;
+  const sil = `<g transform="translate(${X},0)"><circle class="sil" cx="160" cy="58" r="38"/><rect class="sil" x="147" y="92" width="26" height="22" rx="6"/>
+  <path class="sil" d="M118,110 Q160,100 202,110 L238,124 Q252,130 254,146 L262,250 Q263,262 252,264 Q242,265 240,252 L228,162 L222,162 L222,300 Q222,312 212,313 L206,313 L200,412 Q199,420 190,420 L180,420 Q172,420 172,412 L166,320 L154,320 L148,412 Q148,420 140,420 L130,420 Q121,420 120,412 L114,313 L108,313 Q98,312 98,300 L98,162 L92,162 L80,252 Q78,265 68,264 Q57,262 58,250 L66,146 Q68,130 82,124 Z"/></g>`;
+  const spots = SPOTS.map(([g, l, ch, cx, cy, side, ly]) => {
+    const x = cx + X, bw = 34 + l.length * 15.5 + String(count(ch)).length * 7, bh = 38;
+    const bx = side === "L" ? 6 : W - 6 - bw, edge = side === "L" ? bx + bw : bx, elb = side === "L" ? edge + 18 : edge - 18;
+    const tx = bx + 14;
+    return `<g class="spot g-${g}" data-ch="${ch}" tabindex="0" role="link" aria-label="${l}（${count(ch)}項目）">
+      <path class="ld" d="M${x},${cy} L${elb},${ly} L${edge},${ly}"/>
+      <circle class="halo" cx="${x}" cy="${cy}" r="12"/><circle class="dot" cx="${x}" cy="${cy}" r="6"/>
+      <rect class="lb" x="${bx}" y="${ly - bh / 2}" width="${bw}" height="${bh}" rx="12"/>
+      <text x="${tx}" y="${ly + 5}">${l}<tspan class="n" dx="6">${count(ch)}</tspan></text></g>`;
+  }).join("");
+  document.getElementById("body").innerHTML = sil + spots;
+})();
+
+const NUT = [["macro","CARBOHYDRATE","糖質",5],["macro","LIPIDS","脂質",6],["macro","PROTEIN","たんぱく質",7],["micro","VITAMINS","ビタミン",8],["micro","MINERALS","ミネラル",9],["gut","DIGESTION","消化と吸収",10],["cell","MITOCHONDRIA","ミトコンドリア",4],["cell","CELL","細胞と細胞膜",3]];
+document.getElementById("nutr").innerHTML = NUT.map(([g, en, l, ch]) => `<a class="g-${g}" href="#top" data-ch="${ch}"><span class="en">${en}</span><b>${esc(l)}</b><small><b>${count(ch)}</b>項目 ・ 第${ch}章</small></a>`).join("");
+
+// v15：検査値・用語・目次
+const LABS = [
+ ["micro","25(OH)Dで状態を読む",["25(OH)D"],8],
+ ["micro","フェリチン ― 貯蔵鉄の指標",["フェリチン"],9],
+ ["lab","血糖とインスリンの検査の組み合わせ",["血糖","インスリン"],11],
+ ["lab","脂質の検査の組み合わせ",["LDL-C","HDL-C","TG"],11],
+ ["lab","赤血球を読む ― Hb・MCV・MCH・RDW・網赤血球",["Hb","MCV","RDW"],11],
+ ["lab","肝臓の酵素 ― AST・ALT・γ-GTP・ALP・LD・コリンエステラーゼ",["AST","ALT","γ-GTP"],11],
+ ["endo","副腎の血液検査 ― コルチゾール・ACTH・DHEA-S",["コルチゾール","DHEA-S"],11],
+ ["skin","女性ホルモンの血液検査 ― E2・P4・LH・FSH・PRL・AMH",["E2","LH","FSH"],11]
+];
+const CHG2 = {1:"base",2:"base",3:"cell",4:"cell",5:"macro",6:"macro",7:"macro",8:"micro",9:"micro",10:"gut",11:"lab",12:"lab",13:"lab",14:"lab",15:"lab",16:"endo",17:"endo",18:"endo",19:"gut",20:"gut",21:"neuro",22:"neuro",23:"endo",24:"endo",25:"neuro",26:"skin",27:"skin",28:"skin",29:"base"};
+document.getElementById("labs").innerHTML = LABS.map(([g, t, tags, ch]) => {
+  const vd = t === "25(OH)Dで状態を読む";
+  return `<li class="g-${g}"><a href="${vd ? "articles/vitamin-d.html" : "#top"}" ${vd ? "" : `data-q="${esc(t.split(" ― ")[0])}"`}><i></i><span><b>${esc(t.split(" ― ")[0])}</b><span class="tg">${tags.map(x => `<span>${esc(x)}</span>`).join("")}</span></span><span class="ch">第${ch}章</span></a></li>`;
+}).join("");
+const GLOSS = [
+ ["ア行",["アポB","亜鉛","遺伝子","インスリン抵抗性","エクオール","エストロゲン","オートファジー"]],
+ ["カ行",["活性酸素","カルニチン","ケトン","甲状腺","コラーゲン","コルチゾール"]],
+ ["サ行",["サルコペニア","セレン"]],
+ ["タ行",["短鎖脂肪酸","低FODMAP","テストステロン","鉄","糖化"]],
+ ["ナ〜ハ行",["ナイアシン","認知症","ビオチン","ビタミンD","ビタミンK","フェリチン","プロバイオティクス","ヘプシジン"]],
+ ["マ〜ワ行",["マグネシウム","ミトコンドリア","メチレーション","毛髪","有機酸","葉酸","ヨウ素","リーキーガット"]],
+ ["英数",["AGEs","ATP","B12","DHEA","NAD","PCOS","PQQ","SIBO","ω3"]]
+];
+document.getElementById("gloss").innerHTML = GLOSS.map(([k, ws]) => `<div class="row"><span class="k">${k}</span><span class="w">${ws.map(w => `<a href="#top" data-q="${esc(w)}">${esc(w)}</a>`).join("")}</span></div>`).join("");
+const CHN = {};
+ITEMS.forEach(i => { if (!CHN[i.ch]) CHN[i.ch] = i.ct; });
+const tocRow = n => `<li class="g-${CHG2[n]}"><a href="#top" data-ch="${n}"><span class="n">${n}</span><span>${esc(CHN[n] || "")}</span><span class="c">${count(n)}項目</span></a></li>`;
+document.getElementById("toc1").innerHTML = Array.from({length: 10}, (_, k) => tocRow(k + 1)).join("");
+document.getElementById("toc2").innerHTML = Array.from({length: 19}, (_, k) => tocRow(k + 11)).join("");
+
+// 検索（教科書の321項目）
+const kq = document.getElementById("kq"), kres = document.getElementById("kres");
+const secName = s => s.replace(/^(\d+-\d+)/, "$1 ");
+function hi(t, w) { if (!w) return esc(t); const i = t.indexOf(w); return i < 0 ? esc(t) : esc(t.slice(0, i)) + "<mark>" + esc(w) + "</mark>" + esc(t.slice(i + w.length)); }
+function show(list, w, label) {
+  kres.hidden = false;
+  if (!list.length) { kres.innerHTML = `<div class="empty">「${esc(label)}」に当たる項目はありません。別の言葉で探してください。</div>`; return; }
+  kres.innerHTML = "<ul>" + list.slice(0, 30).map(i => {
+    const vd = ITEM2ART[i.t];
+    const t = vd ? `<a href="articles/${vd}.html">${hi(i.t, w)}</a>` : hi(i.t, w);
+    return `<li class="g-${CHG[i.ch] || "base"}"><i></i>${t}<span class="m">第${i.ch}章 ${esc(i.ct)} ／ ${esc(secName(i.s))}${vd ? " ・ 記事を読めます" : ""}</span></li>`;
+  }).join("") + "</ul>" + (list.length > 30 ? `<div class="empty">ほか${list.length - 30}件</div>` : "");
+}
+function search(w) { w = (w || "").trim(); if (!w) { kres.hidden = true; return; } show(ITEMS.filter(i => (i.t + i.s + i.ct).includes(w)), w, w); }
+kq.addEventListener("input", () => search(kq.value));
+document.getElementById("kf").addEventListener("submit", e => { e.preventDefault(); search(kq.value); });
+
+
+// 右の9枚の高さを、左の「よく検索」の下端にそろえる
+function fitMosaic() {
+  const m = document.getElementById("mosaic"), l = document.querySelector(".hx-l"), k = document.querySelector(".hx-l .kw");
+  if (!m || !l || !k) return;
+  if (innerWidth <= 1000) { m.style.width = ""; return; }
+  m.style.width = Math.round(k.getBoundingClientRect().bottom - l.getBoundingClientRect().top) + "px";
+}
+
+document.addEventListener("click", e => {
+  const au = e.target.closest("[data-aud]"); if (au) { e.preventDefault(); kq.value = ""; show(ITEMS.filter(AUD[+au.dataset.aud][3]), "", ""); document.getElementById("hero").scrollIntoView({behavior: "smooth"}); return; }
+  const a = e.target.closest("[data-q],[data-jump],[data-ch]"); if (!a) return;
+  e.preventDefault();
+  setTimeout(() => {
+    const goHero = () => document.getElementById("hero").scrollIntoView({behavior: "smooth"});
+    if (a.dataset.q) { kq.value = a.dataset.q; search(a.dataset.q); goHero(); }
+    else if (a.dataset.ch) { const n = +a.dataset.ch; kq.value = ""; show(ITEMS.filter(i => i.ch === n), "", ""); goHero(); }
+    else document.getElementById(a.dataset.jump).scrollIntoView({behavior: "smooth"});
+  }, 30);
+});
+</script>
+</body></html>
