@@ -480,7 +480,7 @@ figcaption{font-size:12.5px;color:var(--sub);margin-top:8px}
 /* 検索の吹き出しと枠も黒から青へ（11/27） */
 .sbx-tip{background:var(--blue)} .sbx-tip::after{border-top-color:var(--blue)} .sbx-f{border-color:var(--blue)}
 h1.hx-catch span.q{position:relative;z-index:0;background:linear-gradient(90deg,#1F9AA6,#3E86DA,#5B67D3)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent}
-.lname em{background:linear-gradient(90deg,#1F9AA6,#3E86DA,#5B67D3);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.lname em{color:inherit}
 h1.hx-catch span.q::before{content:'';position:absolute;left:0;right:0;bottom:.02em;height:.36em;background:#F8D9C2;z-index:-1}
 
 /* ===== 公開版の追加 ===== */
