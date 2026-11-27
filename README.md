@@ -2,6 +2,6 @@
 
 医療者のための分子栄養医学メディア。『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、記事ごとに根拠の強さを4つの区分で示しています。
 
-サイト：https://hirokato-med.github.io/eiyo-igaku-pedia/
+サイト：https://hirokato-med.github.io/eiyoigakupedia/
 
 このリポジトリには公開用のファイル（docs/）だけを置いています。記事・図・写真の転載はご遠慮ください。
