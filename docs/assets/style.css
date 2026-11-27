@@ -1,6 +1,6 @@
 /* レイアウト：キャッチと吹き出し検索→「人・体の部位・栄養素」から探す入口→特集→記事カード→ランキングと監修医→お知らせ。色は章のまとまりごとの9色 */
 :root{
-  --blue:#2C5A9C; --blue-d:#22467A; --blue-s:#EAF0F8;
+  --blue:#4A6FD0; --blue-d:#3A5BB8; --blue-s:#EDF2FD;
   --c-base:#5677D0; --c-base-t:#3A57AE; --c-cell-t:#277A4D; --c-macro-t:#B65424; --c-micro-t:#966608; --c-gut-t:#187C84; --c-lab-t:#2F74C4; --c-endo-t:#C9446F; --c-neuro-t:#7458C4; --c-skin-t:#B84D73; --c-base-s:#EDF2FD; --c-cell:#52BA83; --c-cell-s:#E8F8EF; --c-macro:#FA9663; --c-macro-s:#FFF2EA;
   --c-micro:#F0B840; --c-micro-s:#FFF7E0; --c-gut:#36BDC6; --c-gut-s:#E3F8F9; --c-lab:#62A2EC; --c-lab-s:#EBF4FE;
   --c-endo:#EE7399; --c-endo-s:#FDECF2; --c-neuro:#A08AE6; --c-neuro-s:#F3F0FD; --c-skin:#F294B4; --c-skin-s:#FEF0F5;
@@ -477,6 +477,9 @@ figcaption{font-size:12.5px;color:var(--sub);margin-top:8px}
   .kv .hx-catch{font-size:29px}
   #mosaic.mosaic{grid-template-columns:repeat(2,1fr)}
 }
+/* 検索の吹き出しと枠も黒から青へ（11/27） */
+.sbx-tip{background:var(--blue)} .sbx-tip::after{border-top-color:var(--blue)} .sbx-f{border-color:var(--blue)}
+
 /* ===== 公開版の追加 ===== */
 .page-art{padding-top:6px}
 .srcline{margin:18px 0 0;font-size:12.5px;color:var(--sub);padding:10px 14px;border-radius:10px;background:var(--bg-2)}
