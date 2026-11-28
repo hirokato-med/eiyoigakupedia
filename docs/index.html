@@ -88,9 +88,9 @@
 
   <section class="sec">
     <div class="wrap">
-      <div class="h2"><h2>新着の記事を読む</h2></div>
+      <div class="h2"><h2>新着の記事を読む</h2><a href="articles/index.html">記事一覧へ（30本） ›</a></div>
       <div class="cards" id="cards"></div>
-      
+      <a class="more" href="articles/index.html">すべての記事を見る（30本）</a>
     </div>
   </section>
 
@@ -171,10 +171,10 @@
       <div class="h2"><h2>新着のお知らせ</h2></div>
       <ul class="news">
         <li class="g-base"><span class="d">【2026/11/27 UP】</span><b>栄養医学ペディアを公開しました</b></li>
-        <li class="g-micro"><span class="d">【2026/11/27 UP】</span><b><a href="articles/vitamin-d.html">日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値</a></b></li>
-        <li class="g-gut"><span class="d">【2026/11/27 UP】</span><b><a href="articles/gut-microbiota.html">腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸</a></b></li>
-        <li class="g-micro"><span class="d">【2026/11/27 UP】</span><b><a href="articles/ferritin.html">フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値</a></b></li>
-        <li class="g-endo"><span class="d">【2026/11/27 UP】</span><b><a href="articles/adrenal-fatigue.html">「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</a></b></li>
+        <li class="g-lab"><span class="d">【2026/11/28 UP】</span><b><a href="articles/albumin.html">アルブミンが低いのは栄養不足？ A/G比の読み方と、溶血・脱水・炎症を除く順番</a></b></li>
+        <li class="g-neuro"><span class="d">【2026/11/28 UP】</span><b><a href="articles/dementia-risk.html">もの忘れで見逃してはいけない原因は？ 受診の目安と修正できる危険因子</a></b></li>
+        <li class="g-neuro"><span class="d">【2026/11/28 UP】</span><b><a href="articles/depression-nutrition.html">うつ・不安に栄養を重ねる前に確かめること ― EPA・ビタミンD・サプリの注意</a></b></li>
+        <li class="g-skin"><span class="d">【2026/11/28 UP】</span><b><a href="articles/eye-nutrition.html">目のサプリは誰に勧める？ 加齢黄斑変性のAREDS2とドライアイのω3</a></b></li>
       </ul>
     </div>
   </section>
@@ -196,8 +196,8 @@ ITEMS.forEach(i => { i.ct = i.ct.replace(/（GI-MAP・StoolOMX）/, ""); });   /
 const GROUPS = ["base","cell","macro","micro","gut","lab","endo","neuro","skin"];
 const GNAME = {base:"考え方・外来",cell:"細胞とエネルギー",macro:"三大栄養素",micro:"ビタミン・ミネラル",gut:"腸・免疫",lab:"検査",endo:"代謝・ホルモン",neuro:"脳・神経",skin:"口・目・皮膚"};
 const CHG = {1:"base",2:"base",3:"cell",4:"cell",5:"macro",6:"macro",7:"macro",8:"micro",9:"micro",10:"gut",11:"lab",12:"lab",13:"lab",14:"lab",15:"lab",16:"endo",17:"endo",18:"endo",19:"gut",20:"gut",21:"neuro",22:"neuro",23:"endo",24:"endo",25:"neuro",26:"skin",27:"skin",28:"skin",29:"base"};
-const ART = [{"g": "micro", "sym": "D", "c1": "ビタミン・ミネラル ／ 第8章 8-5", "th": "98%が\n充足に届かない", "t": "日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値", "ev": ["est", "emp"], "href": "articles/vitamin-d.html"}, {"g": "gut", "sym": "菌", "c1": "腸・免疫 ／ 第19章 19-1", "th": "100兆個・2kg\nではなかった", "t": "腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸", "ev": ["est", "pro", "emp"], "href": "articles/gut-microbiota.html"}, {"g": "micro", "sym": "Fe", "c1": "ビタミン・ミネラル ／ 第9章 9-2", "th": "貧血でない\n鉄欠乏", "t": "フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値", "ev": ["est", "pro", "emp"], "href": "articles/ferritin.html"}, {"g": "endo", "sym": "副腎", "c1": "代謝・ホルモン ／ 第17章 17-1", "th": "「副腎疲労」は\n病気なの？", "t": "「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気", "ev": ["est", "no"], "href": "articles/adrenal-fatigue.html"}, {"g": "macro", "sym": "TG", "c1": "三大栄養素 ／ 第6章 6-7", "th": "高TG・低HDLは\nインスリン抵抗性？", "t": "中性脂肪が高くHDLが低いのはインスリン抵抗性のサイン？ アポBとTG/HDL比の読み方", "ev": ["est", "pro"], "href": "articles/tg-hdl-ratio.html"}, {"g": "gut", "sym": "炎", "c1": "腸・免疫 ／ 第20章 20-4", "th": "炎症が\n続く3つの理由", "t": "慢性炎症はなぜ続く？ 3つの理由と、生活からサプリまでの手当ての順番", "ev": ["pro", "emp", "no"], "href": "articles/chronic-inflammation.html"}, {"g": "endo", "sym": "DHEA", "c1": "代謝・ホルモン ／ 第25章 25-1", "th": "DHEA-Sが高いと\n長生き？", "t": "DHEAは「長寿ホルモン」？ 観察研究と、補充で長生きできるかを確かめた試験", "ev": ["pro", "emp", "est"], "href": "articles/dhea.html"}, {"g": "macro", "sym": "ω3", "c1": "三大栄養素 ／ 第6章 6-5", "th": "ω3で心血管病は\n減るのか？", "t": "ω3で心血管病は減る？ 大規模試験の結果と補充で増える心房細動", "ev": ["pro"], "href": "articles/omega-3.html"}, {"g": "gut", "sym": "腸", "c1": "腸・免疫 ／ 第19章 19-2", "th": "腸は本当に\n“漏れる”のか", "t": "腸のバリアは本当に“漏れる”のか？ 腸管透過性の研究でわかっている範囲", "ev": ["pro", "emp", "no"], "href": "articles/leaky-gut.html"}, {"g": "micro", "sym": "Zn", "c1": "ビタミン・ミネラル ／ 第9章 9-3", "th": "その低値は\n本当に欠乏？", "t": "亜鉛欠乏はどう見つける？ 血清亜鉛の読み方と、測るときの注意", "ev": ["est", "no"], "href": "articles/zinc.html"}];
-const ITEM2ART = {"25(OH)Dで状態を読む": "vitamin-d", "補い方と大規模試験": "vitamin-d", "腸内細菌叢と短鎖脂肪酸": "gut-microbiota", "フェリチン ― 貯蔵鉄の指標": "ferritin", "貧血でない鉄欠乏は治療の対象になる": "ferritin", "鉄を積極的に補うべき人": "ferritin", "「副腎疲労": "adrenal-fatigue", "見逃してはいけない病気": "adrenal-fatigue", "唾液コルチゾールと問診": "adrenal-fatigue", "インスリン抵抗性と脂質異常の三徴": "tg-hdl-ratio", "慢性炎症と自己免疫": "chronic-inflammation", "急性炎症が慢性になるしくみ": "chronic-inflammation", "自己免疫と慢性炎症の引き金を問診で拾う": "chronic-inflammation", "慢性炎症への手当ての順番とサプリ": "chronic-inflammation", "DHEA-Sと長寿・健康 ― 観察研究でわかったこと": "dhea", "DHEAを補う ― 試験の結果と使われる場面": "dhea", "DHEAを使うときの量・副作用・日本での扱い": "dhea", "油の選び方": "omega-3", "リーキーガットという考え方": "leaky-gut", "亜鉛欠乏を見つける": "zinc", "補い方 ― 量と銅とのバランス": "zinc", "亜鉛の働き": "zinc", "吸収と不足の原因": "zinc"};
+const ART = [{"g": "lab", "sym": "Alb", "c1": "検査 ／ 第7章 7-5", "th": "低アルブミン＝\n栄養不足？", "t": "アルブミンが低いのは栄養不足？ A/G比の読み方と、溶血・脱水・炎症を除く順番", "ev": ["est", "emp"], "href": "articles/albumin.html"}, {"g": "neuro", "sym": "脳", "c1": "脳・神経 ／ 第25章 25-1", "th": "戻る原因を\n見逃さない", "t": "もの忘れで見逃してはいけない原因は？ 受診の目安と修正できる危険因子", "ev": ["est", "pro"], "href": "articles/dementia-risk.html"}, {"g": "neuro", "sym": "心", "c1": "脳・神経 ／ 第21章 21-3", "th": "栄養は\n治療に重ねる", "t": "うつ・不安に栄養を重ねる前に確かめること ― EPA・ビタミンD・サプリの注意", "ev": ["pro", "no"], "href": "articles/depression-nutrition.html"}, {"g": "skin", "sym": "目", "c1": "口・目・皮膚 ／ 第27章 27-2", "th": "AREDS2は\n対象を選ぶ", "t": "目のサプリは誰に勧める？ 加齢黄斑変性のAREDS2とドライアイのω3", "ev": ["est", "emp", "no"], "href": "articles/eye-nutrition.html"}, {"g": "endo", "sym": "E2", "c1": "代謝・ホルモン ／ 第23章 23-1", "th": "閉経の前後で\n骨とLDLが動く", "t": "閉経の前後で骨とLDLはどう変わる？ 女性ホルモンの一生と閉経後の体", "ev": ["est", "no"], "href": "articles/female-hormones.html"}, {"g": "micro", "sym": "B12", "c1": "ビタミン・ミネラル ／ 第8章 8-2", "th": "しびれが\n貧血より先に", "t": "MCVが正常でもB12不足はある？ 葉酸とB12の回路と検査の進め方", "ev": ["est", "pro", "emp"], "href": "articles/folate-b12.html"}, {"g": "skin", "sym": "髪", "c1": "口・目・皮膚 ／ 第28章 28-3", "th": "抜け毛は\n原因を先に", "t": "抜け毛の相談で何を確かめる？ 休止期脱毛と鉄・ビオチンの根拠", "ev": ["est", "pro", "emp"], "href": "articles/hair-loss.html"}, {"g": "endo", "sym": "糖", "c1": "代謝・ホルモン ／ 第16章 16-1", "th": "その不調は\n本当に低血糖？", "t": "「低血糖症」と一般の医学の低血糖は何が違う？ 受診の目安と補食", "ev": ["est", "emp"], "href": "articles/hypoglycemia.html"}, {"g": "lab", "sym": "IR", "c1": "検査 ／ 第11章 11-4", "th": "HbA1cが低い\n＝低血糖？", "t": "HbA1c・GA・1,5-AGはどう使い分ける？ 値が動く条件とインスリンの読み方", "ev": ["est", "emp"], "href": "articles/insulin-tests.html"}, {"g": "lab", "sym": "ALT", "c1": "検査 ／ 第11章 11-2", "th": "ASTだけ高い\nときは？", "t": "AST・ALT・γ-GTPはどう読む？ 酵素ごとの由来とFIB-4、分子栄養医学の目安", "ev": ["est", "emp"], "href": "articles/liver-enzymes.html"}, {"g": "micro", "sym": "Mg", "c1": "ビタミン・ミネラル ／ 第9章 9-4", "th": "血清Mgは\n遅れて下がる", "t": "血清Mgが基準内なら足りている？ Mg不足の原因と見つけ方、補い方", "ev": ["est", "pro", "emp"], "href": "articles/magnesium.html"}, {"g": "neuro", "sym": "Me", "c1": "脳・神経 ／ 第22章 22-1", "th": "メチル化は\n一つの検査で測れない", "t": "「メチル化が足りない」は検査でわかる？ 一炭素代謝とホモシステインの読み方", "ev": ["est", "emp", "no"], "href": "articles/methylation.html"}, {"g": "cell", "sym": "ATP", "c1": "細胞とエネルギー ／ 第4章 4-1", "th": "抗酸化は\n多いほどよい？", "t": "ミトコンドリアの働きはなぜ落ちる？ 6つの要因と栄養素・抗酸化サプリ", "ev": ["est", "emp"], "href": "articles/mitochondria.html"}, {"g": "skin", "sym": "歯", "c1": "口・目・皮膚 ／ 第26章 26-1", "th": "口から\n全身を見る", "t": "歯周病と全身の病気 ― 糖尿病・誤嚥性肺炎・オーラルフレイルの根拠", "ev": ["pro", "no"], "href": "articles/oral-health.html"}, {"g": "endo", "sym": "妊", "c1": "代謝・ホルモン ／ 第23章 23-3", "th": "葉酸は摂る\nビタミンAは数える", "t": "妊娠を考える人は何を摂り、何を避ける？ 葉酸の量とビタミンAの上限", "ev": ["est", "emp", "no"], "href": "articles/preconception.html"}, {"g": "lab", "sym": "Hb", "c1": "検査 ／ 第11章 11-3", "th": "MCVが正常でも\n不足は隠れうる", "t": "Hb・MCV・RDW・網赤血球で貧血をどう読む？ 基準範囲と分子栄養医学の目安", "ev": ["est", "emp", "no"], "href": "articles/red-blood-cells.html"}, {"g": "macro", "sym": "筋", "c1": "三大栄養素 ／ 第7章 7-4", "th": "1食20〜30gを\n三食に", "t": "筋肉を守るたんぱく質は1日・1食にどれだけ？ サルコペニアの判定と三食への配分", "ev": ["est", "pro"], "href": "articles/sarcopenia.html"}, {"g": "endo", "sym": "T", "c1": "代謝・ホルモン ／ 第24章 24-1", "th": "低値でも\nLOHとは限らない", "t": "男性ホルモンは年齢でどう下がる？ LOH症候群の見分け方と栄養素の根拠", "ev": ["est", "pro", "emp"], "href": "articles/testosterone.html"}, {"g": "endo", "sym": "甲", "c1": "代謝・ホルモン ／ 第18章 18-2", "th": "TSHが少し高い\nと言われたら", "t": "TSHが少し高いと言われたら？ 潜在性甲状腺機能低下症の読み方と栄養", "ev": ["est", "no"], "href": "articles/thyroid.html"}, {"g": "micro", "sym": "C", "c1": "ビタミン・ミネラル ／ 第8章 8-3", "th": "飲む量には\n天井がある", "t": "ビタミンCはどれだけ摂れば足りる？ 吸収の飽和と高濃度点滴の危険", "ev": ["est", "emp", "no"], "href": "articles/vitamin-c.html"}, {"g": "micro", "sym": "D", "c1": "ビタミン・ミネラル ／ 第8章 8-5", "th": "98%が\n充足に届かない", "t": "日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値", "ev": ["est", "emp"], "href": "articles/vitamin-d.html"}, {"g": "gut", "sym": "菌", "c1": "腸・免疫 ／ 第19章 19-1", "th": "100兆個・2kg\nではなかった", "t": "腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸", "ev": ["est", "pro", "emp"], "href": "articles/gut-microbiota.html"}, {"g": "micro", "sym": "Fe", "c1": "ビタミン・ミネラル ／ 第9章 9-2", "th": "貧血でない\n鉄欠乏", "t": "フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値", "ev": ["est", "pro", "emp"], "href": "articles/ferritin.html"}, {"g": "endo", "sym": "副腎", "c1": "代謝・ホルモン ／ 第17章 17-1", "th": "「副腎疲労」は\n病気なの？", "t": "「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気", "ev": ["est", "no"], "href": "articles/adrenal-fatigue.html"}, {"g": "macro", "sym": "TG", "c1": "三大栄養素 ／ 第6章 6-7", "th": "高TG・低HDLは\nインスリン抵抗性？", "t": "中性脂肪が高くHDLが低いのはインスリン抵抗性のサイン？ アポBとTG/HDL比の読み方", "ev": ["est", "pro"], "href": "articles/tg-hdl-ratio.html"}, {"g": "gut", "sym": "炎", "c1": "腸・免疫 ／ 第20章 20-4", "th": "炎症が\n続く3つの理由", "t": "慢性炎症はなぜ続く？ 3つの理由と、生活からサプリまでの手当ての順番", "ev": ["pro", "emp", "no"], "href": "articles/chronic-inflammation.html"}, {"g": "endo", "sym": "DHEA", "c1": "代謝・ホルモン ／ 第17章 17-4", "th": "DHEA-Sが高いと\n長生き？", "t": "DHEAは「長寿ホルモン」？ 観察研究と、補充で長生きできるかを確かめた試験", "ev": ["pro", "emp", "est"], "href": "articles/dhea.html"}, {"g": "macro", "sym": "ω3", "c1": "三大栄養素 ／ 第6章 6-5", "th": "ω3で心血管病は\n減るのか？", "t": "ω3で心血管病は減る？ 大規模試験の結果と補充で増える心房細動", "ev": ["pro"], "href": "articles/omega-3.html"}, {"g": "gut", "sym": "腸", "c1": "腸・免疫 ／ 第19章 19-2", "th": "腸は本当に\n“漏れる”のか", "t": "腸のバリアは本当に“漏れる”のか？ 腸管透過性の研究でわかっている範囲", "ev": ["pro", "emp", "no"], "href": "articles/leaky-gut.html"}, {"g": "micro", "sym": "Zn", "c1": "ビタミン・ミネラル ／ 第9章 9-3", "th": "その低値は\n本当に欠乏？", "t": "亜鉛欠乏はどう見つける？ 血清亜鉛の読み方と、測るときの注意", "ev": ["est", "no"], "href": "articles/zinc.html"}];
+const ITEM2ART = {"総たんぱく・アルブミン・A/G比": "albumin", "読む順番 ― 溶血・脱水・炎症を先に除く": "albumin", "見逃してはいけない原因と診断の流れ": "dementia-risk", "修正できる危険因子と多因子介入": "dementia-risk", "神経伝達物質の合成と補酵素": "depression-nutrition", "うつ・不安と栄養": "depression-nutrition", "加齢黄斑変性とAREDS・AREDS2": "eye-nutrition", "ドライアイとω3": "eye-nutrition", "一生でみる女性ホルモン ― 思春期から老年期まで": "female-hormones", "PCOSと更年期": "female-hormones", "閉経後に体で起きること": "female-hormones", "葉酸とビタミンB12 ― メチル基の回路": "folate-b12", "ビタミンB12の不足を見逃さない": "folate-b12", "栄養欠乏の皮膚・髪のサイン": "hair-loss", "脱毛と栄養": "hair-loss", "分子栄養医学の「低血糖症」と一般の医学の低血糖": "hypoglycemia", "問診と血液検査の目安": "hypoglycemia", "食べ方と補食": "hypoglycemia", "血糖とインスリンの検査の組み合わせ": "insulin-tests", "肝臓の酵素 ― AST・ALT・γ-GTP・ALP・LD・コリンエステラーゼ": "liver-enzymes", "マグネシウムの働き": "magnesium", "不足の原因と見つけ方": "magnesium", "マグネシウムの補い方": "magnesium", "一炭素代謝の全体像": "methylation", "メチル基の使い道": "methylation", "検査で読む": "methylation", "細胞の発電所": "mitochondria", "ミトコンドリアを傷める6つの要因": "mitochondria", "栄養素で動かす": "mitochondria", "歯周病と全身の病気": "oral-health", "口腔ケアと誤嚥性肺炎・オーラルフレイル": "oral-health", "ビタミンAの過剰 ― 妊娠と骨": "preconception", "妊娠前からの栄養": "preconception", "赤血球を読む ― Hb・MCV・MCH・RDW・網赤血球": "red-blood-cells", "必要量 ― 国の基準と、より多めの見積もり": "sarcopenia", "1食あたりの量と、三食への配分": "sarcopenia", "筋肉を守る ― サルコペニアと運動": "sarcopenia", "一生でみるテストステロン": "testosterone", "LOH症候群（加齢男性性腺機能低下症）": "testosterone", "栄養素とテストステロン": "testosterone", "テストステロン補充療法を考えるとき": "testosterone", "検査の読み方と潜在性甲状腺機能低下症": "thyroid", "エネルギー不足から見る甲状腺": "thyroid", "栄養と食事": "thyroid", "甲状腺ホルモン薬と付き合う": "thyroid", "ビタミンCの働き": "vitamin-c", "どれだけ摂るか ― 吸収の飽和と血中濃度": "vitamin-c", "高濃度ビタミンC点滴": "vitamin-c", "25(OH)Dで状態を読む": "vitamin-d", "補い方と大規模試験": "vitamin-d", "腸内細菌叢と短鎖脂肪酸": "gut-microbiota", "フェリチン ― 貯蔵鉄の指標": "ferritin", "貧血でない鉄欠乏は治療の対象になる": "ferritin", "鉄を積極的に補うべき人": "ferritin", "「副腎疲労」という考え方の検証": "adrenal-fatigue", "見逃してはいけない病気": "adrenal-fatigue", "唾液コルチゾールと問診": "adrenal-fatigue", "インスリン抵抗性から脂質異常へ": "tg-hdl-ratio", "アポBとTG/HDL比の読み方": "tg-hdl-ratio", "急性炎症が慢性になるしくみ": "chronic-inflammation", "慢性炎症への手当ての順番とサプリ": "chronic-inflammation", "DHEA-Sと長寿・健康 ― 観察研究でわかったこと": "dhea", "DHEAを使うときの量・副作用・日本での扱い": "dhea", "ω3と心臓・血管": "omega-3", "リーキーガットという考え方": "leaky-gut", "亜鉛の働き": "zinc", "吸収と不足の原因": "zinc", "亜鉛欠乏を見つける": "zinc", "補い方 ― 量と銅とのバランス": "zinc"};
 const EVL = {est:["ev-est","確立した適応"],pro:["ev-pro","ヒトで有望だが未確立"],emp:["ev-emp","経験的な仮説"],no:["ev-no","本書として採用しない"]};
 const RIB = [["micro","D","ビタミンD","25(OH)Dの読み方","ビタミンD"],["micro","Fe","鉄","フェリチンと鉄欠乏","鉄"],["gut","腸","腸内環境","リーキーガット・SIBO","腸"],["endo","H","ホルモン","副腎・甲状腺・性","ホルモン"],["macro","ω3","脂質","油の選び方","脂"],["neuro","脳","脳と神経","メチレーション","メチル"],["skin","肌","皮膚・髪","栄養と肌","皮膚"],["lab","検","検査","血液・便・有機酸","検査"]];
 const KW = [["ビタミンD","micro"],["フェリチン","micro"],["亜鉛","micro"],["ω3","macro"],["インスリン抵抗性","macro"],["副腎疲労","endo"],["DHEA","endo"]];
@@ -212,8 +212,8 @@ document.getElementById("stripe").innerHTML = GROUPS.map(g => `<i class="g-${g}"
 document.getElementById("kw").innerHTML = KW.map(([w, g]) => `<a class="g-${g}" href="#top" data-q="${esc(w)}">${esc(w)}</a>`).join(" ");
 for (const id of ["lmark"]) document.getElementById(id).innerHTML = GROUPS.map(g => `<i class="g-${g}"></i>`).join("");
 document.getElementById("mosaic").innerHTML = MOS.map(m => m ? `<a class="mo g-${m[0]}" href="#top" data-q="${esc(m[3])}"><span>${esc(m[1])}</span><b>${m[2]}</b></a>` : `<div class="mo center"><div class="st"><small>ITEMS</small><strong>321<em>項目</em></strong></div><i class="hr"></i><div class="st"><small>REFERENCES</small><strong>1,685<em>件</em></strong></div></div>`).join("");
-document.getElementById("cards").innerHTML = ART.map(a => `<a class="card g-${a.g}" href="${href(a)}"><div class="th" data-sym="${esc(a.sym)}"><b>${esc(a.th).replace("\n", "<br>")}</b></div><div class="in"><div class="c1">${esc(a.c1)}</div><h3>${esc(a.t)}</h3><div class="ft"><span class="sup"><span class="av"><img src="assets/img/avatar.jpg" alt="加藤浩晃"></span>監修 加藤浩晃 医師</span>${ev(a)}</div></div></a>`).join("");
-const rk = [0, 3, 2, 6, 1].map(i => ART[i]).map(a => `<li><a href="${href(a)}">${esc(a.t)}</a></li>`).join("");
+document.getElementById("cards").innerHTML = ART.slice(0, 12).map(a => `<a class="card g-${a.g}" href="${href(a)}"><div class="th" data-sym="${esc(a.sym)}"><b>${esc(a.th).replace("\n", "<br>")}</b></div><div class="in"><div class="c1">${esc(a.c1)}</div><h3>${esc(a.t)}</h3><div class="ft"><span class="sup"><span class="av"><img src="assets/img/avatar.jpg" alt="加藤浩晃"></span>監修 加藤浩晃 医師</span>${ev(a)}</div></div></a>`).join("");
+const rk = [20, 23, 22, 26, 21].map(i => ART[i]).map(a => `<li><a href="${href(a)}">${esc(a.t)}</a></li>`).join("");
 document.getElementById("rank").innerHTML = rk;
 
 // 知りたいことから探す（v9）
@@ -247,7 +247,7 @@ const SPOTS = [
 })();
 
 const NUT = [["macro","CARBOHYDRATE","糖質",5],["macro","LIPIDS","脂質",6],["macro","PROTEIN","たんぱく質",7],["micro","VITAMINS","ビタミン",8],["micro","MINERALS","ミネラル",9],["gut","DIGESTION","消化と吸収",10],["cell","MITOCHONDRIA","ミトコンドリア",4],["cell","CELL","細胞と細胞膜",3]];
-document.getElementById("nutr").innerHTML = NUT.map(([g, en, l, ch]) => `<a class="g-${g}" href="#top" data-ch="${ch}"><span class="en">${en}</span><b>${esc(l)}</b><small><b>${count(ch)}</b>項目 ・ 第${ch}章</small></a>`).join("");
+document.getElementById("nutr").innerHTML = NUT.map(([g, en, l, ch]) => `<a class="g-${g}" href="chapters/${ch}.html" data-ch="${ch}"><span class="en">${en}</span><b>${esc(l)}</b><small><b>${count(ch)}</b>項目 ・ 第${ch}章</small></a>`).join("");
 
 // v15：検査値・用語・目次
 const LABS = [
@@ -262,8 +262,8 @@ const LABS = [
 ];
 const CHG2 = {1:"base",2:"base",3:"cell",4:"cell",5:"macro",6:"macro",7:"macro",8:"micro",9:"micro",10:"gut",11:"lab",12:"lab",13:"lab",14:"lab",15:"lab",16:"endo",17:"endo",18:"endo",19:"gut",20:"gut",21:"neuro",22:"neuro",23:"endo",24:"endo",25:"neuro",26:"skin",27:"skin",28:"skin",29:"base"};
 document.getElementById("labs").innerHTML = LABS.map(([g, t, tags, ch]) => {
-  const vd = t === "25(OH)Dで状態を読む";
-  return `<li class="g-${g}"><a href="${vd ? "articles/vitamin-d.html" : "#top"}" ${vd ? "" : `data-q="${esc(t.split(" ― ")[0])}"`}><i></i><span><b>${esc(t.split(" ― ")[0])}</b><span class="tg">${tags.map(x => `<span>${esc(x)}</span>`).join("")}</span></span><span class="ch">第${ch}章</span></a></li>`;
+  const it = ITEMS.find(i => i.t === t) || ITEMS.find(i => i.t.startsWith(t.split(" ― ")[0])); const vd = it ? (ITEM2ART[it.t] ? "articles/" + ITEM2ART[it.t] + ".html" : "items/" + it.key + ".html") : "";
+  return `<li class="g-${g}"><a href="${vd || "#top"}" ${vd ? "" : `data-q="${esc(t.split(" ― ")[0])}"`}><i></i><span><b>${esc(t.split(" ― ")[0])}</b><span class="tg">${tags.map(x => `<span>${esc(x)}</span>`).join("")}</span></span><span class="ch">第${ch}章</span></a></li>`;
 }).join("");
 const GLOSS = [
  ["ア行",["アポB","亜鉛","遺伝子","インスリン抵抗性","エクオール","エストロゲン","オートファジー"]],
@@ -277,7 +277,7 @@ const GLOSS = [
 document.getElementById("gloss").innerHTML = GLOSS.map(([k, ws]) => `<div class="row"><span class="k">${k}</span><span class="w">${ws.map(w => `<a href="#top" data-q="${esc(w)}">${esc(w)}</a>`).join("")}</span></div>`).join("");
 const CHN = {};
 ITEMS.forEach(i => { if (!CHN[i.ch]) CHN[i.ch] = i.ct; });
-const tocRow = n => `<li class="g-${CHG2[n]}"><a href="#top" data-ch="${n}"><span class="n">${n}</span><span>${esc(CHN[n] || "")}</span><span class="c">${count(n)}項目</span></a></li>`;
+const tocRow = n => `<li class="g-${CHG2[n]}"><a href="chapters/${n}.html" data-ch="${n}"><span class="n">${n}</span><span>${esc(CHN[n] || "")}</span><span class="c">${count(n)}項目</span></a></li>`;
 document.getElementById("toc1").innerHTML = Array.from({length: 10}, (_, k) => tocRow(k + 1)).join("");
 document.getElementById("toc2").innerHTML = Array.from({length: 19}, (_, k) => tocRow(k + 11)).join("");
 
@@ -288,11 +288,11 @@ function hi(t, w) { if (!w) return esc(t); const i = t.indexOf(w); return i < 0 
 function show(list, w, label) {
   kres.hidden = false;
   if (!list.length) { kres.innerHTML = `<div class="empty">「${esc(label)}」に当たる項目はありません。別の言葉で探してください。</div>`; return; }
-  kres.innerHTML = "<ul>" + list.slice(0, 30).map(i => {
+  kres.innerHTML = "<ul>" + list.slice(0, 60).map(i => {
     const vd = ITEM2ART[i.t];
-    const t = vd ? `<a href="articles/${vd}.html">${hi(i.t, w)}</a>` : hi(i.t, w);
+    const t = `<a href="${vd ? `articles/${vd}.html` : `items/${i.key}.html`}">${hi(i.t, w)}</a>`;
     return `<li class="g-${CHG[i.ch] || "base"}"><i></i>${t}<span class="m">第${i.ch}章 ${esc(i.ct)} ／ ${esc(secName(i.s))}${vd ? " ・ 記事を読めます" : ""}</span></li>`;
-  }).join("") + "</ul>" + (list.length > 30 ? `<div class="empty">ほか${list.length - 30}件</div>` : "");
+  }).join("") + "</ul>" + (list.length > 60 ? `<div class="empty">ほか${list.length - 60}件</div>` : "");
 }
 function search(w) { w = (w || "").trim(); if (!w) { kres.hidden = true; return; } show(ITEMS.filter(i => (i.t + i.s + i.ct).includes(w)), w, w); }
 kq.addEventListener("input", () => search(kq.value));
@@ -314,7 +314,7 @@ document.addEventListener("click", e => {
   setTimeout(() => {
     const goHero = () => document.getElementById("hero").scrollIntoView({behavior: "smooth"});
     if (a.dataset.q) { kq.value = a.dataset.q; search(a.dataset.q); goHero(); }
-    else if (a.dataset.ch) { const n = +a.dataset.ch; kq.value = ""; show(ITEMS.filter(i => i.ch === n), "", ""); goHero(); }
+    else if (a.dataset.ch) { location.href = "chapters/" + a.dataset.ch + ".html"; }
     else document.getElementById(a.dataset.jump).scrollIntoView({behavior: "smooth"});
   }, 30);
 });
