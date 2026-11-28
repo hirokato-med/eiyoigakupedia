@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>葉酸・メチレーション回路マップ｜栄養医学ペディア</title>
+<meta name="description" content="葉酸回路・メチオニン回路・硫黄転移・BH4回路を、酵素と補酵素（葉酸・B2・B6・B12・亜鉛・マグネシウム・ベタイン）でつないだ図。物質や酵素を押すと説明と関連ページが出ます。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/one-carbon.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="葉酸・メチレーション回路マップ｜栄養医学ペディア">
+<meta property="og:description" content="葉酸回路・メチオニン回路・硫黄転移・BH4回路を、酵素と補酵素（葉酸・B2・B6・B12・亜鉛・マグネシウム・ベタイン）でつないだ図。物質や酵素を押すと説明と関連ページが出ます。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/one-carbon.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-neuro">
+    <div class="tags g-neuro"><span class="cat">回路マップ</span></div>
+    <h1>葉酸・メチレーション回路マップ</h1>
+    <!-- 葉酸・メチレーション回路マップ（中身は教科書 図「一炭素代謝の全体図」「メチル基の回路」と 22-1「一炭素代謝の全体像」から） -->
+<style>
+.ocmap{--ok:var(--gt,var(--blue))}
+.ocmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.ocmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.ocmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.ocmap .chips .stop{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.ocmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.ocmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.ocmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.ocmap .zl{font-size:15px;font-weight:900}
+.ocmap .nd rect{fill:var(--card);stroke-width:2;rx:12}
+.ocmap .nd text{font-size:15px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ocmap .nd,.ocmap .ez,.ocmap .bk{cursor:pointer}
+.ocmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.ocmap .ez rect{rx:8;fill:#fff;stroke:#C9CED8}
+.ocmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.ocmap .cf{font-size:11.5px;font-weight:900}
+.ocmap .bk circle{fill:#C0392B}
+.ocmap .bk text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ocmap .note{font-size:12px;fill:var(--sub)}
+.ocmap .dim{opacity:.16;transition:opacity .2s}
+.ocmap .hl rect{stroke-width:3.5}
+.ocmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.ocmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.ocmap .panel h3{margin:0 0 8px;font-size:17px}
+.ocmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.ocmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.ocmap .panel .hint{color:var(--sub);font-size:13px}
+.ocmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.ocmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch} .ocmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.ocmap svg{min-width:860px}.ocmap .swipe{display:block}.ocmap .board{grid-template-columns:1fr}.ocmap .panel{position:static}}
+</style>
+<div class="ocmap">
+  <p class="lead">葉酸回路・メチオニン回路・硫黄転移（トランススルフレーション）・BH4回路の4つの区画を、酵素と補酵素でつないだ図です。物質や酵素を押すと説明と関連するページが出ます。栄養素を選ぶと、その栄養素が働く場所が光ります。</p>
+  <div class="chips" id="occhips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="ocsvg" viewBox="0 0 1100 745" role="img" aria-label="一炭素代謝の回路図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="ocpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』の「一炭素代謝の全体図」「メチル基の回路」を簡略化したものです。赤い×は回路を外から止めるもの。どの検査も、全身のメチル化を一つの型に診断するものではありません。</p>
+</div>
+<script>
+(function(){
+const R = "../";   // 組むときに相対パスへ置き換える
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const COF = {
+  folate:["葉酸","micro"], b2:["B2","macro"], b6:["B6","gut"], b12:["B12","endo"], zn:["亜鉛","lab"], mg:["マグネシウム","cell"], bet:["ベタイン・コリン","neuro"], stop:["回路を止めるもの","stop"]
+};
+const N = {   // id: [x, y, 表示, 区画]
+  fol:[240,75,"葉酸（食品・合成型）","f"], thf:[110,255,"THF","f"], mthf10:[240,430,"5,10-メチレンTHF","f"], mthf5:[385,255,"5-MTHF","f"], dna:[240,555,"DNAの材料（チミン）","f"],
+  met:[790,75,"メチオニン","m"], same:[1000,245,"SAMe","m"], sah:[910,420,"SAH","m"], hcy:[650,420,"ホモシステイン","m"],
+  cth:[650,575,"シスタチオニン","t"], cys:[650,690,"システイン","t"], gsh:[905,690,"グルタチオン・タウリン・硫酸","t"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, 酵素, 補酵素, 止めるもの]
+  ["dhfr","fol","thf",120,90,140,155,"DHFR",["folate"],"mtx"],
+  ["shmt","thf","mthf10",110,410,150,350,"SHMT（セリン→グリシン）",["b6"],null],
+  ["mthfr","mthf10","mthf5",385,420,380,350,"MTHFR",["b2"],null],
+  ["back","mthf5","thf",248,150,248,192,"メチル基を渡してTHFへ",["folate"],null],
+  ["dnas","mthf10","dna",240,492,345,493,"ウラシル→チミン",[],null],
+  ["matx","met","same",960,85,935,128,"ATP＋マグネシウム",["mg"],"prot"],
+  ["meth","same","sah",1010,360,1010,340,"メチル基を配る",[],null],
+  ["sahh","sah","hcy",780,470,780,462,"アデノシンが外れる",[],null],
+  ["mtr","hcy","met",560,250,610,200,"MTR（メチオニン合成酵素）",["b12","zn"],"b12d"],
+  ["bhmt","hcy","met",770,280,800,315,"BHMT（肝臓・腎臓）",["zn","bet"],null],
+  ["cbs","hcy","cth",650,500,715,505,"CBS",["b6"],null],
+  ["cgl","cth","cys",650,632,750,632,"シスタチオナーゼ",["b6"],null],
+  ["gshs","cys","gsh",770,690,775,662,"材料になる",[],null]
+];
+const ZONES = [["葉酸回路",20,20,460,575,"micro",34],["メチオニン回路",500,20,580,470,"endo",514],["硫黄転移（トランススルフレーション）",500,505,580,225,"gut",800],["BH4回路",20,610,460,120,"neuro",34]];
+const INFO = {
+  fol:["葉酸","食品の葉酸はグルタミン酸が多数ついた形で、小腸でグルタミン酸1個の形にして吸収されます。合成型の葉酸はDHFRでTHFになって回路に入ります。",[[it("08-10"),"葉酸とビタミンB12 ― メチル基の回路"],[it("22-05"),"栄養素の選び方と量"],[ar("folate-b12"),"記事：MCVが正常でもB12不足はある？"],[ar("preconception"),"記事：妊娠を考える人は何を摂り、何を避ける？"]]],
+  thf:["THF（テトラヒドロ葉酸）","THFがセリンから炭素を受け取って5,10-メチレンTHFになります。この反応を担うSHMTはB6を使います。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  mthf10:["5,10-メチレンTHF","メチル基を渡して、ウラシルを持つ材料からDNAの材料のチミンを作ります。MTHFRで5-MTHFにもなります。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  dna:["DNAの材料（チミン）","チミンはメチル基の付いたウラシル（5-メチルウラシル）にあたります。葉酸が足りない人ではDNAにウラシルが大量に入り込み、染色体が切れやすくなっていました。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  mthf5:["5-MTHF","5-MTHFのメチル基は、B12を使うMTRでホモシステインに渡され、メチオニンができます。B12が足りないと葉酸が5-MTHFのまま止まり（メチル葉酸の罠）、DNAの合成が滞って巨赤芽球性貧血（MCV↑）になります。葉酸だけ大量に摂ると貧血は改善しても、B12不足の神経障害は治らず進みえます。5-MTHFのサプリはMTHFRを通りません。",[[it("08-10"),"葉酸とビタミンB12 ― メチル基の回路"],[it("08-11"),"ビタミンB12の不足を見逃さない"],[ar("folate-b12"),"記事：MCVが正常でもB12不足はある？"]]],
+  met:["メチオニン","メチオニンはATPとマグネシウムを使ってSAMeになります。たんぱく質が足りないとメチオニンが不足し、回路が止まります。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  same:["SAMe","メチル基を配る分子で、DNA・たんぱく質・神経伝達物質などにメチル基を渡します。",[[it("22-02"),"メチル基の使い道"],[ar("methylation"),"記事：「メチル化が足りない」は検査でわかる？"]]],
+  sah:["SAH","メチル基を渡したSAMeはSAHになり、アデノシンが外れてホモシステインになります。",[[it("22-02"),"メチル基の使い道"]]],
+  hcy:["ホモシステイン","メチオニンに戻る道（MTR・BHMT）と、システインに進む道（硫黄転移）があります。ホモシステインが上がる背景には、B群（葉酸・B12・B6）の不足、腎機能の低下、甲状腺機能の低下、閉経があります。",[[it("22-04"),"検査で読む"],[ar("methylation"),"記事：「メチル化が足りない」は検査でわかる？"]]],
+  cth:["シスタチオニン","ホモシステインのもう1つの行き先がトランススルフレーション（硫黄転移）です。B6を使うCBSでシスタチオニンになります。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  cys:["システイン","シスタチオナーゼ（B6）を経てできるシステインは、グルタチオン・タウリン・硫酸の材料になります。",[[it("07-09"),"アミノ酸から作られるもの"]]],
+  gsh:["グルタチオン・タウリン・硫酸","システインから作られます。",[[it("07-09"),"アミノ酸から作られるもの"]]],
+  dhfr:["DHFR（ジヒドロ葉酸還元酵素）","合成型の葉酸をTHFにします。メトトレキサートはDHFRを阻害し、回路を外から止めます。",[[it("22-01"),"一炭素代謝の全体像"],[it("08-23"),"薬とビタミン"]]],
+  shmt:["SHMT（セリンヒドロキシメチル転移酵素）","THFがセリンから炭素を受け取る反応を担い、B6を使います。",[[it("08-09"),"ビタミンB6 ― アミノ酸と神経伝達物質"]]],
+  dnas:["チミジル酸合成酵素の反応","5,10-メチレンTHFがメチル基を渡し、ウラシルを持つ材料からチミンを作ります。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  mthfr:["MTHFR","5,10-メチレンTHFを5-MTHFにする酵素で、B2（FAD）を使います。MTHFR 677TT型では、葉酸が少ないときにホモシステインが上がります。遺伝子の型だけでメチル化の状態は決まりません。",[[it("15-03"),"MTHFRとメチレーション"],[it("08-06"),"ビタミンB2 ― FADとFMN"]]],
+  back:["葉酸回路とメチオニン回路のつながり","5-MTHFはメチル基をMTRに渡してTHFに戻ります。2つの回路はつながっており、片方が止まるともう片方も止まります。B12が欠けると葉酸が5-MTHFのまま滞るのがその例です。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  matx:["メチオニン → SAMe","ATPとマグネシウムを使ってSAMeを作ります。",[[it("09-18"),"マグネシウムの働き"]]],
+  meth:["メチル基を配る","SAMeはメチル基をDNA・たんぱく質・神経伝達物質などに渡し、SAHになります。",[[it("22-02"),"メチル基の使い道"]]],
+  sahh:["SAH → ホモシステイン","アデノシンが外れてホモシステインになります。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  mtr:["MTR（メチオニン合成酵素）","5-MTHFのメチル基でホモシステインをメチオニンに戻します。B12と亜鉛を使います。メトホルミンと胃酸を抑える薬はB12を下げ、亜酸化窒素（笑気）はMTRのB12を働けなくします。",[[it("08-11"),"ビタミンB12の不足を見逃さない"],[it("08-23"),"薬とビタミン"]]],
+  bhmt:["BHMT（肝臓・腎臓）","ベタイン（TMG）のメチル基でホモシステインをメチオニンに戻します。亜鉛を使います。ベタインはコリンから作られます。",[[it("22-02"),"メチル基の使い道"],[it("09-14"),"亜鉛の働き"]]],
+  cbs:["CBS（シスタチオニンβ合成酵素）","B6を使ってホモシステインをシスタチオニンにします。",[[it("08-09"),"ビタミンB6 ― アミノ酸と神経伝達物質"]]],
+  cgl:["シスタチオナーゼ","B6を使ってシスタチオニンからシステインを作ります。",[[it("08-09"),"ビタミンB6 ― アミノ酸と神経伝達物質"]]],
+  gshs:["システインの行き先","グルタチオン・タウリン・硫酸の材料になります。",[[it("07-09"),"アミノ酸から作られるもの"]]],
+  bh4:["BH4回路","テトラヒドロビオプテリン（BH4）は、フェニルアラニン・チロシン・トリプトファンの水酸化酵素とNO合成酵素が使う補酵素で、使われたあと作り直されます。神経伝達物質の合成は第21章で扱います。",[[it("21-01"),"神経伝達物質の合成と補酵素"]]],
+  mtx:["メトトレキサート","DHFRを阻害して、葉酸回路を外から止めます。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  prot:["たんぱく質不足","メチオニンが不足し、回路が止まります。",[[it("22-01"),"一炭素代謝の全体像"]]],
+  b12d:["B12を下げるもの・働かなくするもの","メトホルミンと胃酸を抑える薬はB12を下げます。亜酸化窒素（笑気）はMTRのB12を働けなくします。",[[it("08-11"),"ビタミンB12の不足を見逃さない"],[it("08-23"),"薬とビタミン"]]],
+  c_folate:["葉酸","回路の入口です。合成型はDHFRでTHFに、5-MTHFはMTRにメチル基を渡してTHFに戻ります。",[[it("08-10"),"葉酸とビタミンB12 ― メチル基の回路"],[it("22-05"),"栄養素の選び方と量"]]],
+  c_b2:["B2（FAD）","MTHFRの補酵素です。",[[it("08-06"),"ビタミンB2 ― FADとFMN"]]],
+  c_b6:["B6","SHMT・CBS・シスタチオナーゼの補酵素です。",[[it("08-09"),"ビタミンB6 ― アミノ酸と神経伝達物質"]]],
+  c_b12:["B12","MTRの補酵素です。B12が足りないと葉酸が5-MTHFのまま止まります。",[[it("08-11"),"ビタミンB12の不足を見逃さない"],[ar("folate-b12"),"記事：MCVが正常でもB12不足はある？"]]],
+  c_zn:["亜鉛","MTRとBHMTで使われます。",[[it("09-14"),"亜鉛の働き"]]],
+  c_mg:["マグネシウム","メチオニンからSAMeを作る反応で、ATPとともに使われます。",[[it("09-18"),"マグネシウムの働き"]]],
+  c_bet:["ベタイン・コリン","BHMTがホモシステインに渡すメチル基の出どころです。ベタインはコリンから作られます。",[[it("22-02"),"メチル基の使い道"]]],
+  c_stop:["回路を外から止めるもの","メトトレキサート（DHFRを阻害）、たんぱく質不足（メチオニン不足）、メトホルミンと胃酸を抑える薬（B12の低下）、亜酸化窒素（笑気：MTRのB12を働けなくする）。",[[it("22-01"),"一炭素代謝の全体像"],[it("08-23"),"薬とビタミン"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("ocsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 30 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 15 : 8.6), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+const col = g => `var(--c-${g})`;
+ZONES.forEach(([l, x, y, w, h, g, lx]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: col(g), stroke: col(g)}); el("text", {x: lx, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+const bh = el("g", {class: "nd", "data-id": "bh4", tabindex: 0});
+["BH4（テトラヒドロビオプテリン）は、フェニルアラニン・", "チロシン・トリプトファンの水酸化酵素と", "NO合成酵素の補酵素。使われたあと作り直す（第21章）"].forEach((s, i) => { el("text", {x: 40, y: 668 + i * 20, class: "note", "text-anchor": "start", style: "text-anchor:start"}, bh).textContent = s; });
+el("defs", {}).innerHTML = '<marker id="oca" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 40}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, ez, cofs, stop]) => {
+  const A = box(a), B = box(b);
+  const [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-cof": cofs.join(" "), tabindex: 0});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: "ed", "marker-end": "url(#oca)"}, g);
+  const w = WS(ez) + cofs.reduce((n, c) => n + WS(COF[c][0]) - 8, 0);
+  el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26}, g);
+  el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = ez;
+  let x = lx - w / 2 + WS(ez) - 4;
+  cofs.forEach(c => { el("text", {x, y: ly, class: "cf", fill: `var(--c-${COF[c][1]}-t)`}, g).textContent = COF[c][0]; x += WS(COF[c][0]) - 8; });
+  if (stop) { const s = el("g", {class: "bk", "data-id": stop, "data-cof": "stop", tabindex: 0}); el("circle", {cx: lx + w / 2 + 6, cy: ly - 14, r: 12}, s); el("text", {x: lx + w / 2 + 6, y: ly - 14}, s).textContent = "×"; }
+});
+// 5-MTHF のメチル基を MTR へ（2つの回路のつながり）
+const lk = el("g", {class: "ez", "data-id": "back", "data-cof": "folate b12", tabindex: 0});
+el("path", {d: "M430,255 C470,255 480,205 505,203", class: "ed", "stroke-dasharray": "5 4", "marker-end": "url(#oca)"}, lk);
+el("text", {x: 438, y: 236, class: "note"}, lk).textContent = "メチル基";
+const ZG = {f: "micro", m: "endo", t: "gut"};
+Object.entries(N).forEach(([id, [x, y, l, z]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, tabindex: 0});
+  el("rect", {x: x - w / 2, y: y - 20, width: w, height: 40, stroke: col(ZG[z])}, g);
+  el("text", {x, y}, g).textContent = l;
+});
+const trap = el("g", {class: "nd", "data-id": "mthf5", tabindex: 0});
+el("text", {x: 330, y: 292, class: "note"}, trap).textContent = "B12不足では5-MTHFのまま止まる";
+el("text", {x: 330, y: 309, class: "note"}, trap).textContent = "（メチル葉酸の罠）→ MCV↑";
+el("text", {x: 1000, y: 280, class: "note", "text-anchor": "middle"}).textContent = "DNA・たんぱく質・";
+el("text", {x: 1000, y: 296, class: "note", "text-anchor": "middle"}).textContent = "神経伝達物質へ";
+const panel = document.getElementById("ocpanel");
+const show = id => {
+  const [t, p, links] = INFO[id] || ["", "", []];
+  panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : "");
+};
+panel.innerHTML = '<h3>回路の見方</h3><p class="hint">葉酸回路とメチオニン回路はつながっていて、片方が止まるともう片方も止まります。図の物質・酵素・赤い×を押すか、上の栄養素を選んでください。</p>';
+const all = () => svg.querySelectorAll(".nd,.ez,.bk");
+svg.addEventListener("click", e => {
+  const g = e.target.closest("[data-id]"); if (!g) return;
+  all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id);
+});
+svg.addEventListener("keydown", e => { if (e.key === "Enter") { const g = e.target.closest("[data-id]"); if (g) { all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); } } });
+const chips = document.getElementById("occhips");
+chips.innerHTML = Object.entries(COF).map(([k, [l, g]]) => `<button type="button" class="${g === "stop" ? "stop" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) {
+    b.setAttribute("aria-pressed", "true");
+    all().forEach(x => { if (x.classList.contains("nd")) return; const c = (x.dataset.cof || "").split(" "); if (c.includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); });
+    show("c_" + b.dataset.c);
+  }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/08-06.html">ビタミンB2 ― FADとFMN</a></li><li><a href="../items/08-09.html">ビタミンB6 ― アミノ酸と神経伝達物質</a></li><li><a href="../items/08-10.html">葉酸とビタミンB12 ― メチル基の回路</a></li><li><a href="../items/08-11.html">ビタミンB12の不足を見逃さない</a></li><li><a href="../items/15-03.html">MTHFRとメチレーション</a></li><li><a href="../items/22-01.html">一炭素代謝の全体像</a></li><li><a href="../items/22-02.html">メチル基の使い道</a></li><li><a href="../items/22-03.html">アンダーメチレーションとオーバーメチレーション</a></li><li><a href="../items/22-04.html">検査で読む</a></li><li><a href="../items/22-05.html">栄養素の選び方と量</a></li><li><a href="../items/22-06.html">うつ・自閉症・妊娠とメチレーション</a></li><li><a href="../articles/folate-b12.html">記事：MCVが正常でもB12不足はある？ 葉酸とB12の回路と検査の進め方</a></li><li><a href="../articles/methylation.html">記事：「メチル化が足りない」は検査でわかる？ 一炭素代謝とホモシステインの読み方</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第22章「一炭素代謝の全体像」と図「一炭素代謝の全体図」「メチル基の回路」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

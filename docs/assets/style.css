@@ -518,3 +518,6 @@ h1.hx-catch span.q::before{content:'';position:absolute;left:0;right:0;bottom:.0
 @media (max-width:700px){ .pn{flex-direction:column} .chnav{grid-template-columns:1fr} }
 
 .alist{margin-bottom:8px} .alist .evs{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px} .alist .ev{font-size:10.5px}
+
+.maplink{background:var(--c-neuro-s)!important;border-color:var(--c-neuro)!important} .art .maplink{display:block;margin:16px 0;padding:14px 18px;border-radius:12px;border:1.5px solid;font-weight:800}
+.maplink small{display:block;font-size:12px;color:var(--c-neuro-t);margin-bottom:2px}
