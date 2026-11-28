@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>活性酸素と抗酸化のマップ｜栄養医学ペディア</title>
+<meta name="description" content="電子伝達系からの漏れやほかの発生源で活性酸素ができ、SOD・カタラーゼ・GPxで水になるまでの流れと、遊離の鉄・銅によるフェントン反応、膜の脂質過酸化の連鎖、ビタミンC・E・グルタチオンの抗酸化ネットワーク、信号としての活性酸素と高用量の抗酸化サプリの位置づけを1枚にした図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/ros.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="活性酸素と抗酸化のマップ｜栄養医学ペディア">
+<meta property="og:description" content="電子伝達系からの漏れやほかの発生源で活性酸素ができ、SOD・カタラーゼ・GPxで水になるまでの流れと、遊離の鉄・銅によるフェントン反応、膜の脂質過酸化の連鎖、ビタミンC・E・グルタチオンの抗酸化ネットワーク、信号としての活性酸素と高用量の抗酸化サプリの位置づけを1枚にした図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/ros.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-cell">
+    <div class="tags g-cell"><span class="cat">回路マップ</span></div>
+    <h1>活性酸素と抗酸化のマップ</h1>
+    <!-- SOURCES keys=04-06,04-07,04-16,03-06,06-15,08-12,08-20,09-07,09-25 figs=ミト_活性酸素の流れ,ミト_抗酸化ネットワーク,鉄_フェントン反応,脂_脂質過酸化の連鎖,ミト_電子が漏れる条件,ミト_活性酸素の量と作用 -->
+<!-- 活性酸素と抗酸化のマップ（中身は教科書 4-2「電子伝達系」「活性酸素 ― できる流れと、消すしくみ」、4-6「栄養素で動かす」、3-2「細胞膜と病気」、6-5「熱で傷んだ油とトランス脂肪酸」、8-3「ビタミンCの働き」、8-6「ビタミンE ― 膜の脂質を守る」、9-2「フェリチン」、9-7「セレン」と図「活性酸素 ― できる流れと、消すしくみ」「抗酸化ネットワーク」「遊離の鉄が活性酸素を生むしくみ」「体の中の脂質過酸化」「電子の漏れ」「活性酸素は量で働きが変わる」から） -->
+<style>
+.rsmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.rsmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.rsmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.rsmap .chips .red{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.rsmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.rsmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.rsmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rsmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.rsmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.rsmap .zl{font-size:15px;font-weight:900}
+.rsmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.rsmap .nd rect{fill:var(--card);stroke-width:2}
+.rsmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.rsmap [data-id]{cursor:pointer}
+.rsmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.rsmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.rsmap .ez rect{fill:#fff;stroke:#C9CED8}
+.rsmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.rsmap .ez.inhg rect{stroke:#E4A9A2}
+.rsmap .ez.inhg text{fill:#B03A2E}
+.rsmap .note{font-size:12.5px;fill:var(--sub)}
+.rsmap .mid{text-anchor:middle}
+.rsmap .dim{opacity:.15;transition:opacity .2s}
+.rsmap .hl rect{stroke-width:3.5}
+.rsmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.rsmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.rsmap .panel h3{margin:0 0 8px;font-size:17px}
+.rsmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.rsmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.rsmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.rsmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.rsmap .board{grid-template-columns:1fr}.rsmap .panel{position:static}.rsmap svg{min-width:920px}.rsmap .swipe{display:block}}
+</style>
+<div class="rsmap">
+  <p class="lead">ミトコンドリアの電子伝達系から漏れた電子や、炎症などのほかの発生源から活性酸素ができ、SOD・カタラーゼ・GPxが水まで変えて消します。消しきれずに遊離の鉄や銅があると、最も酸化力の強いヒドロキシルラジカルができ、膜では脂質の過酸化が連鎖します。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="rschips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="rssvg" viewBox="0 0 1200 1035" role="img" aria-label="活性酸素と抗酸化の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="rspanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』の図「活性酸素 ― できる流れと、消すしくみ」「抗酸化ネットワーク」「遊離の鉄が活性酸素を生むしくみ」「体の中の脂質過酸化」「電子の漏れ」「活性酸素は量で働きが変わる」を簡略化したものです。赤い破線は働きを抑える作用（鉄を抱え込む・連鎖を断つ・信号を消す）です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {mineral:["部品のミネラル","cell"], iron:["遊離の鉄・銅","red"], net:["ビタミンC・E・グルタチオン","micro"], sig:["信号としての活性酸素","neuro"], supp:["抗酸化サプリの位置づけ","warn"]};
+const ZONES = [
+  ["ミトコンドリア",20,20,290,180,"cell"],["ほかの発生源",20,215,290,265,"lab"],["活性酸素ができる流れと消すしくみ",330,20,850,460,"base"],
+  ["抗酸化ネットワーク（還元し合う）",20,500,700,200,"micro"],["量で変わる働き（信号と傷害）",740,500,440,200,"neuro"],["膜の脂質過酸化の連鎖",20,720,1160,300,"macro"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  etc:[150,110,"電子伝達系（複合体Ⅰ・Ⅲ）","cell",""],
+  nox:[165,290,"NADPHオキシダーゼ","lab","sig"], xo:[165,342,"キサンチンオキシダーゼ","lab","sig"], p450:[165,394,"シトクロムP450","lab",""], ara:[165,446,"アラキドン酸代謝","lab",""],
+  sox:[490,110,"O₂•⁻ スーパーオキシド","base","sig"], h2o2:[770,110,"H₂O₂ 過酸化水素","base","sig"], water:[1060,110,"H₂O 水","base",""],
+  onoo:[490,250,"ONOO⁻","base",""], fe:[680,250,"遊離のFe²⁺・Cu⁺","base","iron"], oh:[990,250,"•OH ヒドロキシルラジカル","base","iron"], target:[990,360,"脂質・たんぱく質・糖・DNA","base",""],
+  trf:[480,400,"トランスフェリン・フェリチン","base","iron"], cp:[720,400,"セルロプラスミン（銅）","base","iron mineral"],
+  gsh:[130,590,"グルタチオン","micro","net"], vitc:[380,590,"ビタミンC（水の中）","micro","net supp"], vite:[620,590,"ビタミンE（膜の中）","micro","net supp"],
+  nadph:[130,670,"NADPH・ビタミンB2","micro","net"], lipo:[380,670,"αリポ酸","micro","net"],
+  sig:[810,590,"弱い酸化","neuro","sig"], nrf2:[935,590,"Nrf2","neuro","sig"], enz:[1090,590,"抗酸化酵素が増える","neuro","sig"],
+  supp:[830,665,"高用量の抗酸化サプリ","neuro","supp"], poly:[1040,665,"ポリフェノール","neuro","sig supp"],
+  lh:[130,790,"LH 多価不飽和脂肪酸","macro",""], lr:[370,790,"L• 脂質ラジカル","macro",""], loo:[620,790,"LOO• ペルオキシラジカル","macro","net"],
+  lo:[300,885,"LO• アルコキシラジカル","macro","iron"], looh:[620,885,"LOOH 過酸化脂質","macro",""], loh:[900,885,"LOH 脂質アルコール","macro","mineral net"],
+  ales:[330,975,"ALEs（AGEsの脂質版）","macro",""], ald:[620,975,"HNE・MDA・アクロレイン","macro",""], ferro:[1060,975,"フェロトーシス","macro","iron"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 抑える線か]
+  ["e_etc","etc","sox",323,110,323,110,"漏れた電子＋O₂","",0],
+  ["e_sod","sox","h2o2",646,110,646,110,"SOD","mineral",0],
+  ["e_cat","h2o2","water",930,110,930,110,"カタラーゼ・GPx","mineral net",0],
+  ["e_no","sox","onoo",490,185,490,185,"＋NO","",0],
+  ["e_h2oh","h2o2","oh",900,150,0,0,"","iron",0],
+  ["e_fen","fe","oh",821,250,821,250,"フェントン反応","iron",0],
+  ["e_hit","oh","target",990,305,990,305,"相手を選ばず傷つける","",0],
+  ["i_trf","trf","fe",600,330,0,0,"","iron",1],
+  ["i_cp","cp","fe",700,330,0,0,"","iron mineral",1],
+  ["e_gc","gsh","vitc",242,590,242,590,"還元","net",0],
+  ["e_ce","vitc","vite",500,590,500,590,"還元","net",0],
+  ["e_nad","nadph","gsh",130,640,0,0,"","net",0],
+  ["e_lip","lipo","vitc",380,640,0,0,"","net",0],
+  ["e_sig","sig","nrf2",878,590,0,0,"","sig",0],
+  ["e_nrf","nrf2","enz",988,590,0,0,"","sig",0],
+  ["e_poly","poly","nrf2",960,630,0,0,"","sig supp",0],
+  ["i_supp","supp","sig",820,625,0,0,"","supp",1],
+  ["i_vite","vite","loo",620,690,620,650,"連鎖を断つ","net supp",1],
+  ["e_lh","lh","lr",259,790,259,790,"活性酸素","",0],
+  ["e_o2","lr","loo",476,790,476,790,"＋O₂","",0],
+  ["e_chain","loo","lr",495,730,495,748,"隣の脂肪酸から水素を奪う（連鎖）","",0],
+  ["e_per","loo","looh",620,838,0,0,"","",0],
+  ["e_fe2","looh","lo",474,885,474,885,"2価鉄（Fe²⁺）","iron",0],
+  ["e_lo","lo","lr",335,838,0,0,"","iron",0],
+  ["e_gpx4","looh","loh",755,885,755,885,"GPX4（セレン）","mineral net",0],
+  ["e_dec","looh","ald",620,930,620,930,"分解","",0],
+  ["e_ales","ald","ales",472,975,472,975,"結合","",0],
+  ["e_ferro","looh","ferro",870,975,854,958,"止めきれないと","iron",0]
+];
+const INFO = {
+  etc:["電子伝達系から漏れる電子","体内で最大の活性酸素の発生源はミトコンドリアです。電子が漏れやすいのは主に複合体Ⅰと複合体Ⅲで、電子を1個だけ受け取った酸素がスーパーオキシドになります。その割合は「約2%」とよく説明されますが、これは単離ミトコンドリアでの古い推定で、生体内では酸素消費の0.1〜0.5%前後とする見積もりがあります。漏れが増えるのは、電子の流れが滞るとき（呼吸鎖の傷み・虚血）と、電子が入りすぎるとき（再灌流は動物実験、高血糖は培養細胞で示された）です。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  e_etc:["漏れた電子と酸素","ミトコンドリアが使う酸素の98〜99%は、複合体Ⅳで電子とプロトンを4個ずつ受け取って水になります。電子を1個だけ受け取った酸素がスーパーオキシド（O₂•⁻）になります。活性酸素はミトコンドリアのDNAを傷つけて電子伝達の効率を落とし、さらに活性酸素が増える悪循環を生みます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  nox:["NADPHオキシダーゼ","好中球やマクロファージで炎症のときに働きます。AGEsが受容体RAGEに結合した細胞でも活性化します。運動では、集まってきた好中球やマクロファージが出す活性酸素も増えます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("04-16"),"栄養素で動かす"]]],
+  xo:["キサンチンオキシダーゼ","虚血再灌流のときに活性酸素を生みます。運動でも、虚血と再灌流で活性化したキサンチンオキシダーゼが活性酸素を作ります。ラットを疲れ切るまで走らせる実験では、アロプリノールでこの酵素を阻害して活性酸素を減らすと、筋肉で抗酸化酵素の遺伝子発現が高まる変化が起こりませんでした。",[[it("04-16"),"栄養素で動かす"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  p450:["シトクロムP450","ミクロソームのシトクロムP450も活性酸素の発生源です。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  ara:["アラキドン酸代謝","アラキドン酸代謝も活性酸素を生みます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  srcs:["ほかの発生源","ミトコンドリアのほかに、炎症のときのNADPHオキシダーゼ、虚血再灌流のときのキサンチンオキシダーゼ、ミクロソームのシトクロムP450、アラキドン酸代謝も活性酸素を生みます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  sox:["スーパーオキシド（O₂•⁻）","漏れた電子を受け取った酸素がスーパーオキシドになります。量は多いものの酸化力は弱く、SOD（スーパーオキシドジスムターゼ）が過酸化水素に変えます。一酸化窒素（NO）と反応するとペルオキシナイトライトが生じます。細胞内の情報伝達や白血球による殺菌にも使われています。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("04-16"),"栄養素で動かす"]]],
+  h2o2:["過酸化水素（H₂O₂）","安定で膜を通りやすい活性酸素です。カタラーゼか、還元型グルタチオン（GSH）を使うグルタチオンペルオキシダーゼ（GPx）で水になり、GSHは酸化型（GSSG）に変わります。処理しきれずに2価の鉄（Fe²⁺）や1価の銅（Cu⁺）があると、フェントン反応でヒドロキシルラジカルができます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  water:["水になる","過酸化水素はカタラーゼかGPxで水になります。ミトコンドリアが使う酸素の98〜99%は、複合体Ⅳで電子とプロトンを4個ずつ受け取って水になります。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  onoo:["ペルオキシナイトライト（ONOO⁻）","スーパーオキシドが一酸化窒素（NO）と反応して生じます。細胞を壊すのは主に、ヒドロキシラジカル（•OH）、ペルオキシナイトライト、脂質ペルオキシラジカル（ROO•）です。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("04-16"),"栄養素で動かす"]]],
+  fe:["遊離の鉄・銅","たんぱく質に結合していない2価の鉄は、過酸化水素からヒドロキシルラジカルを作ります。できた3価の鉄はスーパーオキシドで2価に戻されるので、少量の遊離鉄でも反応がくり返されます（鉄が触媒するハーバー・ワイス反応）。遊離の鉄や銅は脂質ヒドロペルオキシドも分解し、脂質の過酸化を連鎖的に進めます。鉄剤は鉄の不足を確かめてから使います。多すぎる鉄は活性酸素の材料になります。",[[it("09-07"),"フェリチン ― 貯蔵鉄の指標"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[ar("ferritin"),"記事：フェリチンが低いと言われたら？"]]],
+  e_fen:["フェントン反応","Fe²⁺＋H₂O₂→Fe³⁺＋OH⁻＋•OH の反応です。過酸化水素が残り、遊離のFe²⁺やCu⁺があると、最も酸化力の強い•OHができます。同じ鉄や銅でも、たんぱく質に抱えられずに遊離していると、•OHを作る側に回ります。",[[it("09-07"),"フェリチン ― 貯蔵鉄の指標"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  e_h2oh:["過酸化水素が残ると","H₂O₂を処理しきれず、2価の鉄や1価の銅があると、フェントン反応でヒドロキシルラジカルができます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  oh:["ヒドロキシルラジカル（•OH）","活性酸素の中で最も酸化力が強く、できたその場で脂質・たんぱく質・糖・DNAを相手を選ばず傷つけます。日本人の男女528人の横断研究では、血清フェリチンが高い人ほど、酸化的DNA損傷の指標である尿中8-OHdGが高い結果でした。横断研究なので因果は言えません。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("09-07"),"フェリチン ― 貯蔵鉄の指標"]]],
+  target:["傷つけられるもの","•OHは脂質・たんぱく質・糖・DNAを傷つけます。不飽和脂肪酸の多い膜のリン脂質は活性酸素に弱く、過酸化されると膜たんぱくの立体構造が壊れ、受容体やチャネルが働かなくなります。",[[it("03-06"),"細胞膜と病気"],[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  trf:["トランスフェリン・フェリチン","遊離の鉄を抱え込む結合たんぱくです。フェリチンは24個のサブユニットが作る殻の中に鉄を閉じ込めて貯め、トランスフェリンは血中で鉄を抱えて運びます。体が鉄をヘム・フェリチン・トランスフェリンに結合させるのは、むき出しの鉄が活性酸素を生むからです。トランスフェリンは内因性の抗酸化物質にも数えられます。",[[it("09-07"),"フェリチン ― 貯蔵鉄の指標"],[ar("ferritin"),"記事：フェリチンが低いと言われたら？"]]],
+  cp:["セルロプラスミン（銅）","銅を含むセルロプラスミンはFe²⁺をFe³⁺に変えて、フェントン反応を起こりにくくします。アルブミンもSH基で酸化物質を還元します。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  e_sod:["SOD（スーパーオキシドジスムターゼ）","スーパーオキシドを過酸化水素に変える酵素です。SOD1（銅・亜鉛、細胞質）、SOD2（マンガン、ミトコンドリア）、SOD3（銅・亜鉛、細胞外）があります。亜鉛・銅が足りないと、それを部品にするSODも働きにくくなります。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  e_cat:["カタラーゼとGPx","カタラーゼ（ヘム鉄）の多くは肝臓・腎臓のペルオキシソームにあり、赤血球にも多く、ペルオキシソームのない赤血球では細胞質で働きます。GPx（セレン）は還元型グルタチオンを使って過酸化水素や過酸化脂質を還元します。酸化型グルタチオン（GSSG）は、FAD（ビタミンB2）とNADPHを使うグルタチオンレダクターゼで還元型に戻ります。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("09-25"),"セレン"]]],
+  gsh:["グルタチオン","酸化されたビタミンCを還元して元に戻します。GPxやGPX4が過酸化物を還元するときにも使われます。酸化型のグルタチオンは、NADPHとビタミンB2を使う酵素で還元型に戻されます。",[[it("04-16"),"栄養素で動かす"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  vitc:["ビタミンC（水の中）","水に溶けた環境での抗酸化を担います。試験管内で血漿にラジカルを加えた実験では、まずビタミンCが消費され、それがなくなってから脂質の過酸化物が現れました。膜の中で脂質の酸化を止めたビタミンEを還元して元に戻し、酸化されたビタミンCはグルタチオンなどが還元型に戻します。",[[it("08-12"),"ビタミンCの働き"],[ar("vitamin-c"),"記事：ビタミンCはどれだけ摂れば足りる？"]]],
+  vite:["ビタミンE（膜の中）","膜のリン脂質に含まれる多価不飽和脂肪酸を酸化から守ります。脂質ペルオキシルラジカルに水素を渡して連鎖を断ち、自らはトコフェロキシルラジカルになり、膜の表面でビタミンCに還元されて戻ります。FSP1が還元型にしたCoQ10も、ビタミンEと並んでラジカルを止めます。予防目的の高用量投与は効果がなく、前立腺がんと出血性脳卒中が増えました。",[[it("08-20"),"ビタミンE ― 膜の脂質を守る"],[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  i_vite:["連鎖を断つ","膜の中ではビタミンEが脂質ペルオキシラジカルに水素を渡して、過酸化の連鎖を断ちます。膜の材料（良い脂肪酸）を摂って組成を変えることと、ビタミンEを中心に膜を酸化から守ることが、細胞膜への対策の二本柱です。",[[it("08-20"),"ビタミンE ― 膜の脂質を守る"],[it("03-06"),"細胞膜と病気"]]],
+  nadph:["NADPH・ビタミンB2","酸化型のグルタチオン（GSSG）は、FAD（ビタミンB2）とNADPHを使うグルタチオンレダクターゼで還元型に戻ります。チオレドキシンレダクターゼはセレンを含みます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  lipo:["αリポ酸","水に溶けた環境でも脂質の中でも抗酸化に働きます。酸化されたビタミンCを、グルタチオンと同じように還元して戻します。",[[it("04-16"),"栄養素で動かす"]]],
+  sig:["弱い酸化の信号","活性酸素がすべて害になるわけではありません。スーパーオキシド・過酸化水素・一酸化窒素は、細胞内の情報伝達や白血球による殺菌、抗酸化酵素の合成、血管の拡張に使われています。運動で増える適度な量の活性酸素は信号になり、抗酸化酵素とミトコンドリアを増やします。",[[it("04-16"),"栄養素で動かす"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]],
+  nrf2:["Nrf2","弱い酸化の信号は転写因子Nrf2を動かし、抗酸化と解毒の酵素を増やします。NF-κBは強い酸化ストレスや炎症の刺激で動きますが、運動への適応にも関わっていて、Nrf2を良い反応、NF-κBを悪い反応と単純に分けることはできません。",[[it("04-16"),"栄養素で動かす"]]],
+  enz:["抗酸化酵素が増える","Nrf2で増えるのは、SOD、グルタチオンペルオキシダーゼ（GPx）、カタラーゼ、グルタチオンS-トランスフェラーゼ（GST）などです。ラットを疲れ切るまで走らせる実験では、筋肉でミトコンドリアのMn-SODなどの酵素の遺伝子発現が高まりました。",[[it("04-16"),"栄養素で動かす"]]],
+  poly:["ポリフェノール","クルクミン、レスベラトロール、カテキンなどはヒドロキシ基やフェノール基を多く持ち、抗酸化力が強いとされますが、その強さは主に試験管の中で測ったものです。体内で少し酸化されると、それ自体が弱い信号になってNrf2を動かし、電子を直接渡すよりこちらの働きのほうが大きいと考えられています。体内の濃度では、活性酸素と反応する速さで抗酸化酵素にかなわないからです。",[[it("04-16"),"栄養素で動かす"]]],
+  supp:["高用量の抗酸化サプリ","健康な若い男性39人が4週間の運動トレーニングをした小規模の試験では、ビタミンC 1,000mg/日とビタミンE 400IU/日を併用した人たちでインスリン感受性の改善が見られませんでした。同じ結果が出なかった試験もありますが、抗酸化サプリでトレーニングの効果が高まるという確かな証拠はありません。フィンランドの喫煙男性29,133人のATBC試験では、βカロテン20mg/日を摂った人たちで、5〜8年のあいだに肺がんの発生が18%多くなりました。",[[it("04-16"),"栄養素で動かす"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]],
+  i_supp:["信号まで消しうる","高用量の抗酸化サプリで抑えすぎると、信号としての活性酸素まで消しうるので、抗酸化酵素やミトコンドリア新生の指令役であるPGC-1αが増えにくくなります。目指すのは傷害性の強い活性酸素を減らし、信号は残すことです。",[[it("04-16"),"栄養素で動かす"]]],
+  lh:["膜の多価不飽和脂肪酸（LH）","2つの二重結合にはさまれた炭素の水素が引き抜かれやすいので、活性酸素で酸化されて脂質ラジカル（L•）になります。不飽和脂肪酸の多いリン脂質は活性酸素に弱く、過酸化されると受容体やチャネルが働かなくなります。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"],[it("03-06"),"細胞膜と病気"]]],
+  lr:["脂質ラジカル（L•）","酸素と結びついてペルオキシラジカル（LOO•）になります。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  loo:["ペルオキシラジカル（LOO•）","隣の脂肪酸の水素を奪って過酸化脂質（LOOH）に変わります。奪われた脂肪酸が次のL•になって、酸化は連鎖します。ビタミンEはこれに水素を渡して連鎖を断ちます。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"],[it("08-20"),"ビタミンE ― 膜の脂質を守る"]]],
+  e_chain:["連鎖","ペルオキシラジカルが隣の脂肪酸の水素を奪うと、奪われた脂肪酸が次の脂質ラジカルになり、過酸化が連鎖していきます。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  looh:["過酸化脂質（LOOH）","2価鉄（Fe²⁺）はLOOHをアルコキシラジカル（LO•）に変えて、連鎖をさらに広げます。防御の中心はセレンを含むGPX4で、グルタチオンを使ってLOOHを脂質アルコール（LOH）に還元します。分解されるとHNE・マロンジアルデヒド（MDA）・アクロレインなどのアルデヒドができます。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"],[it("09-07"),"フェリチン ― 貯蔵鉄の指標"]]],
+  lo:["アルコキシラジカル（LO•）","2価鉄がLOOHから作り、連鎖をさらに広げます。遊離の鉄や銅は脂質ヒドロペルオキシドを分解してアルコキシルラジカルやペルオキシルラジカルを作り、脂質の過酸化を連鎖的に進めます。",[[it("09-07"),"フェリチン ― 貯蔵鉄の指標"],[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  loh:["GPX4と脂質アルコール","セレンを含むGPX4（グルタチオンペルオキシダーゼ4）が、グルタチオンを使って膜のLOOHを脂質アルコール（LOH）に還元します。グルタチオンの材料のシステインは、シスチンとしてSystem xc⁻という輸送体から細胞に取り込まれます。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"],[it("09-25"),"セレン"]]],
+  ald:["アルデヒド（HNE・MDA・アクロレイン）","LOOHが分解されるとでき、たんぱく質に結合してALEsを作ります。リノール酸の多い油を180〜200℃前後で加熱しても、過酸化脂質を経てHNEなどのアルデヒドができます。揚げ油の使い回しを避けます。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  ales:["ALEs（脂質由来の終末産物）","アルデヒドがたんぱく質に結合してできます。糖からできるAGEsの脂質版にあたります。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"],[it("05-11"),"糖化"]]],
+  ferro:["フェロトーシス","GPX4や、ビタミンE・還元型CoQ10で止めきれずに過酸化脂質がたまると、細胞は鉄に依存した細胞死（フェロトーシス）に至ります。",[[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  c_mineral:["部品のミネラル","亜鉛・銅・マンガン・セレン・鉄は、どれも抗酸化酵素の部品です。SODは銅・亜鉛とマンガン、カタラーゼはヘム鉄、GPx・GPX4・チオレドキシンレダクターゼはセレンを使います。亜鉛・銅・セレンが足りないと、それを部品にする抗酸化酵素も働きにくくなるので、ミネラルの不足は酸化ストレスの面からも考えます。セレンは必要な量と有害な量の幅が狭く（耐容上限量は男性400〜450μg/日、女性350μg/日）、欠乏を防ぐ目的以外のサプリは控えます。",[[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"],[it("09-25"),"セレン"]]],
+  c_iron:["遊離の鉄・銅","同じ鉄や銅でも、たんぱく質に抱えられずに遊離していると、フェントン反応で•OHを作る側に回ります。膜では2価鉄が過酸化脂質をアルコキシラジカルに変えて連鎖を広げ、止めきれないとフェロトーシスに至ります。体は鉄をヘム・フェリチン・トランスフェリンに結合させて貯め、運びます。鉄剤は鉄の不足を確かめてから使います。",[[it("09-07"),"フェリチン ― 貯蔵鉄の指標"],[it("06-15"),"熱で傷んだ油とトランス脂肪酸"],[ar("ferritin"),"記事：フェリチンが低いと言われたら？"]]],
+  c_net:["ビタミンC・E・グルタチオン","抗酸化物質は相手を還元すると自分が酸化されるので、次の仲間に還元し直してもらいます。膜の中で脂質の連鎖酸化を止めたビタミンEはビタミンCに、酸化されたビタミンCはグルタチオン（やαリポ酸）に還元されて戻ります。酸化型のグルタチオンは、NADPHとビタミンB2を使う酵素で還元型に戻されます。この抗酸化ネットワークの栄養素を組み合わせると、抗酸化力が高まります。",[[it("04-16"),"栄養素で動かす"],[it("08-12"),"ビタミンCの働き"],[it("08-20"),"ビタミンE ― 膜の脂質を守る"]]],
+  c_sig:["信号としての活性酸素","スーパーオキシド・過酸化水素・一酸化窒素は、情報伝達や殺菌、抗酸化酵素の合成、血管の拡張に使われています。細胞を壊すのは主に•OH・ONOO⁻・ROO•です。弱い酸化の信号はNrf2を動かして抗酸化酵素を増やし、運動で増える適度な量の活性酸素は抗酸化酵素とミトコンドリアを増やします。目指すのは傷害性の強い活性酸素を減らし、信号は残すことです。",[[it("04-16"),"栄養素で動かす"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]],
+  c_supp:["抗酸化サプリの位置づけ","抗酸化は多いほどよいとは限りません。高用量の抗酸化サプリは信号としての活性酸素まで消しうるため、運動トレーニングの効果を弱めた試験があります。ビタミンEの予防目的の高用量投与では前立腺がんと出血性脳卒中が増え、喫煙者のβカロテンでは肺がんが増えました。高用量の抗酸化サプリを漫然と続けることは勧められず、運動トレーニングをしている期間は特に重ねないほうがよいとされます。",[[it("04-16"),"栄養素で動かす"],[it("08-20"),"ビタミンE ― 膜の脂質を守る"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("rssvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="rsa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="rsi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+// ほかの発生源からスーパーオキシドへ
+const gs = el("g", {class: "ez", "data-id": "srcs", "data-ch": "sig"});
+el("path", {d: "M312,330 Q365,160 400,137", class: "ed", "marker-end": "url(#rsa)"}, gs);
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, inh]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (inh ? " inhg" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: inh ? "inh" : "ed", "marker-end": inh ? "url(#rsi)" : "url(#rsa)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const note = (s, x, y, mid, p) => { el("text", {x, y, class: "note" + (mid ? " mid" : "")}, p).textContent = s; };
+note("生体内の見積もりは", 34, 160); note("酸素消費の0.1〜0.5%前後", 34, 178);
+const ms = el("g", {"data-id": "e_sod", "data-ch": "mineral"}); note("SOD1・3：銅・亜鉛／SOD2：マンガン", 646, 76, 1, ms);
+const mc = el("g", {"data-id": "e_cat", "data-ch": "mineral"}); note("カタラーゼ：ヘム鉄／GPx：セレン", 930, 76, 1, mc);
+note("量が多い・酸化力は弱い", 503, 160); note("安定・膜を通りやすい", 770, 155, 1); note("ペルオキシナイトライト", 490, 290, 1);
+note("結合たんぱくが遊離の鉄を抱え込み、フェントン反応を起こりにくくする", 344, 452);
+el("text", {x: 34, y: 548, class: "sub"}).textContent = "還元すると自分は酸化され、次の仲間が還元し直す";
+el("text", {x: 754, y: 548, class: "sub"}).textContent = "傷害性の強いものを減らし、信号は残す";
+note("鉄に依存した細胞死", 1060, 1010, 1);
+const panel = document.getElementById("rspanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>電子伝達系から漏れた電子がスーパーオキシドになり、過酸化水素を経て水になるまでが消す流れです。途中で遊離の鉄や銅があるとヒドロキシルラジカルができ、膜の脂質の過酸化が連鎖します。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("rschips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "red" || g === "warn" ? g : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/04-06.html">電子伝達系 ― ATPの大半はここで作られる</a></li><li><a href="../items/04-07.html">活性酸素 ― できる流れと、消すしくみ</a></li><li><a href="../items/04-16.html">栄養素で動かす</a></li><li><a href="../items/03-06.html">細胞膜と病気</a></li><li><a href="../items/06-15.html">熱で傷んだ油とトランス脂肪酸</a></li><li><a href="../items/08-12.html">ビタミンCの働き</a></li><li><a href="../items/08-20.html">ビタミンE ― 膜の脂質を守る</a></li><li><a href="../items/09-07.html">フェリチン ― 貯蔵鉄の指標</a></li><li><a href="../items/09-25.html">セレン</a></li><li><a href="../articles/mitochondria.html">記事：ミトコンドリアの働きはなぜ落ちる？ 6つの要因と栄養素・抗酸化サプリ</a></li><li><a href="../articles/vitamin-c.html">記事：ビタミンCはどれだけ摂れば足りる？ 吸収の飽和と高濃度点滴の危険</a></li><li><a href="../articles/ferritin.html">記事：フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第4章「電子伝達系 ― ATPの大半はここで作られる」「活性酸素 ― できる流れと、消すしくみ」「栄養素で動かす」、第3章「細胞膜と病気」、第6章「熱で傷んだ油とトランス脂肪酸」、第8章「ビタミンCの働き」「ビタミンE ― 膜の脂質を守る」、第9章「フェリチン ― 貯蔵鉄の指標」「セレン」と図「活性酸素 ― できる流れと、消すしくみ」「抗酸化ネットワーク」「遊離の鉄が活性酸素を生むしくみ」「体の中の脂質過酸化」「電子の漏れ」「活性酸素は量で働きが変わる」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

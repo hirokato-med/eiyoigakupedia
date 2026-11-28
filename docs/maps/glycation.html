@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>糖化とAGEsのマップ｜栄養医学ペディア</title>
+<meta name="description" content="糖がシッフ塩基・アマドリ産物（HbA1c）を経て元に戻らないAGEsになる3段階、AGEsづくりを進めるアルデヒドと解毒、受容体RAGEを介した炎症と架橋、調理法で変わる食品のAGE量、高血糖の記憶と皮膚自家蛍光（SAF）を1枚にした図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/glycation.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="糖化とAGEsのマップ｜栄養医学ペディア">
+<meta property="og:description" content="糖がシッフ塩基・アマドリ産物（HbA1c）を経て元に戻らないAGEsになる3段階、AGEsづくりを進めるアルデヒドと解毒、受容体RAGEを介した炎症と架橋、調理法で変わる食品のAGE量、高血糖の記憶と皮膚自家蛍光（SAF）を1枚にした図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/glycation.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-macro">
+    <div class="tags g-macro"><span class="cat">回路マップ</span></div>
+    <h1>糖化とAGEsのマップ</h1>
+    <!-- SOURCES keys=05-11,05-12,05-13 figs=糖_糖化,糖_アルデヒドと解毒,糖_調理法とAGEs,糖_高血糖の記憶 -->
+<!-- 糖化とAGEsのマップ（中身は教科書 5-4「糖化」「糖化を進めるアルデヒドと解毒」「AGEsを測る・ためない」と図「糖化（メイラード反応）とAGEs」「糖化を進めるアルデヒドと解毒」「調理法で変わる食品のAGE量」「高血糖の記憶」から） -->
+<style>
+.glmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.glmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.glmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.glmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.glmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.glmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.glmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.glmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.glmap .zl{font-size:15px;font-weight:900}
+.glmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.glmap .nd rect{fill:var(--card);stroke-width:2}
+.glmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.glmap [data-id]{cursor:pointer}
+.glmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.glmap .fb{fill:none;stroke:#7C69B5;stroke-width:1.8;stroke-dasharray:5 4}
+.glmap .ez rect{fill:#fff;stroke:#C9CED8}
+.glmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.glmap .ez.fbg text{fill:#5B4A99}
+.glmap .my circle{fill:#E0A526}
+.glmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.glmap .note{font-size:12.5px;fill:var(--sub)}
+.glmap .big{font-size:13px;font-weight:700;fill:var(--ink)}
+.glmap .mid{text-anchor:middle}
+.glmap .end{text-anchor:end}
+.glmap .bl{font-size:12.5px;font-weight:800;fill:var(--ink)}
+.glmap .dim{opacity:.15;transition:opacity .2s}
+.glmap .hl rect,.glmap .hl circle{stroke:#111;stroke-width:3}
+.glmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.glmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.glmap .panel h3{margin:0 0 8px;font-size:17px}
+.glmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.glmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.glmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.glmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.glmap .board{grid-template-columns:1fr}.glmap .panel{position:static}.glmap svg{min-width:920px}.glmap .swipe{display:block}}
+</style>
+<div class="glmap">
+  <p class="lead">糖がたんぱく質に結合すると、シッフ塩基・アマドリ産物（HbA1cなど）を経て、元に戻らないAGEs（終末糖化産物）になります。体内では反応性の高いアルデヒドがAGEsづくりを強く進め、食品とたばこからもAGEsが入ります。たまったAGEsは受容体RAGEを介した炎症や架橋で組織を傷め、長く残ります。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="glchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="glsvg" viewBox="0 0 1200 900" role="img" aria-label="糖化とAGEsの図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="glpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第5章の図「糖化（メイラード反応）とAGEs」「糖化を進めるアルデヒドと解毒」「調理法で変わる食品のAGE量」「高血糖の記憶」を簡略化したものです。紫の破線は悪循環です。黄色の「？」は、臨床で使われることがあるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {stage:["糖化の3段階","macro"], ald:["アルデヒドと解毒","gut"], rage:["RAGEと炎症","endo"], food:["食品のAGEs","skin"], memory:["高血糖の記憶","lab"], myth:["確かめられていないこと","warn"]};
+const ZONES = [
+  ["糖化の3段階（メイラード反応）",20,20,720,175,"macro"],["糖化を進めるもの・減らす食べ方",760,20,420,175,"micro"],
+  ["糖化を進めるアルデヒドと解毒",20,215,460,355,"gut"],["AGEsが起こすこと",740,215,440,355,"endo"],
+  ["食品とたばこから入るAGEs",20,590,560,290,"skin"],["長く残るAGEs",600,590,580,290,"lab"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  glu:[140,95,"ブドウ糖・果糖＋たんぱく質","macro","stage"], schiff:[390,95,"シッフ塩基","macro","stage"], amadori:[610,95,"アマドリ産物","macro","stage memory"],
+  ages:[610,355,"AGEs（終末糖化産物・不可逆）","macro","stage ald rage food memory"],
+  s1:[150,270,"糖：MGO・3-DG・グリオキサール","gut","ald"], s2:[150,318,"脂質：MDA・HNE・アクロレイン","gut","ald"], s3:[150,366,"酒：アセトアルデヒド","gut","ald"], s4:[150,414,"たばこ：ホルムアルデヒド","gut","ald food"],
+  ald:[380,342,"アルデヒド","gut","ald"], dlac:[190,515,"D-乳酸","gut","ald"], acet:[380,515,"酢酸など","gut","ald"],
+  rage:[830,290,"受容体RAGE","endo","rage"], ros:[975,290,"活性酸素","endo","rage"], nfkb:[1115,290,"NF-κB","endo","rage"], inflam:[1010,360,"炎症（サイトカイン・PAI-1・VEGF）","endo","rage"],
+  xlink:[900,440,"架橋で硬く、もろくなる","endo","memory"], cellf:[870,520,"細胞の機能が落ちる","endo",""],
+  supp:[470,700,"抗糖化をうたう成分","skin","food myth"],
+  mem:[790,650,"高血糖の記憶","lab","memory"], saf:[1060,650,"皮膚自家蛍光（SAF）","lab","memory myth"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 線の種類（1＝悪循環）]
+  ["e_s1","glu","schiff",290,95,290,95,"数時間","stage",0],
+  ["e_s2","schiff","amadori",496,95,496,95,"数日","stage",0],
+  ["e_s3","amadori","ages",610,230,610,230,"数週〜数か月","stage",0],
+  ["e_a1","s1","ald",300,290,0,0,"","ald",0],
+  ["e_a2","s2","ald",300,325,0,0,"","ald",0],
+  ["e_a3","s3","ald",300,360,0,0,"","ald",0],
+  ["e_a4","s4","ald",300,400,0,0,"","ald",0],
+  ["e_ald","ald","ages",470,350,0,0,"","ald",0],
+  ["e_glo","ald","dlac",265,470,285,458,"グリオキサラーゼ（GSH）","ald",0],
+  ["e_aldh","ald","acet",380,420,380,420,"ALDH（NAD⁺）","ald",0],
+  ["e_ar","ages","rage",760,300,0,0,"","rage",0],
+  ["e_rr","rage","ros",907,290,0,0,"","rage",0],
+  ["e_rn","ros","nfkb",1047,290,0,0,"","rage",0],
+  ["e_ni","nfkb","inflam",1110,335,0,0,"","rage",0],
+  ["fb","inflam","rage",830,360,845,350,"悪循環","rage",1],
+  ["e_ax","ages","xlink",800,380,0,0,"","memory",0],
+  ["e_ac","ages","cellf",760,520,0,0,"","",0],
+  ["e_mem","ages","mem",700,560,625,530,"入れ替わりの遅い組織にたまる","memory",0]
+];
+const INFO = {
+  glu:["ブドウ糖・果糖とたんぱく質","糖化（メイラード反応）は、ブドウ糖などの還元糖がたんぱく質に結合する反応で、食品を加熱したときの褐色の変化から見つかりました。まずブドウ糖の環が開いて現れたアルデヒド基が、たんぱく質のアミノ基と結びつきます。果糖はブドウ糖より10倍以上糖化しやすく、試験管内ではたんぱく質どうしの架橋をブドウ糖の約10倍速く起こしました。",[[it("05-11"),"糖化"]]],
+  schiff:["シッフ塩基","糖とたんぱく質のアミノ基が結びついて、数時間でできます。ここまでは元に戻りうる（可逆的）段階です。",[[it("05-11"),"糖化"]]],
+  amadori:["アマドリ産物（HbA1c・グリコアルブミン）","シッフ塩基は数日のうちにアマドリ転位を起こし、より安定したアマドリ化合物になります。HbA1cはヘモグロビンβ鎖のN末端のバリンにブドウ糖が付いたアマドリ化合物で、グリコアルブミンも同じ段階の産物です。ほとんど元に戻らないので、HbA1cが血糖を整えると下がるのは、糖化したヘモグロビンが戻るからではなく、赤血球が入れ替わるからです。",[[it("05-11"),"糖化"],[ar("insulin-tests"),"記事：HbA1c・GA・1,5-AGはどう使い分ける？"]]],
+  e_s3:["AGEsになる（後期反応）","数週から数か月をかけて酸化・脱水・縮合が進み、AGEsができます。この後期反応は元に戻りません（不可逆的）。糖化の途中には酸化の反応が入り、できたAGEsがまた活性酸素を生むので、酸化と糖化は互いを進め合います。",[[it("05-11"),"糖化"]]],
+  ages:["AGEs（終末糖化産物）","ペントシジン、カルボキシメチルリジン（CML）、MG-H1などがあります。AGEsになったたんぱく質は分解されにくく、皮膚・血管・骨のコラーゲンや水晶体のたんぱく質のように入れ替わりの遅いところでは、たまり続けます。糖化ストレスの指標には、これらのAGEsと、AGEsのもとになるメチルグリオキサール（MGO）があります。",[[it("05-11"),"糖化"],[it("05-13"),"AGEsを測る・ためない"]]],
+  s1:["糖からできるアルデヒド","解糖系の中間体（三炭糖）を経てMGOが生じ、糖化の途中でも3-DGやグリオキサールができます。解糖系の酵素GAPDHはNAD⁺を使うので、NAD⁺が足りないと流れが滞り、手前の三炭糖がたまってMGOが増えます。高血糖が続くとブドウ糖の一部はポリオール経路でソルビトールを経て果糖になり、インスリンがなくてもブドウ糖が入る水晶体・神経・網膜・腎臓では、糖尿病の白内障や神経障害の機序の一つとされます。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  s2:["脂質の過酸化からできるアルデヒド","脂質が過酸化するとマロンジアルデヒド（MDA）、4-ヒドロキシノネナール（HNE）、アクロレインができます。これらがたんぱく質に付いたものはALEsと呼ばれます。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"],[it("06-15"),"熱で傷んだ油とトランス脂肪酸"]]],
+  s3:["飲酒","飲酒ではアセトアルデヒドが加わります。アセトアルデヒドはALDHがNAD⁺を使って酢酸などに酸化します。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  s4:["喫煙","喫煙ではホルムアルデヒドやアクロレインが加わります。AGEsはたばこからも入り、たばこを吸う人はSAFが高く、禁煙して5年を超えた人は最近やめた人より低かったという小規模の観察があります。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"],[it("05-13"),"AGEsを測る・ためない"]]],
+  ald:["反応性の高いアルデヒド（糖化ストレス）","体内で糖化を強く進めるのは、ブドウ糖そのものより、MGO・グリオキサール・3-DGなどのジカルボニルです。ブドウ糖は99%以上が環を閉じた形をとり、たんぱく質と反応できる開いた形は約0.002%しかありません。75gの糖負荷試験では、糖代謝が正常な人でも血糖とともにMGOなどが上がり、上がり方は糖代謝が悪い人ほど大きいものでした。食後の高血糖はアルデヒドを介しても糖化を進めると考えられます。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  e_ald:["処理しきれない分がAGEsに","アルデヒドはたんぱく質のリジンやアルギニンをすばやく修飾してAGEsを作ります。MGOの量が処理の力を超えると、残ったMGOがアルギニンを修飾し、MG-H1などのAGEsになります。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  dlac:["グリオキサラーゼ系","MGOは主にグリオキサラーゼ系で処理されます。グリオキサラーゼⅠが還元型グルタチオンを使ってMGOをS-D-ラクトイルグルタチオンに変え、グリオキサラーゼⅡがこれをD-乳酸にしてグルタチオンを戻します。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  e_glo:["グリオキサラーゼ（グルタチオン）","MGOはグルタチオンを使うグリオキサラーゼ系でD-乳酸になります。ポリオール経路でNADPHが減ると、グルタチオンを再生しにくくなります。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  acet:["ALDH（アルデヒド脱水素酵素）","アセトアルデヒドなどを酢酸などに酸化する酵素で、NAD⁺を使います。糖化から体を守るにも、グルタチオンとナイアシン（NAD⁺の材料）が必要です。飲酒・喫煙・酸化した油はアルデヒドを増やします。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  rage:["受容体RAGE","AGEsが細胞に働きかける入口として最もよく調べられている、免疫グロブリンに似た構造の膜受容体です。AGEsが結合するとNADPHオキシダーゼが働いて活性酸素ができ、転写因子NF-κBが動きます。血中の可溶型RAGE（sRAGE）は、AGEsと結合して細胞のRAGEに届かせないおとりとして働きます。マウスや培養した脂肪細胞では、RAGEがインスリン抵抗性を強めることも示されています。",[[it("05-11"),"糖化"]]],
+  e_ar:["AGEsがRAGEに結合する","AGEsが受容体RAGEに結合すると、細胞の中で酸化ストレスと炎症の信号が動きます。",[[it("05-11"),"糖化"]]],
+  ros:["活性酸素","AGEsがRAGEに結合すると、NADPHオキシダーゼが働いて活性酸素ができます。酸化は糖化を加速させます。",[[it("05-11"),"糖化"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  nfkb:["NF-κB","活性酸素で転写因子NF-κBが動き、炎症性サイトカイン、接着分子、血栓をできやすくするPAI-1、血管新生を促すVEGFが増えます。",[[it("05-11"),"糖化"]]],
+  inflam:["炎症","炎症性サイトカイン・接着分子・PAI-1・VEGFが増え、血管の内皮ではeNOSの働きが落ちてNOが減ります。糖化は炎症の原因にもなります。",[[it("05-11"),"糖化"]]],
+  fb:["悪循環","AGEsはRAGEそのものも増やすので、AGEs→RAGE→酸化ストレス・炎症→さらにAGEsという悪循環が続きます。",[[it("05-11"),"糖化"]]],
+  xlink:["架橋で硬く、もろくなる","コラーゲンの本来の架橋は酵素が決まった場所に作りますが、AGEsは酵素によらずに余分な架橋を作り、コラーゲンを硬く、もろくします。血管は硬くなって動脈硬化が進み、皮膚や腱は弾力を失い、骨は折れやすくなります。2型糖尿病の高齢者は骨密度と年齢が同じでも糖尿病のない人より骨折が多く、AGEsによる骨質の低下はその一因と考えられています。骨密度だけで骨折のリスクを判断しません。",[[it("05-11"),"糖化"]]],
+  cellf:["細胞の機能が落ちる","AGEsがスカベンジャー受容体を介して細胞に入り込み、小胞体ストレスを増やす経路と、高血糖・高アルデヒド・高AGEsでミトコンドリアの機能が落ちてTCA回路がうまく回らなくなる経路があります（NAD⁺の枯渇が関わる可能性がある）。抗体の産生、貪食、白血球の遊走、NK細胞の活性も落ちます。糖化はアミノ酸の電荷を変えて酵素の働きも落とします。",[[it("05-11"),"糖化"]]],
+  cook:["調理法で変わるAGE量","食品のAGEsは水を使わずに高温で加熱するほど増え、おおまかには生＜蒸す・茹でる＜煮る＜炒める＜焼く＜揚げるの順に多くなります。鶏肉90gでは生の692kUに対し、揚げると8,750kUでした。置き換えの例は、天ぷらより鍋、焼肉よりしゃぶしゃぶ、フライより刺身、焼き餃子より水餃子です。ただし食事のAGEsを減らしたヒトの試験は小規模で、示されたのは炎症や酸化ストレス、代謝の指標の改善までです。",[[it("05-13"),"AGEsを測る・ためない"]]],
+  food:["食品とたばこから入るAGEs","AGEsは体の中でできるだけでなく、食品とたばこからも入ります。食べたAGEsのうち体内に残るのは約7%とされます。低分子のAGEsは腎臓から尿に出るので、腎機能が落ちるとたまりやすくなります。食事の寄与は小さく、体内でアルデヒドからできるAGEsが大部分とみる研究者もいます。",[[it("05-13"),"AGEsを測る・ためない"]]],
+  supp:["抗糖化をうたう成分（検証されていない）","根拠は限られます。血圧がやや高い成人37人の試験の事後解析では、ケルセチン配糖体160mg/日でAGEsのもとになるMGOが11%下がりましたが、AGEsそのものは変わりませんでした。AGEsの生成を抑える薬や架橋を切る薬もヒトの試験まで進みましたが、実用化されていません。「抗糖化」をうたうサプリは、AGEsそのものや病気の転帰を下げた試験があるかで見分けます。",[[it("05-13"),"AGEsを測る・ためない"]]],
+  mem:["高血糖の記憶（metabolic memory）","過去にどれだけ高い血糖にどれだけの期間さらされたかが組織に残り、あとで血糖を整えても合併症の進み方を左右します。1型糖尿病のDCCTで強化療法を受けた群は、試験後にHbA1cが従来療法群とほぼ同じになっても、EDICの最初の4年間は網膜症と腎症の差が開き続け、30年の追跡で心血管疾患が30%、平均27年の追跡で全死亡が33%少なくなりました。持ち越しの効果はEDICの開始から10年ほどで薄れはじめました。2型糖尿病のUKPDSでも診断されたばかりの時期に始めた血糖管理の効果が10年の追跡で続き、強化療法はできるだけ早く始めることが勧められています。",[[it("05-11"),"糖化"],[it("05-15"),"インスリン抵抗性と2型糖尿病"]]],
+  e_mem:["入れ替わりの遅い組織にたまる","AGEsの蓄積は、高血糖の記憶の有力な説明とされます。DCCTで5年ほど強化療法を受けた人では、皮膚のコラーゲンの糖化と架橋も少なくなっていました。",[[it("05-11"),"糖化"]]],
+  saf:["皮膚自家蛍光（SAF）（個人での使い方は検証されていない）","たまったAGEsを採血せずに推定する方法で、HbA1cが過去1〜2か月の血糖を映すのに対し、SAFは長年の蓄積を映します。オランダの一般住民約7万3千人では、SAFと2型糖尿病・心血管病・死亡との関連が報告されています。ただし蛍光を出さないCMLは測れず、塗ったもの・入浴・寒さ・直前の食事でも値が動き、個人の診療判断を改善するかは別に検証が必要です。測る腕には日焼け止めやクリームを塗らず、同じ年代の値と比べて読みます。",[[it("05-13"),"AGEsを測る・ためない"]]],
+  acc:["糖化を進めるもの","血糖スパイク、異性化糖（果糖）の摂りすぎ、睡眠不足（進展因子）、酸化（加速因子）、歩行の減少、脂肪の摂りすぎが糖化を進めます。",[[it("05-11"),"糖化"]]],
+  eat:["糖化を減らす食べ方","GIの低いものを選ぶ、酢やヨーグルトを一緒に摂る、野菜・肉・魚を炭水化物より先か一緒に食べる、の3つです。食後の血糖を上げにくい食べ方は、アルデヒドを増やさない食べ方でもあります。日本人10,946人の横断研究では、たばこを吸わない、よく体を動かす、ストレスが少ない、甘い物を控える、朝食をとる、よく眠るという習慣が低いSAFと関連しました。",[[it("05-11"),"糖化"],[it("05-13"),"AGEsを測る・ためない"]]],
+  c_stage:["糖化の3段階","糖がたんぱく質に結合して数時間でシッフ塩基（可逆）、数日でアマドリ産物（HbA1c・グリコアルブミン。比較的安定）になり、数週から数か月で酸化・脱水・縮合が進んで不可逆のAGEsになります。果糖はブドウ糖より10倍以上糖化しやすく、睡眠不足と酸化が糖化を進めます。",[[it("05-11"),"糖化"]]],
+  c_ald:["アルデヒドと解毒","糖化の主役はMGO・3-DGなどの反応性の高いアルデヒドで、出どころは糖・脂質・酒・たばこの4つです。MGOはグルタチオンを使うグリオキサラーゼ系でD-乳酸に、アセトアルデヒドなどはNAD⁺を使うALDHで酢酸などになります。処理しきれない分がAGEs・ALEsになります。解毒にはグルタチオンとナイアシンの材料を切らさないようにします。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  c_rage:["RAGEと炎症","AGEsが受容体RAGEに結合すると、NADPHオキシダーゼで活性酸素ができ、NF-κBが動いて炎症性サイトカイン・PAI-1・VEGFが増えます。AGEsはRAGEそのものも増やすので悪循環が続きます。血中の可溶型RAGEはおとりとして働きます。",[[it("05-11"),"糖化"]]],
+  c_food:["食品のAGEs","AGEsは食品とたばこからも入り、食べたうち体内に残るのは約7%とされます。水を使わずに高温で加熱するほど増えるので、焼く・揚げるより、蒸す・茹でる・煮るを選びます。ヒトで示されたのは指標の改善までで、皮膚のAGEsが食事で下がるかは確かめられていません。",[[it("05-13"),"AGEsを測る・ためない"]]],
+  c_memory:["高血糖の記憶","AGEsは入れ替わりの遅い皮膚・血管・骨のコラーゲンや水晶体にたまり、あとで血糖を整えても合併症の進み方を左右します。1型のDCCT/EDICと2型のUKPDSで、早く始めた血糖管理の効果が長く続きました。一方、罹病期間の長い2型糖尿病で血糖を厳しく下げても、心血管イベントは減りませんでした（ACCORD試験）。",[[it("05-11"),"糖化"],[it("05-15"),"インスリン抵抗性と2型糖尿病"]]],
+  c_myth:["確かめられていないこと（検証されていない）","3つあります。①「抗糖化」をうたう成分は、AGEsのもとのMGOを下げた試験はあっても、AGEsそのものは変わらなかった。②食事のAGEsを減らして皮膚のAGEsが下がるかは確かめられておらず、寿命の延長はマウスでの結果。③SAFは一般住民で病気との関連が報告されているが、個人の診療判断を改善するかは別に検証が必要。",[[it("05-13"),"AGEsを測る・ためない"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("glsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="gla" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="glf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#7C69B5"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+// 食品から体へ
+const gf = el("g", {class: "ez", "data-id": "food", "data-ch": "food"});
+el("path", {d: "M450,592 Q520,470 556,382", class: "ed", "marker-end": "url(#gla)"}, gf);
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, fb]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (fb ? " fbg" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: fb ? "fb" : "ed", "marker-end": fb ? "url(#glf)" : "url(#gla)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const tx = (s, x, y, cls, p) => { el("text", {x, y, class: cls}, p).textContent = s; };
+// 3段階の注記
+tx("果糖はブドウ糖より", 140, 138, "note mid"); tx("10倍以上糖化しやすい", 140, 156, "note mid");
+tx("元に戻りうる（可逆）", 390, 138, "note mid");
+tx("比較的安定", 598, 138, "note end"); tx("HbA1c・グリコアルブミン", 598, 156, "note end");
+// 進めるもの・減らす食べ方
+const ga = el("g", {"data-id": "acc", "data-ch": "stage"});
+tx("進める：血糖スパイク・異性化糖（果糖）の摂りすぎ", 776, 72, "big", ga); tx("睡眠不足（進展因子）・酸化（加速因子）", 776, 92, "note", ga); tx("歩行の減少・脂肪の摂りすぎ", 776, 110, "note", ga);
+const ge = el("g", {"data-id": "eat", "data-ch": "food"});
+tx("減らす：GIの低いもの・酢やヨーグルトと一緒に", 776, 142, "big", ge); tx("野菜・肉・魚を炭水化物より先か一緒に", 776, 162, "note", ge);
+tx("ブドウ糖の開いた形は約0.002%。主役はアルデヒド", 34, 556, "note");
+// AGEsが起こすことの注記
+tx("血管・皮膚・腱・骨", 1004, 445, "note");
+tx("小胞体ストレス", 960, 515, "note"); tx("ミトコンドリア・免疫の低下", 960, 533, "note");
+// 調理法の棒
+const gc = el("g", {"data-id": "cook", "data-ch": "food"});
+tx("鶏肉90gあたりのAGE量（kU）", 34, 638, "sub", gc);
+[["生",692],["蒸す",952],["茹でる",1011],["煮る",2232],["炒める",3726],["焼く",5245],["揚げる",8750]].forEach(([l, v], i) => {
+  const y = 664 + i * 26, w = v / 8750 * 300, dry = i >= 4;
+  tx(l, 110, y + 5, "bl end", gc);
+  el("rect", {x: 120, y: y - 8, width: w, height: 16, rx: 4, fill: dry ? "var(--c-macro)" : "var(--c-lab)"}, gc);
+  tx(v.toLocaleString("en-US"), 126 + w, y + 5, "note", gc);
+});
+el("rect", {x: 34, y: 842, width: 14, height: 12, rx: 3, fill: "var(--c-lab)"}, gc); tx("水を使う", 54, 853, "note", gc);
+el("rect", {x: 130, y: 842, width: 14, height: 12, rx: 3, fill: "var(--c-macro)"}, gc); tx("乾いた高温", 150, 853, "note", gc);
+const gf2 = el("g", {"data-id": "food", "data-ch": "food"});
+tx("食べたAGEsのうち体内に残るのは約7%", 270, 846, "note", gf2); tx("腎機能が落ちるとたまりやすい", 270, 864, "note", gf2);
+// 高血糖の記憶と測り方の注記
+const gm = el("g", {"data-id": "mem", "data-ch": "memory"});
+tx("1型のDCCT：試験後にHbA1cが同じになっても", 620, 700, "note", gm);
+tx("30年で心血管疾患30%・平均27年で全死亡33%少ない", 620, 720, "note", gm);
+tx("2型のUKPDS：早く始めた効果が10年の追跡でも続いた", 620, 746, "note", gm);
+tx("罹病期間の長い2型（ACCORD）では減らなかった", 620, 766, "note", gm);
+tx("強化療法は、できるだけ早く始めることが勧められている", 620, 800, "big", gm);
+const gsf = el("g", {"data-id": "saf", "data-ch": "memory myth"});
+tx("採血せずに長年の蓄積を推定", 1060, 700, "note mid", gsf); tx("HbA1cは1〜2か月、SAFは長年", 1060, 720, "note mid", gsf);
+tx("個人の診療での使い方は未確立", 1060, 746, "note mid", gsf);
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "myth"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("supp", 551, 681); myth("saf", 1150, 631);
+const panel = document.getElementById("glpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>上の段が糖化の3段階で、AGEsは元に戻りません。左はAGEsづくりを強く進めるアルデヒドと解毒、右はAGEsが組織を傷めるしくみ、下は食品から入るAGEsと、長く残るAGEsの影響です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("glchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/05-11.html">糖化</a></li><li><a href="../items/05-12.html">糖化を進めるアルデヒドと解毒</a></li><li><a href="../items/05-13.html">AGEsを測る・ためない</a></li><li><a href="../items/05-15.html">インスリン抵抗性と2型糖尿病</a></li><li><a href="../articles/insulin-tests.html">記事：HbA1c・GA・1,5-AGはどう使い分ける？ 値が動く条件とインスリンの読み方</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第5章「糖化」「糖化を進めるアルデヒドと解毒」「AGEsを測る・ためない」と図「糖化（メイラード反応）とAGEs」「糖化を進めるアルデヒドと解毒」「調理法で変わる食品のAGE量」「高血糖の記憶」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

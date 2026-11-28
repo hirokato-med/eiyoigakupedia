@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ビタミンDとカルシウムの調節のマップ｜栄養医学ペディア</title>
+<meta name="description" content="皮膚と食事のビタミンDが肝臓で25(OH)D、腎臓で活性型の1,25(OH)2Dになり、PTH・FGF23・マグネシウムとともに腸・骨・腎臓でのカルシウムとリンの出入りを調節する流れと、上限量と高カルシウム血症の注意を1枚にした図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/vitd-calcium.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="ビタミンDとカルシウムの調節のマップ｜栄養医学ペディア">
+<meta property="og:description" content="皮膚と食事のビタミンDが肝臓で25(OH)D、腎臓で活性型の1,25(OH)2Dになり、PTH・FGF23・マグネシウムとともに腸・骨・腎臓でのカルシウムとリンの出入りを調節する流れと、上限量と高カルシウム血症の注意を1枚にした図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/vitd-calcium.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-micro">
+    <div class="tags g-micro"><span class="cat">回路マップ</span></div>
+    <h1>ビタミンDとカルシウムの調節のマップ</h1>
+    <!-- SOURCES keys=08-17,08-18,08-19,09-18,09-21,09-22,09-23 figs=ビ_ビタミンDの活性化,ビ_25OHDの判定,ビ_ビタミンDの大規模試験,ミネ_カルシウムの調節,ミネ_リンの吸収と調節,ミネ_カルシウムとマグネシウムの比 -->
+<!-- ビタミンDとカルシウムの調節のマップ（中身は教科書 8-5「ビタミンDはホルモン」「25(OH)Dで状態を読む」「補い方と大規模試験」、9-4「マグネシウムの働き」、9-5「カルシウムの働きと調節」「カルシウムのサプリと心血管・結石」「リン ― 摂りすぎの時代」と図「ビタミンDが活性型になるまで」「25(OH)Dの読み方」「ビタミンDの大規模試験と用量の目安」「カルシウムの分布と血中濃度の調節」「食品のリンの吸収率と、リンを調節するしくみ」「カルシウムとマグネシウムの比を量で確かめる」から） -->
+<style>
+.vdmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.vdmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.vdmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.vdmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.vdmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.vdmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.vdmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.vdmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.vdmap .zl{font-size:15px;font-weight:900}
+.vdmap .nd rect{fill:var(--card);stroke-width:2}
+.vdmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.vdmap [data-id]{cursor:pointer}
+.vdmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.vdmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.vdmap .ez rect{fill:#fff;stroke:#C9CED8}
+.vdmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.vdmap .ez.inhg rect{stroke:#E4A9A2}
+.vdmap .ez.inhg text{fill:#B03A2E}
+.vdmap .my circle{fill:#E0A526}
+.vdmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.vdmap .note{font-size:12.5px;fill:var(--sub)}
+.vdmap .dim{opacity:.15;transition:opacity .2s}
+.vdmap .hl rect,.vdmap .hl circle{stroke:#111;stroke-width:3}
+.vdmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.vdmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.vdmap .panel h3{margin:0 0 8px;font-size:17px}
+.vdmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.vdmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.vdmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.vdmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.vdmap .board{grid-template-columns:1fr}.vdmap .panel{position:static}.vdmap svg{min-width:920px}.vdmap .swipe{display:block}}
+</style>
+<div class="vdmap">
+  <p class="lead">ビタミンDは皮膚と食事から入り、肝臓で貯蔵型の25(OH)D、腎臓で活性型の1,25(OH)2Dになります。活性型はPTH・FGF23とともに、腸・骨・腎臓でのカルシウムとリンの出入りを調節します。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="vdchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="vdsvg" viewBox="0 0 1200 910" role="img" aria-label="ビタミンDとカルシウムの調節の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="vdpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第8章・第9章の図「ビタミンDが活性型になるまで」「25(OH)Dの読み方」「ビタミンDの大規模試験と用量の目安」「カルシウムの分布と血中濃度の調節」「食品のリンの吸収率と、リンを調節するしくみ」「カルシウムとマグネシウムの比を量で確かめる」を簡略化したものです。赤い破線は抑える作用です。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {act:["ビタミンDの活性化","micro"], pth:["PTH","endo"], phos:["FGF23とリン","cell"], mg:["マグネシウム","neuro"], lab:["検査で見る","lab"], safe:["上限量と高カルシウム血症","warn"]};
+const ZONES = [
+  ["皮膚と食事",20,20,270,290,"skin"],["肝臓",310,20,220,290,"macro"],["腎臓",550,20,630,290,"lab"],
+  ["血液",20,330,680,180,"base"],["副甲状腺",720,330,460,180,"endo"],
+  ["小腸",20,530,600,220,"gut"],["骨",640,530,540,220,"cell"],["上限量と高カルシウム血症",20,770,1160,125,"micro"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  dhc:[155,75,"7-デヒドロコレステロール","skin","act"], pre:[155,145,"プレビタミンD3","skin","act"], d3:[155,215,"ビタミンD3","skin","act"], food:[155,272,"食事のD3・D2","skin","act"],
+  d25:[420,165,"25(OH)D（貯蔵型）","macro","act lab mg"], d125:[690,165,"1,25(OH)2D（活性型）","lab","act pth phos mg"], cyp24:[720,90,"CYP24A1で壊す","lab","act"], kt:[1030,165,"尿細管（カルシウムとリン）","lab","pth phos"],
+  mg:[90,470,"マグネシウム","base","mg"], ca:[300,410,"血漿カルシウム（約10mg/dL）","base","pth lab safe mg"], p:[640,470,"血清リン","base","phos lab"],
+  pth:[900,420,"PTH","endo","pth"],
+  gca:[200,620,"カルシウムの吸収","gut","act"], gp:[470,620,"リンの吸収","gut","act phos"],
+  bone:[880,610,"骨と歯（カルシウムの99%）","cell","pth"], fgf:[1095,700,"FGF23（骨の細胞）","cell","phos"],
+  ulD:[160,840,"ビタミンD：上限4,000IU/日","micro","safe"], ulCa:[440,840,"カルシウム：上限2,500mg/日","micro","safe"], ulMg:[760,840,"マグネシウム（食品以外）：上限350mg/日","micro","safe mg"], hca:[1070,840,"高カルシウム血症","micro","safe"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 抑える線か]
+  ["e_uvb","dhc","pre",155,110,205,110,"紫外線B","act",0],
+  ["e_heat","pre","d3",155,180,190,180,"体温","act",0],
+  ["e_dbp","d3","d25",300,200,290,196,"DBPに乗る","act",0],
+  ["e_food","food","d25",340,270,0,0,"","act",0],
+  ["e_25","d25","d125",555,165,555,128,"1α位を水酸化（CYP27B1）","act pth phos mg",0],
+  ["e_24","d125","cyp24",708,128,0,0,"","act",0],
+  ["e_kt","d125","kt",855,165,0,0,"","act",0],
+  ["e_gca","d125","gca",480,480,0,0,"","act",0],
+  ["e_gp","d125","gp",560,420,0,0,"","act phos",0],
+  ["e_gca2","gca","ca",240,520,0,0,"","act",0],
+  ["e_gp2","gp","p",560,560,0,0,"","phos",0],
+  ["e_bone","bone","ca",600,560,0,0,"","pth",0],
+  ["e_sense","ca","pth",640,400,790,410,"下がると増える","pth",0],
+  ["e_pthd","pth","d125",760,250,778,271,"活性化を進める","pth",0],
+  ["e_pthk","pth","kt",1000,330,0,0,"","pth",0],
+  ["e_pthb","pth","bone",895,520,893,500,"溶かし出す","pth",0],
+  ["e_fgfk","fgf","kt",1100,420,0,0,"","phos",0],
+  ["i_fgf","fgf","d125",1000,300,1006,445,"活性化を抑える","phos",1],
+  ["i_pth","d125","pth",900,230,0,0,"","pth",1],
+  ["e_mg","mg","d25",160,340,230,335,"水酸化酵素に必要とされる","mg",0]
+];
+const INFO = {
+  dhc:["皮膚で作られるビタミンD","皮膚ではコレステロールの前駆体である7-デヒドロコレステロールが紫外線B（UVB）を受けてプレビタミンD3になり、体温で形を変えてビタミンD3（コレカルシフェロール）になります。冬、高緯度、屋内中心の生活、日焼け止め、濃い肌の色、高齢（皮膚で作る力が落ちる）では25(OH)Dが下がります。",[[it("08-17"),"ビタミンDはホルモン"],[it("08-18"),"25(OH)Dで状態を読む"]]],
+  pre:["プレビタミンD3","7-デヒドロコレステロールが紫外線Bを受けてできます。体温で形を変えてビタミンD3になります。",[[it("08-17"),"ビタミンDはホルモン"]]],
+  d3:["ビタミンD3（コレカルシフェロール）","皮膚で作られたビタミンD3も食事のビタミンDも、そのままではほとんど働きません。ビタミンD結合たんぱく（DBP）に乗って血液で運ばれ、肝臓へ向かいます。顔と両手の甲を晴れた日の正午に出して5.5μgを作る時間は、数値計算の試算で7月のつくばなら約3.5分、12月の札幌なら約76分です。",[[it("08-17"),"ビタミンDはホルモン"],[it("08-18"),"25(OH)Dで状態を読む"]]],
+  food:["食事のビタミンD","魚にD3（コレカルシフェロール）が、干ししいたけやきくらげなど日に当てたきのこにD2（エルゴカルシフェロール）が多く含まれます。鮭100gで約1,200IU、サバ缶1缶（190g）で約880IUが摂れます。日本人の食事摂取基準（2025年版）の成人の目安量は9.0μg（360IU）/日です。",[[it("08-17"),"ビタミンDはホルモン"],[it("08-19"),"補い方と大規模試験"]]],
+  d25:["25(OH)D（貯蔵型）","肝臓で25位が水酸化されてできます（主な酵素はCYP2R1）。血液中に最も多い貯蔵型で、半減期は2〜3週間と長く、日光で作った分と食事・サプリで摂った分の数週間の平均を表します。ビタミンDが足りているかはこの25(OH)Dで判断します。日本の判定指針は30ng/mL以上を充足、20ng/mL以上30ng/mL未満を不足、20ng/mL未満を欠乏とし、東京の健診受診者5,518人では98%が30ng/mL未満でした。",[[it("08-18"),"25(OH)Dで状態を読む"],[it("08-17"),"ビタミンDはホルモン"],[ar("vitamin-d"),"記事：ビタミンDの読み方と基準値"]]],
+  target:["40〜60ng/mLという目標","分子栄養医学の臨床では、25(OH)Dの40〜60ng/mLを目標とする立場があります。観察研究にもとづく目標で、補充試験で確かめられた値ではなく、経験的な仮説（検証されていない）です。米国内分泌学会の2024年の指針は、健康な人に一律に測ることを勧めておらず、目標とする値も定めていません。",[[it("08-18"),"25(OH)Dで状態を読む"],[ar("vitamin-d"),"記事：ビタミンDの読み方と基準値"]]],
+  d125:["1,25(OH)2D（活性型）","腎臓で1α位が水酸化されてできます（CYP27B1）。核のビタミンD受容体（VDR）にRXRと対になって結合し、遺伝子の発現を変えるホルモンとして働きます。主な仕事は血液のカルシウムとリンを保つことで、小腸で両者の吸収を高め、腎臓でカルシウムの再吸収を促し、PTHとともに骨からカルシウムを動員し、副甲状腺ではPTHの分泌を抑えます。半減期は数時間から半日と短く、欠乏がかなり進むまで下がらないので、状態の指標になりません。",[[it("08-17"),"ビタミンDはホルモン"],[it("08-18"),"25(OH)Dで状態を読む"]]],
+  cyp24:["CYP24A1","余った活性型は、CYP24A1が24位を水酸化して壊します。活性型の量はこうして細かく調節されているので、足りているかどうかの目安にはなりません。",[[it("08-17"),"ビタミンDはホルモン"]]],
+  kt:["尿細管（カルシウムとリン）","PTHと活性型ビタミンDは、尿細管でカルシウムの再吸収を高めます。リンは逆で、FGF23とPTHが再吸収の輸送体（NaPi-IIa・IIc）を減らし、尿への排泄を増やします。FGF23は腎臓で補助受容体のクロトーと組んで働きます。",[[it("09-21"),"カルシウムの働きと調節"],[it("09-23"),"リン ― 摂りすぎの時代"]]],
+  mg:["マグネシウム","体に約25gあり、50〜60%が骨にあります。肝臓と腎臓でビタミンDを活性型にする水酸化酵素もマグネシウムを必要とするとされますが、根拠の多くは動物や細胞の実験と、欠乏の患者の観察です。約180人の無作為化試験では、マグネシウムを補うと25(OH)Dが30ng/mL前後の人では上がり、それより高い人では下がりました。カルシウムチャネルを抑え、カルシウムポンプを動かすので「天然のカルシウム拮抗薬」と呼ばれます。",[[it("09-18"),"マグネシウムの働き"],[it("08-17"),"ビタミンDはホルモン"],[ar("magnesium"),"記事：マグネシウムの不足と上限"]]],
+  ratio:["カルシウムとマグネシウムの比","2対1や1対1で摂るとよいという考え方は、経験的な仮説（検証されていない）です。食事摂取基準の推奨量は30〜49歳の男性でカルシウム750mgとマグネシウム380mg、女性で650mgと290mgで、比はおよそ2対1です。1対1のサプリでカルシウムを500mg摂るとマグネシウムも500mgになり、通常の食品以外からの耐容上限量（成人350mg/日）を超えます。続けるなら、下痢の有無を見ながら腎機能（eGFR）と血清マグネシウムを定期的に測ります。",[[it("09-22"),"カルシウムのサプリと心血管・結石"],[it("09-18"),"マグネシウムの働き"]]],
+  ca:["血漿カルシウム","約10mg/dLの狭い幅に保たれ、下がるとPTHが出て骨から溶かし出し、腎臓で再吸収を高めます。骨の貯金を崩してでも守られるので、血清カルシウムが正常でも摂取が足りているとはいえません。働くのは約半分のイオン化カルシウムで、アルブミンが4g/dLより低いときは、補正カルシウム＝実測値＋（4－アルブミン）で読みます。",[[it("09-21"),"カルシウムの働きと調節"]]],
+  p:["血清リン","リンは約85%が骨と歯にあり、残りはATP、DNAとRNA、細胞膜のリン脂質の成分になります。FGF23とPTHが尿への排泄を増やし、活性型ビタミンDが腸からの吸収を高めて調節します。腎機能が落ちるとまずFGF23が上がり、進むと二次性副甲状腺機能亢進症と高リン血症が加わって、血管の石灰化と骨の異常につながります。",[[it("09-23"),"リン ― 摂りすぎの時代"]]],
+  pth:["PTH（副甲状腺ホルモン）","血液のカルシウムが下がると副甲状腺から出ます。骨からカルシウムを溶かし出し、腎臓の尿細管で再吸収を高め、腎臓で活性型ビタミンDを作らせます。リンについては尿への排泄を増やします。カルシウムの不足が続くとPTHが高いまま骨から溶け出す量が増え、骨量が減ります。",[[it("09-21"),"カルシウムの働きと調節"],[it("08-17"),"ビタミンDはホルモン"]]],
+  bone:["骨と歯","成人の体には約1kgのカルシウムがあり、その99%がリンとともにヒドロキシアパタイトとして骨と歯をつくります。骨は体を支える器官であり、カルシウムの貯蔵庫でもあります。ビタミンDが欠乏すると、小児ではくる病、成人では骨軟化症になり、どちらもALPが上がります。",[[it("09-21"),"カルシウムの働きと調節"],[it("08-17"),"ビタミンDはホルモン"]]],
+  fgf:["FGF23","骨の細胞が出すホルモンです。腎臓で補助受容体のクロトーと組み、リンの再吸収の輸送体（NaPi-IIa・IIc）を減らして尿への排泄を増やし、活性型ビタミンDの産生も抑えます。鉄欠乏性貧血に鉄を静脈注射した試験では、カルボキシマルトース第二鉄で約75%に低リン血症が起き、これはFGF23を上げることで起こります。",[[it("09-23"),"リン ― 摂りすぎの時代"],[it("08-17"),"ビタミンDはホルモン"]]],
+  gca:["腸でのカルシウムの吸収","上部小腸の能動輸送では、活性型ビタミンDが作らせるカルビンディンがカルシウムを血液側へ運びます。この経路は摂取が少ないときや妊娠・授乳期に高まり、閉経後には下がります。小腸全体の受動輸送はビタミンDに関係なく摂取量に比例します。吸収率は成人で25〜35%で、シュウ酸・フィチン酸・リン酸塩が吸収を妨げます。",[[it("09-21"),"カルシウムの働きと調節"]]],
+  gp:["腸でのリンの吸収","活性型ビタミンDは腸の輸送体（NaPi-IIb）を増やしてリンの吸収を高めます。肉や魚の有機リンは40〜60%が吸収され、穀物や豆のフィチン酸の形は吸収が低く、食品添加物の無機リン（リン酸塩）はほぼ全部が吸収されえます。",[[it("09-23"),"リン ― 摂りすぎの時代"]]],
+  ulD:["ビタミンDの耐容上限量","日本人の食事摂取基準（2025年版）では、成人の耐容上限量が100μg（4,000IU）/日です。骨粗鬆症のない55〜70歳の311人に400・4,000・10,000IU/日を3年与えた試験では、高用量ほど橈骨の骨密度の低下が大きく、骨強度の利益もありませんでした。教科書では、欠乏のない人に上限を超える量を勧めません。欠乏の是正に上限を超える量を短く使うときは、開始前に25(OH)D・血清カルシウム・腎機能を測り、期間中も血清カルシウムと腎機能を確かめ、約3か月後に上限内の量に戻します。",[[it("08-19"),"補い方と大規模試験"],[ar("vitamin-d"),"記事：ビタミンDの読み方と基準値"]]],
+  dose:["経験的に使われる量","一部の臨床では2,000〜5,000IU/日や、最初の1か月だけ10,000IU/日を使うことがあります。経験的な仮説（検証されていない）で、大規模試験で効果が確かめられた量ではありません。1,000IU/日で25(OH)Dが約10ng/mL上がるというのも経験的な目安で、肥満の人では上がりにくいとされます。年1回50万IUを飲ませた試験では、70歳以上の女性で転倒が15%、骨折が26%増えました。",[[it("08-19"),"補い方と大規模試験"]]],
+  ulCa:["カルシウムの耐容上限量","18歳以上で2,500mg/日で、カルシウム・アルカリ症候群の症例報告から決められました。食事で推奨量を目指して足りない分だけをサプリで補い、サプリは1回500mg以下にして食事と一緒に飲みます。腎結石は食事のカルシウムで減り、サプリで増えます。",[[it("09-22"),"カルシウムのサプリと心血管・結石"],[it("09-21"),"カルシウムの働きと調節"]]],
+  ulMg:["マグネシウムの耐容上限量（通常の食品以外）","成人で350mg/日で、下痢を指標に決められた値です。腎機能が落ちた人や高齢者では高マグネシウム血症も起こりえます。2対1のサプリでも、緩下剤の酸化マグネシウムやほかのサプリと合わせると超えることがあります。",[[it("09-22"),"カルシウムのサプリと心血管・結石"],[ar("magnesium"),"記事：マグネシウムの不足と上限"]]],
+  hca:["高カルシウム血症","ビタミンDの過剰の害は高カルシウム血症で、食欲不振、多尿、腎結石、腎障害として現れます。便秘・口の渇き・吐き気も出て、進むと腎機能の低下や意識の障害に至ります。高齢者とビタミンDを併用する人は起こしやすく、活性型ビタミンD製剤を飲む人ではとくに注意します。サルコイドーシスなどの肉芽腫性疾患、原発性副甲状腺機能亢進症、サイアザイド系利尿薬やカルシウムのサプリとの併用では、少ない量のビタミンDでも注意し、血清カルシウム（アルブミンが低ければ補正値）と腎機能を定期的に測ります。",[[it("08-19"),"補い方と大規模試験"],[it("09-22"),"カルシウムのサプリと心血管・結石"]]],
+  e_25:["腎臓での活性化（CYP27B1）","血液のカルシウムが下がってPTHが増えたときや、リンが下がったときに進みます。FGF23と1,25(OH)2D自身はこれを抑えます。進んだ慢性腎臓病では腎臓での活性化が落ちるため、二次性副甲状腺機能亢進症の治療には活性型製剤が使われます。",[[it("08-17"),"ビタミンDはホルモン"]]],
+  e_mg:["マグネシウムと水酸化酵素","肝臓と腎臓の水酸化酵素はマグネシウムを必要とするとされます。根拠の多くは動物や細胞の実験と、欠乏の患者の観察で、試験の裏づけはまだ約180人の規模に限られます。ビタミンDを補う人では、食事のマグネシウムが足りているかも確かめます。",[[it("09-18"),"マグネシウムの働き"],[it("08-17"),"ビタミンDはホルモン"]]],
+  i_pth:["活性型ビタミンD → PTHを抑える","1,25(OH)2Dは副甲状腺でPTHの分泌を抑えます。",[[it("08-17"),"ビタミンDはホルモン"]]],
+  i_fgf:["FGF23 → 活性化を抑える","FGF23は腎臓での活性型ビタミンDの産生を抑えます。",[[it("09-23"),"リン ― 摂りすぎの時代"],[it("08-17"),"ビタミンDはホルモン"]]],
+  c_act:["ビタミンDの活性化","皮膚（紫外線B）と食事から入ったビタミンDは、肝臓で25(OH)D、腎臓で1,25(OH)2Dになります。測るのは半減期の長い25(OH)Dです。活性型は小腸でカルシウムとリンの吸収を高めます。腎臓のほかにも、マクロファージや皮膚の細胞は血液の25(OH)Dからその場で活性型を作ります。",[[it("08-17"),"ビタミンDはホルモン"],[it("08-18"),"25(OH)Dで状態を読む"]]],
+  c_pth:["PTH","血漿カルシウムが下がるとPTHが出て、骨から溶かし出し、腎臓で再吸収を高め、活性型ビタミンDを作らせます。活性型ビタミンDは腸からの吸収を高め、PTHの分泌を抑えます。甲状腺のカルシトニンは骨からの溶け出しを抑えますが、成人のヒトでの働きは小さいとされます。",[[it("09-21"),"カルシウムの働きと調節"],[it("08-17"),"ビタミンDはホルモン"]]],
+  c_phos:["FGF23とリン","血中のリンは、FGF23・PTH・活性型ビタミンDの3つで調節されます。FGF23とPTHは腎臓でリンの排泄を増やし、活性型ビタミンDは腸での吸収を高めます。ふつうの食事でリンが不足することはまずなく、添加物の無機リンが摂りすぎの元になります。低栄養の人に急に栄養を入れると低リン血症が起きるので、開始前と最初の数日に血清リン・カリウム・マグネシウムを測ります。",[[it("09-23"),"リン ― 摂りすぎの時代"]]],
+  c_mg:["マグネシウム","ビタミンDを活性型にする水酸化酵素はマグネシウムを必要とするとされます。カルシウムとの比を2対1や1対1にするという考え方は経験的な仮説（検証されていない）で、1対1のサプリではマグネシウムが耐容上限量を超えることがあります。",[[it("09-18"),"マグネシウムの働き"],[it("09-22"),"カルシウムのサプリと心血管・結石"],[ar("magnesium"),"記事：マグネシウムの不足と上限"]]],
+  c_lab:["検査で見る","ビタミンDの状態は25(OH)Dで読み、1,25(OH)2Dは指標にしません。25(OH)Dの測定に保険が使えるのは、くる病・骨軟化症の診断と経過観察、原発性骨粗鬆症で薬の方針を決めるときで、健康な人の確認のための測定は対象外です。冬から春先は低く、夏から秋は高く出るので、経過は同じ季節の値で比べます。血清カルシウムはアルブミンで補正し、リン・ALP・25(OH)D（必要ならPTH）と合わせて読みます。",[[it("08-18"),"25(OH)Dで状態を読む"],[it("09-21"),"カルシウムの働きと調節"],[ar("vitamin-d"),"記事：ビタミンDの読み方と基準値"]]],
+  c_safe:["上限量と高カルシウム血症","耐容上限量は、ビタミンD 100μg（4,000IU）/日、カルシウム2,500mg/日、通常の食品以外からのマグネシウム350mg/日です。活性型ビタミンD製剤と活性型の外用薬は腎臓での調節を受けずに働くので、天然型のビタミンDの補給とは別物です。高カルシウム血症と腎障害に注意し、使用中は血清カルシウムとクレアチニンを定期的に確かめます。中毒は25(OH)Dが150ng/mLを超えた例で多く報告されますが、それより低ければ安全という線ではありません。",[[it("08-19"),"補い方と大規模試験"],[it("08-17"),"ビタミンDはホルモン"],[it("09-22"),"カルシウムのサプリと心血管・結石"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("vdsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="vda" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="vdi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, inh]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (inh ? " inhg" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: inh ? "inh" : "ed", "marker-end": inh ? "url(#vdi)" : "url(#vda)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y, ch) => { const g = el("g", {class: "my", "data-id": id, "data-ch": ch}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("target", 480, 205, "lab"); myth("ratio", 170, 470, "mg"); myth("dose", 290, 840, "safe");
+const note = (x, y, s, a) => { el("text", {x, y, class: "note", "text-anchor": a || "start"}).textContent = s; };
+note(420, 75, "25位を水酸化（CYP2R1）", "middle"); note(420, 95, "半減期2〜3週間・測るのはこれ", "middle");
+
+note(1030, 100, "カルシウムの再吸収↑（PTH・活性型D）", "middle"); note(1030, 120, "リンの排泄↑（FGF23・PTH）", "middle");
+note(300, 372, "骨を崩してでも濃度を守る", "middle");
+note(880, 650, "リンとともにヒドロキシアパタイト", "middle");
+note(40, 690, "能動輸送：カルビンディン（活性型Dで作られる）"); note(40, 710, "受動輸送：摂取量に比例。吸収率は成人で25〜35%");
+note(40, 885, "カルシウムのサプリは高齢者とビタミンDの併用で高カルシウム血症を起こしやすい。活性型ビタミンD製剤はとくに注意");
+const panel = document.getElementById("vdpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>ビタミンDは肝臓と腎臓で2回水酸化されて活性型になり、PTH・FGF23とともに血液のカルシウムとリンを保ちます。測るのは貯蔵型の25(OH)Dです。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("vdchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/08-17.html">ビタミンDはホルモン</a></li><li><a href="../items/08-18.html">25(OH)Dで状態を読む</a></li><li><a href="../items/08-19.html">補い方と大規模試験</a></li><li><a href="../items/09-18.html">マグネシウムの働き</a></li><li><a href="../items/09-21.html">カルシウムの働きと調節</a></li><li><a href="../items/09-22.html">カルシウムのサプリと心血管・結石</a></li><li><a href="../items/09-23.html">リン ― 摂りすぎの時代</a></li><li><a href="../articles/vitamin-d.html">記事：日本人の98%が「充足」に届かない？ 25(OH)Dの読み方と基準値</a></li><li><a href="../articles/magnesium.html">記事：血清Mgが基準内なら足りている？ Mg不足の原因と見つけ方、補い方</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第8章「ビタミンDはホルモン」「25(OH)Dで状態を読む」「補い方と大規模試験」、第9章「マグネシウムの働き」「カルシウムの働きと調節」「カルシウムのサプリと心血管・結石」「リン ― 摂りすぎの時代」と図「ビタミンDが活性型になるまで」「25(OH)Dの読み方」「ビタミンDの大規模試験と用量の目安」「カルシウムの分布と血中濃度の調節」「食品のリンの吸収率と、リンを調節するしくみ」「カルシウムとマグネシウムの比を量で確かめる」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>
