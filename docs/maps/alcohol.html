@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>アルコールの代謝と遺伝子のマップ｜栄養医学ペディア</title>
+<meta name="description" content="エタノールが肝臓でADH（ADH1B）によりアセトアルデヒドに、ALDH2により酢酸に分解される流れに、日本人に多い型とその頻度、フラッシング反応、型ごとの食道がんのリスク、安全な飲酒量は示せないこと、NADH/NAD⁺比が上がって糖新生が抑えられるしくみを重ねた図。ADH1B・ALDH2・がんと飲酒量・肝臓の代謝・遺伝子検査の読み方を選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/alcohol.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="アルコールの代謝と遺伝子のマップ｜栄養医学ペディア">
+<meta property="og:description" content="エタノールが肝臓でADH（ADH1B）によりアセトアルデヒドに、ALDH2により酢酸に分解される流れに、日本人に多い型とその頻度、フラッシング反応、型ごとの食道がんのリスク、安全な飲酒量は示せないこと、NADH/NAD⁺比が上がって糖新生が抑えられるしくみを重ねた図。ADH1B・ALDH2・がんと飲酒量・肝臓の代謝・遺伝子検査の読み方を選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/alcohol.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-lab">
+    <div class="tags g-lab"><span class="cat">回路マップ</span></div>
+    <h1>アルコールの代謝と遺伝子のマップ</h1>
+    <!-- SOURCES keys=15-08,15-05,04-09,04-08,05-12,15-06,15-02,08-22 figs=ミト_飲酒と糖新生,糖_アルデヒドと解毒,遺_APOE_ALDH2_FTO_VDR -->
+<!-- アルコールの代謝と遺伝子のマップ（中身は教科書 15-2「アルコールの代謝 ― ADH1BとALDH2」「APOE・ALDH2・FTO・VDRなど」、15-1「消費者向け遺伝子検査と医療の遺伝学的検査」、15-3「結果の読み方」、4-2「糖新生」「脂肪酸を燃やす」、5-4「糖化を進めるアルデヒドと解毒」、8-8「血液検査でビタミンを読む」と図「飲酒と糖新生」「糖化を進めるアルデヒドと解毒」「APOE・ALDH2・FTO・VDRの比較」から） -->
+<style>
+.almap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.almap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.almap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.almap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.almap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.almap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.almap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.almap .zl{font-size:15px;font-weight:900}
+.almap .nd rect{fill:var(--card);stroke-width:2}
+.almap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.almap [data-id]{cursor:pointer}
+.almap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.almap .fb{fill:none;stroke:#7C69B5;stroke-width:1.8;stroke-dasharray:5 4}
+.almap .ez rect{fill:#fff;stroke:#C9CED8}
+.almap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.almap .my circle{fill:#E0A526}
+.almap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.almap .note{font-size:12.5px;fill:var(--sub)}
+.almap .big{font-size:13.5px;font-weight:800;fill:var(--ink)}
+.almap .dim{opacity:.15;transition:opacity .2s}
+.almap .hl rect,.almap .hl circle{stroke:#111;stroke-width:3}
+.almap .hl .note{fill:var(--ink)}
+.almap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.almap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.almap .panel h3{margin:0 0 8px;font-size:17px}
+.almap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.almap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.almap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.almap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.almap .board{grid-template-columns:1fr}.almap .panel{position:static}.almap svg{min-width:920px}.almap .swipe{display:block}}
+</style>
+<div class="almap">
+  <p class="lead">飲んだエタノールが肝臓でアセトアルデヒド、酢酸と分解される流れに、日本人に多いADH1BとALDH2の型、フラッシング反応、食道がんのリスク、肝臓の糖新生への影響を重ねた図です。遺伝子型にかかわらず、安全な飲酒量は示されていません。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="alchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="alsvg" viewBox="0 0 1200 945" role="img" aria-label="アルコールの代謝と遺伝子の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="alpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第15章・第4章・第5章の項目と、図「飲酒と糖新生」「糖化を進めるアルデヒドと解毒」「APOE・ALDH2・FTO・VDRの比較」をもとに簡略化したものです。紫の破線は、遺伝子の型がその段階の酵素の働きを変えることを示します。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {adh1b:["ADH1B","lab"], aldh2:["ALDH2","neuro"], cancer:["がんと飲酒量","endo"], liver:["肝臓の代謝","macro"], test:["遺伝子検査の読み方","cell"]};
+const ZONES = [
+  ["酵素の遺伝子の型（日本人に多い型）",20,20,1160,165,"lab"],["肝臓（エタノールの分解）",20,200,1160,245,"macro"],
+  ["飲酒と糖新生（肝臓）",20,465,450,325,"macro"],["フラッシング反応",490,465,330,325,"skin"],["がんと飲酒量",840,465,340,325,"endo"],
+  ["遺伝子検査の読み方",20,805,1160,125,"cell"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  adh1b:[350,80,"ADH1B（rs1229984）","lab","adh1b"], aldh2:[830,80,"ALDH2（rs671）","neuro","aldh2"], dep:[1090,80,"依存症のなりやすさ","lab","adh1b aldh2"],
+  eth:[120,265,"エタノール","macro","liver"], ald:[580,265,"アセトアルデヒド","macro","adh1b aldh2 liver cancer"], ace:[1040,265,"酢酸","macro","aldh2 liver"],
+  cyp:[150,345,"CYP2E1（習慣的な飲酒で誘導）","macro","liver"], ros:[150,410,"活性酸素で肝臓を傷める","macro","liver"],
+  age:[900,365,"たんぱく質を修飾（AGEs・ALEs）","macro","liver"],
+  ratio:[200,525,"NADH/NAD⁺比が上がる","macro","liver"], fat:[385,525,"脂肪肝","macro","liver"],
+  lac:[115,600,"乳酸→ピルビン酸","macro","liver"], mal:[340,600,"リンゴ酸→オキサロ酢酸","macro","liver"],
+  gng:[230,705,"糖新生が抑えられる","macro","liver"], hypo:[230,765,"空腹で飲むと低血糖を起こしやすい","macro","liver"],
+  flush:[670,525,"フラッシング反応","skin","aldh2 adh1b test"], pk:[670,640,"血中のアセトアルデヒドの最高値","skin","aldh2"], noflush:[670,750,"赤くならない＝分解が速い、ではない","skin","adh1b test"],
+  cancer:[1010,530,"食道がんのリスク","endo","cancer aldh2 adh1b"], safe:[1010,700,"安全な飲酒量は示せない","endo","cancer test"],
+  q2:[190,865,"2問の問診（感度約9割）","cell","test aldh2"], adv:[520,865,"どの型でも量を減らす助言は同じ","cell","test cancer"],
+  endo:[830,865,"食道と咽頭の内視鏡検査を検討","cell","test cancer aldh2"], supp:[1060,865,"型でサプリを選ばない","cell","test"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン]
+  ["e_adh","eth","ald",350,265,350,237,"ADH1B：NAD⁺→NADH","adh1b liver"],
+  ["e_aldh","ald","ace",830,265,830,237,"ALDH2：NAD⁺→NADH","aldh2 liver"],
+  ["e_cyp","eth","cyp",125,310,0,0,"","liver"],
+  ["e_ros","cyp","ros",150,378,0,0,"","liver"],
+  ["e_age","ald","age",700,370,690,349,"処理しきれない分","liver"],
+  ["e_flush","ald","flush",600,420,611,410,"ALDH2*2でたまる","aldh2"],
+  ["e_cancer","ald","cancer",850,540,0,0,"","cancer"],
+  ["e_fat","ratio","fat",320,525,0,0,"","liver"],
+  ["e_lac","ratio","lac",150,570,0,0,"","liver"],
+  ["e_mal","ratio","mal",300,565,0,0,"","liver"],
+  ["e_lg","lac","gng",150,665,140,642,"糖新生と逆向き","liver"],
+  ["e_mg","mal","gng",320,665,330,642,"糖新生と逆向き","liver"],
+  ["e_hypo","gng","hypo",230,735,0,0,"","liver"]
+];
+const INFO = {
+  adh1b:["ADH1B（rs1229984）","エタノールをアセトアルデヒドに変えるアルコール脱水素酵素（ADH）の遺伝子の一つで、ADH1B*2が働きの強い型です。弱い型を2本持つADH1B*1/*1の酵素は、ADH1B*2/*2に比べて試験管での最大の反応速度が約40分の1です。日本人の約7%、欧州系の約9割がこの型を持ちます。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  aldh2:["ALDH2（rs671）","ミトコンドリアでアセトアルデヒドを酢酸に変える酵素の遺伝子です。504番目のアミノ酸がグルタミン酸からリシンに変わる型（ALDH2*2）を日本人の約4割が持ち、ヘテロ35%、ホモ7%という報告があります。4つの分子が組んで働く酵素なので、変わった分子が混じるとヘテロでも働きが大きく落ち、ホモではほぼなくなります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  dep:["飲む量と依存のなりやすさ","この2つの型は、飲む量と依存のなりやすさを変えます。ALDH2*2とADH1B*2はアルコール依存症のリスクを下げ、オッズ比は約0.2〜0.4です。逆にADH1B*1/*1は日本人のアルコール依存症の約30%に見られます。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  eth:["エタノール","飲んだエタノールは主に肝臓で2段階に分解されます。国際がん研究機関（IARC）は、酒に含まれるエタノールと、飲酒に伴うアセトアルデヒドを、ヒトに発がん性があるグループ1に分類しています。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"]]],
+  ald:["アセトアルデヒド","ADHでエタノールからでき、ALDH2で酢酸になります。ALDH2*2を持つ人は少しの飲酒でアセトアルデヒドがたまり、フラッシング反応が起こります。飲酒に伴うアセトアルデヒドはIARCのグループ1です。糖化を進めるアルデヒドの出どころの一つでもあります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  ace:["酢酸","ミトコンドリアのALDH2がアセトアルデヒドを酢酸に変えます。この段階でもNAD⁺がNADHになります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"]]],
+  e_adh:["ADH（アルコール脱水素酵素）","エタノールをアセトアルデヒドに変え、NAD⁺がNADHになります。ADH1B*2は働きの強い型です。ADH1B*1/*1が重なると、飲んだ直後のアセトアルデヒドの急な上昇が起こりにくいためと考えられ、顔が赤くなりにくくなります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"]]],
+  e_aldh:["ALDH2（アルデヒド脱水素酵素）","ミトコンドリアでアセトアルデヒドを酢酸に変えます。NAD⁺を使うので、アルデヒドの解毒にはナイアシン（NAD⁺の材料）が関わります。ALDH2*2ではヘテロでも働きが大きく落ちます。遺伝子型に合わせたサプリでアセトアルデヒドの害を防げることを示した試験はありません。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  cyp:["CYP2E1（MEOS）","飲酒が習慣になると、肝臓のCYP2E1（MEOSの主な酵素）が誘導され、エタノールを分解する経路に加わります。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"],[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  ros:["活性酸素","誘導されたCYP2E1により、飲むたびに活性酸素が増えて肝臓を傷める原因になります。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  age:["アルデヒドと糖化","体内で糖化を強く進めるのは、反応性の高いアルデヒドです。出どころは糖・脂質・酒・たばこの4つで、飲酒ではアセトアルデヒドが加わります。アセトアルデヒドなどはALDHがNAD⁺を使って酢酸などに酸化し、処理しきれない分はたんぱく質のリジン・アルギニンを修飾してAGEs・ALEsになります。",[[it("05-12"),"糖化を進めるアルデヒドと解毒"],[it("05-11"),"糖化"]]],
+  ratio:["NADH/NAD⁺比が上がる","ADHとALDHのどちらの段階でもNAD⁺がNADHに還元されるので、飲酒で肝臓のNADH/NAD⁺比は細胞質でもミトコンドリアでも上がります。その結果、糖新生が抑えられ、β酸化とTCA回路も滞ります。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"],[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  fat:["脂肪肝","NADH/NAD⁺比が上がると、β酸化の第3段階が進みにくくなり、TCA回路でNAD⁺を使う3つの段階（イソクエン酸、α-ケトグルタル酸、リンゴ酸の脱水素）も滞ります。燃やされなかった脂肪酸は肝臓にたまっていきます。これが飲酒で脂肪肝ができるしくみの一つです。",[[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"],[ar("liver-enzymes"),"記事：AST・ALT・γ-GTPはどう読む？"]]],
+  lac:["乳酸→ピルビン酸","乳酸をピルビン酸に変えるLDHの反応ではNAD⁺が水素を受け取るので、NAD⁺が減ってNADHが増えると反応が進みにくくなります。乳酸は糖新生の材料です。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"]]],
+  mal:["リンゴ酸→オキサロ酢酸","糖新生に必要なリンゴ酸からオキサロ酢酸への反応も、肝臓のNADH/NAD⁺比が上がると逆向きに傾きます。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"]]],
+  e_lg:["糖新生と逆向きに傾く","NADH/NAD⁺比が上がると、乳酸からピルビン酸へ、リンゴ酸からオキサロ酢酸へという糖新生に必要な反応がどちらも逆向きに傾き、糖新生が抑えられます。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"]]],
+  gng:["糖新生が抑えられる","食事の糖が入らない時間が続くと、肝臓は糖以外の材料からブドウ糖を作って血糖を保ちます（糖新生）。飲酒でNADH/NAD⁺比が上がると、糖新生に必要な反応が逆向きに傾き、糖新生が抑えられます。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"],[it("05-06"),"糖新生と、糖を作れるアミノ酸"]]],
+  hypo:["空腹での飲酒と低血糖","肝臓のグリコーゲンが減っている空腹時は、血糖を糖新生に頼っています。そのため食事をとらずに飲むと低血糖を起こしやすくなります。インスリンやSU薬を使っている人には、このことを伝えます。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"],[ar("hypoglycemia"),"記事：分子栄養医学の「低血糖症」と一般の低血糖は何が違う？"]]],
+  flush:["フラッシング反応","ALDH2*2を持つ人は少しの飲酒でアセトアルデヒドがたまり、顔の紅潮・動悸・吐き気が起こります。厚生労働省の指針は、日本でフラッシング反応を起こす人を41%程度としています。低活性型の人の約9割、活性型の人の約1割は飲酒で顔が赤くなります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  pk:["血中のアセトアルデヒド","体重1kgあたり0.1gのエタノールを飲んだヘテロとホモでは、その8倍の0.8gを飲んだ活性型のホモに比べて、血中のアセトアルデヒドの最高値がそれぞれ約5倍と約18倍だったという報告があります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  noflush:["赤くならない人","ADH1B*1/*1が重なると顔が赤くなりにくくなります。ALDH2*1/*2とADH1B*1/*1を併せ持つがんのない日本人男性では、28%が一度も赤くなったことがないと答えました。飲み続けるうちに赤くならなくなる人もいます。顔が赤くならないことは、分解が速いことの証明になりません。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  e_flush:["アセトアルデヒドがたまる","ALDH2*2では、ヘテロでも酢酸に変える働きが大きく落ちるので、少しの飲酒でアセトアルデヒドがたまります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  e_cancer:["アセトアルデヒドとがん","飲酒に伴うアセトアルデヒドは、IARCがヒトに発がん性があるグループ1に分類しています。ALDH2のヘテロは飲酒で食道がんのリスクが大きく上がります。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  cancer:["食道がんのリスク","研究をまとめた解析では、活性型のホモに比べてALDH2のヘテロは食道がんのオッズ比が3.19と高く、ほとんど飲めないホモは0.36と低いものでした。飲めないために飲酒量が少ないホモでがんが少ないことは、飲酒が食道がんのリスクを上げることを支える有力な根拠とされます。食道がんの日本人男性234人とがんのない男性634人を比べた症例対照研究では、オッズ比はALDH2のヘテロだけで7.36、ADH1B*1/*1だけで4.11、両方で30.1でした。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  safe:["安全な飲酒量","世界の疾病負担の研究は、健康への害を最も小さくする飲酒量を0と推計しました。のちの解析では年齢と地域で異なり、15〜39歳では1日0〜0.6杯（1杯は純アルコール10g）、40歳以上では0.1〜1.9杯と推計されました。世界保健機関（WHO）の職員らは2023年の論評で、がんと健康にとって安全と言える飲酒量は示せないとしました。遺伝子型が「強い型」でも、安全な飲酒量が保証されるわけではありません。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  q2:["2問の問診","「今ビールをコップ1杯飲むと顔が赤くなるか」「飲み始めて1〜2年のころに赤くなったか」のどちらかに当てはまれば、低活性型を約9割の感度で見分けられます。飲み続けるうちに赤くならなくなる人がいるので、2問目が必要です。遺伝子検査をしなくても問診で見当がつきます。",[[it("15-05"),"APOE・ALDH2・FTO・VDRなど"],[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  adv:["量を減らす助言は型で変えない","遺伝子検査をしなくても、2問の問診と飲酒量を聞きます。赤くならない人でも、遺伝子検査で「強い型」と出た人でも、量を減らす助言は変えません。「お酒に強い体質」を理由に飲酒量を増やしません。飲酒で大きくなるMCVも、量を聞くきっかけにします。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("08-22"),"血液検査でビタミンを読む"],[ar("red-blood-cells"),"記事：Hb・MCV・RDW・網赤血球で貧血をどう読む？"]]],
+  endo:["内視鏡検査を検討する人","赤くなる人・以前は赤くなった人、ALDH2*2とわかっている人で飲酒と喫煙が続くときは、食道と咽頭の内視鏡検査を検討します。飲酒で顔が赤くなる人、以前は赤くなった人には、飲酒を控えるよう勧めます。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  supp:["遺伝子型でサプリを選ばない","遺伝子型に合わせたサプリでアセトアルデヒドの害を防げることを示した試験はなく、教科書では勧めません。遺伝子型ごとにサプリメントの種類や量を決める助言は、経験的な仮説（検証されていない）です。遺伝子型より表現型を治療の目安にします。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-02"),"消費者向け遺伝子検査と医療の遺伝学的検査"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  c_adh1b:["ADH1B","エタノールをアセトアルデヒドに変える段階の遺伝子です。ADH1B*2が働きの強い型で、弱い型のADH1B*1/*1は日本人の約7%、欧州系の約9割にあります。ADH1B*1/*1が重なると顔が赤くなりにくくなる一方、食道がんのオッズ比はALDH2のヘテロと両方で30.1になりました。ADH1B*1/*1は日本人のアルコール依存症の約30%に見られます。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"]]],
+  c_aldh2:["ALDH2","アセトアルデヒドを酢酸に変える段階の遺伝子です。ALDH2*2は日本人の約4割が持ち、ヘテロでも働きが大きく落ちます。少しの飲酒でアセトアルデヒドがたまってフラッシング反応が起こり、ヘテロでは飲酒で食道がんのリスクが大きく上がります。日本のアルコール依存症の男性では、ヘテロ型の人の食道がんのオッズ比が13.5、口腔・咽頭・喉頭がんで18.5でした。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  c_cancer:["がんと飲酒量","ALDH2のヘテロは飲酒で食道がんのリスクが大きく上がり、ADH1B*1/*1が重なるとさらに上がります。中国で遺伝子型を調べた約16万人の解析では、少量の飲酒に脳卒中を防ぐ効果はなく、飲酒量が多いほど脳卒中が増えました。厚生労働省の指針は、高血圧・男性の食道がん・女性の出血性脳卒中などは少量でも発症リスクが上がるという研究を示し、分解酵素の働きが非常に弱い人は飲酒を避けるべき場合に挙げています。遺伝子型にかかわらず、健康に影響しない安全な飲酒量は示されていません。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-05"),"APOE・ALDH2・FTO・VDRなど"]]],
+  c_liver:["肝臓の代謝","エタノールは主に肝臓で、ADHでアセトアルデヒドに、ミトコンドリアのALDH2で酢酸になります。どちらの段階でもNAD⁺がNADHになり、肝臓のNADH/NAD⁺比が上がって糖新生が抑えられ、β酸化とTCA回路も滞ります。飲酒が習慣になるとCYP2E1の経路も加わり、活性酸素が増えます。アセトアルデヒドは糖化を進めるアルデヒドの一つで、ALDHがNAD⁺を使って処理します。",[[it("04-09"),"糖新生 ― 血糖を守るために余分なエネルギーを使う"],[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"],[it("05-12"),"糖化を進めるアルデヒドと解毒"]]],
+  c_test:["遺伝子検査の読み方","ALDH2の型は、今と飲み始めのころに顔が赤くなるかの2問の問診で見当がつきます。赤くならない人でも「強い型」と出た人でも、量を減らす助言は変えません。遺伝子型に合わせたサプリでアセトアルデヒドの害を防げることを示した試験はなく、遺伝子型で飲酒量やサプリを決めません。遺伝子多型は病気になる運命ではなく、ある環境のもとで起こりやすいことを示す傾向です。",[[it("15-08"),"アルコールの代謝 ― ADH1BとALDH2"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"],[it("15-02"),"消費者向け遺伝子検査と医療の遺伝学的検査"]]]
+};
+INFO.e_mg = INFO.e_lg;
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("alsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="ala" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+// 遺伝子の型 → その段階の酵素（紫の破線）
+[["adh1b",350],["aldh2",830]].forEach(([id, x]) => { const g = el("g", {"data-id": id, "data-ch": id}); el("path", {d: `M${x},163 L${x},222`, class: "fb"}, g); });
+// 2つの段階で増えるNADH → NADH/NAD⁺比
+const ng = el("g", {"data-id": "ratio", "data-ch": "liver"});
+{ const [x2, y2] = port(box("ratio"), 350, 430); el("path", {d: `M350,270 Q350,430 ${x2},${y2}`, class: "ed", "marker-end": "url(#ala)"}, ng); }
+el("text", {x: 362, y: 325, class: "note"}, ng).textContent = "どちらの段階でもNADHが増える";
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: "ed", "marker-end": "url(#ala)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+// 物質の下に添える短い説明（押すとその物質の説明が出る）
+const notes = (id, x, y0, lines, dy) => { const g = el("g", {"data-id": id, "data-ch": N[id] ? N[id][4] : ""}); lines.forEach((s, i) => { el("text", {x, y: y0 + i * (dy || 18), class: "note", "text-anchor": "middle"}, g).textContent = s; }); };
+notes("adh1b", 350, 122, ["ADH1B*2＝働きの強い型", "弱い型*1/*1：日本人の約7%・欧州系の約9割", "*1/*1の最大の反応速度は*2/*2の約40分の1"]);
+notes("aldh2", 830, 122, ["ALDH2*2：日本人の約4割（ヘテロ35%・ホモ7%）", "4つの分子で働くので、ヘテロでも働きが大きく落ちる", "ホモでは働きがほぼなくなる"]);
+notes("dep", 1090, 122, ["ALDH2*2・ADH1B*2で下がる", "オッズ比 約0.2〜0.4"]);
+notes("ald", 580, 232, ["IARCのグループ1"]);
+notes("flush", 670, 568, ["顔の紅潮・動悸・吐き気", "日本で起こす人は41%程度（厚労省の指針）"]);
+notes("pk", 670, 680, ["0.1g/kgでヘテロ約5倍・ホモ約18倍", "（活性型ホモが0.8g/kg飲んだときと比べて）"]);
+notes("cancer", 1010, 570, ["活性型ホモと比べたオッズ比（メタ解析）", "ヘテロ 3.19 ／ ほとんど飲めないホモ 0.36"]);
+notes("cancer", 1010, 618, ["日本人男性の症例対照研究のオッズ比", "ヘテロだけ 7.36・ADH1B*1/*1だけ 4.11", "両方 30.1"]);
+notes("safe", 1010, 740, ["害を最も小さくする量の推計は0", "厚労省：少量でもリスクが上がる病気がある", "「強い型」でも安全な量は保証されない"]);
+notes("q2", 190, 907, ["今と飲み始めのころに赤くなるかを聞く"]);
+notes("adv", 520, 907, ["「お酒に強い体質」を理由に量を増やさない"]);
+notes("endo", 830, 907, ["赤くなる人・ALDH2*2で飲酒と喫煙が続くとき"]);
+notes("supp", 1060, 907, ["害を防げた試験はない"]);
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "test"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("supp", 1162, 848);
+const panel = document.getElementById("alpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>エタノールは肝臓でADH（ADH1B）によりアセトアルデヒドに、ALDH2により酢酸になります。日本人に多い2つの型がこの流れの速さを変え、顔の赤くなり方と食道がんのリスクに関わります。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("alchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="g-${g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/15-08.html">アルコールの代謝 ― ADH1BとALDH2</a></li><li><a href="../items/15-05.html">APOE・ALDH2・FTO・VDRなど</a></li><li><a href="../items/15-06.html">結果の読み方 ― 運命ではなく傾向</a></li><li><a href="../items/15-02.html">消費者向け遺伝子検査と医療の遺伝学的検査</a></li><li><a href="../items/04-09.html">糖新生 ― 血糖を守るために余分なエネルギーを使う</a></li><li><a href="../items/04-08.html">脂肪酸を燃やす ― カルニチンとβ酸化</a></li><li><a href="../items/05-12.html">糖化を進めるアルデヒドと解毒</a></li><li><a href="../items/05-11.html">糖化</a></li><li><a href="../items/05-06.html">糖新生と、糖を作れるアミノ酸</a></li><li><a href="../items/04-07.html">活性酸素 ― できる流れと、消すしくみ</a></li><li><a href="../items/08-22.html">血液検査でビタミンを読む</a></li><li><a href="../articles/hypoglycemia.html">記事：「低血糖症」と一般の医学の低血糖は何が違う？ 受診の目安と補食</a></li><li><a href="../articles/liver-enzymes.html">記事：AST・ALT・γ-GTPはどう読む？ 酵素ごとの由来とFIB-4、分子栄養医学の目安</a></li><li><a href="../articles/red-blood-cells.html">記事：Hb・MCV・RDW・網赤血球で貧血をどう読む？ 基準範囲と分子栄養医学の目安</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第15章「アルコールの代謝 ― ADH1BとALDH2」「APOE・ALDH2・FTO・VDRなど」「結果の読み方 ― 運命ではなく傾向」「消費者向け遺伝子検査と医療の遺伝学的検査」、第4章「糖新生 ― 血糖を守るために余分なエネルギーを使う」「脂肪酸を燃やす ― カルニチンとβ酸化」、第5章「糖化を進めるアルデヒドと解毒」、第8章「血液検査でビタミンを読む」と図「飲酒と糖新生」「糖化を進めるアルデヒドと解毒」「APOE・ALDH2・FTO・VDRの比較」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

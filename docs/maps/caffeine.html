@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>カフェインの代謝と遺伝子のマップ｜栄養医学ペディア</title>
+<meta name="description" content="摂ったカフェインの約95%が肝臓のCYP1A2で代謝されて主にパラキサンチンになる流れと、喫煙で速くなり、フルボキサミン・シプロフロキサシン・経口避妊薬・妊娠で遅くなること（半減期の数字つき）、rs762551の遺伝子型、ADORA2Aの多型と睡眠、遺伝子型とコーヒーと心血管の研究、1日の目安（妊娠中は200mgまで）を1枚にした図。CYP1A2・遅くするもの・速くするもの・ADORA2Aと睡眠・妊娠・遺伝子検査の読み方を選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/caffeine.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="カフェインの代謝と遺伝子のマップ｜栄養医学ペディア">
+<meta property="og:description" content="摂ったカフェインの約95%が肝臓のCYP1A2で代謝されて主にパラキサンチンになる流れと、喫煙で速くなり、フルボキサミン・シプロフロキサシン・経口避妊薬・妊娠で遅くなること（半減期の数字つき）、rs762551の遺伝子型、ADORA2Aの多型と睡眠、遺伝子型とコーヒーと心血管の研究、1日の目安（妊娠中は200mgまで）を1枚にした図。CYP1A2・遅くするもの・速くするもの・ADORA2Aと睡眠・妊娠・遺伝子検査の読み方を選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/caffeine.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-lab">
+    <div class="tags g-lab"><span class="cat">回路マップ</span></div>
+    <h1>カフェインの代謝と遺伝子のマップ</h1>
+    <!-- SOURCES keys=15-09 figs= -->
+<!-- カフェインの代謝と遺伝子のマップ（中身は教科書 15-2「カフェインの代謝とCYP1A2」の本文から。元の項目に図はない） -->
+<style>
+.cfmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.cfmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.cfmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.cfmap .chips .red{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.cfmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.cfmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cfmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.cfmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.cfmap .zl{font-size:15px;font-weight:900}
+.cfmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.cfmap .sub.r{fill:#B03A2E}
+.cfmap .sub.g{fill:#277A4D}
+.cfmap .nd rect{fill:var(--card);stroke-width:2}
+.cfmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.cfmap [data-id]{cursor:pointer}
+.cfmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.cfmap .ind{fill:none;stroke:#2E8B57;stroke-width:2.4}
+.cfmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.cfmap .grp{fill:#C0392B;fill-opacity:.04;stroke:#C0392B;stroke-opacity:.4;stroke-width:1.3;stroke-dasharray:4 4}
+.cfmap .ez rect{fill:#fff;stroke:#C9CED8}
+.cfmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.cfmap .my circle{fill:#E0A526}
+.cfmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.cfmap .note{font-size:12.5px;fill:var(--sub)}
+.cfmap .big{font-size:13.5px;font-weight:800;fill:var(--ink)}
+.cfmap .dim{opacity:.15;transition:opacity .2s}
+.cfmap .hl rect,.cfmap .hl circle{stroke:#111;stroke-width:3}
+.cfmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.cfmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.cfmap .panel h3{margin:0 0 8px;font-size:17px}
+.cfmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.cfmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.cfmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.cfmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.cfmap .board{grid-template-columns:1fr}.cfmap .panel{position:static}.cfmap svg{min-width:920px}.cfmap .swipe{display:block}}
+</style>
+<div class="cfmap">
+  <p class="lead">摂ったカフェインの約95%は肝臓のCYP1A2で代謝されます。CYP1A2の働きは遺伝子型のほかに喫煙・薬・妊娠で大きく変わり、脳の側ではアデノシンA2A受容体（ADORA2A）の多型が眠りへの影響の個人差にかかわります。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="cfchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="cfsvg" viewBox="0 0 1200 860" role="img" aria-label="カフェインの代謝と遺伝子の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="cfpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第15章「カフェインの代謝とCYP1A2」の本文をもとに作ったものです。緑の矢印はCYP1A2を誘導して代謝を速くするもの、赤い破線は代謝を遅くする（半減期が延びる）ものです。黄色の「？」は検証されていない考え方です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {cyp:["CYP1A2","lab"], slow:["遅くするもの","red"], fast:["速くするもの","cell"], sleep:["ADORA2Aと睡眠","neuro"], preg:["妊娠","endo"], gene:["遺伝子検査の読み方","base"]};
+const ZONES = [
+  ["摂る",20,20,210,360,"gut"],["肝臓",250,20,440,360,"lab"],["CYP1A2の働きを変えるもの",710,20,470,360,"skin"],
+  ["脳",20,400,420,280,"neuro"],["CYP1A2の遺伝子型",460,400,340,280,"lab"],["コーヒーと心血管の研究",820,400,360,280,"base"],
+  ["1日の目安",20,700,1160,140,"macro"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  caf:[125,150,"カフェイン","gut","cyp sleep"],
+  cyp:[610,120,"CYP1A2","lab","cyp fast slow gene"], para:[440,215,"パラキサンチン（主な代謝物）","lab","cyp"],
+  smoke:[819.25,104,"喫煙（たばこの煙）","cell","fast gene"],
+  fluv:[806.75,196,"フルボキサミン","endo","slow"], cipro:[821.25,244,"シプロフロキサシン","endo","slow"],
+  oc:[792.25,292,"経口避妊薬","endo","slow"], preg:[770.5,340,"妊娠","endo","slow preg"],
+  a2a:[150,465,"A2A受容体（ADORA2A）","neuro","sleep"], drowsy:[150,545,"眠気を抑える","neuro","sleep"],
+  poly:[340,545,"ADORA2Aの多型","neuro","sleep gene"], diary:[150,625,"睡眠日誌で確かめる","neuro","sleep gene"],
+  rs:[640,465,"CYP1A2 rs762551（−163C>A）","lab","gene fast"],
+  costa:[941,470,"コスタリカの症例対照研究","base","gene"], uk:[927.65,580,"英国の約35万人の追跡","base","gene"],
+  p200:[130,765,"妊娠中は1日200mgまで","macro","preg gene"], a400:[484.5,765,"健康な成人は1日400mgまで","macro",""],
+  jp:[743.5,765,"日本：ADIは設けられていない","macro","preg"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 線の種類]
+  ["e_caf","caf","cyp",380,110,380,94,"約95%","cyp",""],
+  ["e_para","cyp","para",540,200,0,0,"","cyp",""],
+  ["e_smoke","smoke","cyp",690,108,0,0,"","fast","ind"],
+  ["e_rs","rs","cyp",660,300,595,330,"遺伝子型","gene",""],
+  ["e_block","caf","a2a",135,330,95,320,"塞ぐ","sleep",""],
+  ["e_drowsy","a2a","drowsy",150,505,0,0,"","sleep",""],
+  ["e_poly","poly","a2a",260,500,0,0,"","sleep",""],
+  ["e_diary","drowsy","diary",150,585,0,0,"","sleep",""]
+];
+const INFO = {
+  caf:["カフェイン","コーヒー・お茶・エナジードリンクなどから摂ります。動悸・不眠・不安を訴える人には、遺伝子型より先に、これらの量と時刻を聞きます。喫煙と禁煙、フルボキサミンやシプロフロキサシンなどの薬、経口避妊薬、妊娠の有無も確かめます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("17-06"),"睡眠・光・運動"]]],
+  cyp:["CYP1A2","摂ったカフェインの約95%は肝臓のCYP1A2で代謝されます。CYP1A2の働きは、遺伝子型のほかに喫煙・薬・妊娠で大きく変わります。たばこの煙はCYP1A2を誘導し、フルボキサミンはCYP1A2を強く阻害します。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-01"),"SNPと遺伝子多型"]]],
+  para:["パラキサンチン","肝臓のCYP1A2がカフェインを代謝してできる主な代謝物です。CYP1A2の働きが落ちると、カフェインの半減期が延びます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  hl:["半減期（血中から半分が消えるまでの時間）","妊娠していない成人で平均3.4時間（2〜5時間）という報告があり、人による幅が大きいものです。喫煙で短くなり、フルボキサミン・シプロフロキサシン・経口避妊薬・妊娠で延びます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  e_caf:["約95%がCYP1A2で代謝される","摂ったカフェインの約95%が肝臓のCYP1A2で代謝されます。そのため、CYP1A2の働きを変える喫煙・薬・妊娠が、カフェインが体に残る時間を大きく変えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  e_para:["主な代謝物","CYP1A2による代謝でできる主な代謝物はパラキサンチンです。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  smoke:["喫煙（たばこの煙）","たばこの煙はCYP1A2を誘導し、半減期は喫煙者で3.5時間、非喫煙者で6.0時間でした。3週間たばこをやめると、カフェインを体から除く速さが約3分の2に落ちました。禁煙した人は同じ量のコーヒーでも血中濃度が上がりやすいので、カフェインの量を減らすよう伝えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  e_smoke:["誘導（代謝を速くする）","たばこの煙はCYP1A2を誘導し、カフェインの半減期を短くします。3週間たばこをやめると、カフェインを体から除く速さが約3分の2に落ちました。禁煙した人は同じ量のコーヒーでも血中濃度が上がりやすくなります。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  slow:["代謝を遅くするもの","フルボキサミン、シプロフロキサシン、エストロゲンを含む経口避妊薬、妊娠で、カフェインの半減期が延びます。動悸・不眠・不安を訴える人では、これらがないかを確かめます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  fluv:["フルボキサミン","CYP1A2を強く阻害する薬です。7人に飲ませると、カフェインの半減期は4.9時間から56時間に延びました。フルボキサミンを始めた人には、カフェインの量を減らすよう伝えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  cipro:["シプロフロキサシン","健康な男性10人では、シプロフロキサシンでカフェインの半減期が5.2時間から8.2時間に延びました。動悸・不眠・不安を訴える人には、飲んでいる薬を確かめます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  oc:["経口避妊薬","エストロゲンを含む経口避妊薬を3か月以上続けている女性では、カフェインの半減期が7.9時間で、飲んでいない女性の5.4時間より長いものでした。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  preg:["妊娠","妊娠中のカフェインの半減期は平均8.3時間（3〜16時間）で、出産後はおおむね1か月以内に戻りました。妊娠を考える人と妊娠中の人には、遺伝子型にかかわらず1日200mgまでを目安として伝えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("23-09"),"妊娠前からの栄養"],[ar("preconception"),"記事：妊娠を考える人は何を摂り、何を避ける？"]]],
+  rs:["CYP1A2 rs762551（−163C>A）","CYP1A2の遺伝子でよく調べられている多型です。A/A型は誘導を受けやすい型とされますが、非喫煙者185人では遺伝子型による代謝の差がなく、差が出たのは喫煙者51人でした。遺伝子型の差は主に喫煙者で現れます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-01"),"SNPと遺伝子多型"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  e_rs:["遺伝子型と代謝の速さ","rs762551のA/A型は誘導を受けやすい型とされます。ただし遺伝子型による代謝の差が出たのは喫煙者で、非喫煙者では差がありませんでした。CYP1A2の働きは、遺伝子型のほかに喫煙・薬・妊娠で大きく変わります。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  clin:["臨床では","動悸・不眠・不安を訴える人には、遺伝子型より先に、コーヒー・お茶・エナジードリンクの量と時刻を聞きます。喫煙と禁煙、フルボキサミンやシプロフロキサシンなどの薬、経口避妊薬、妊娠の有無も確かめます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  costa:["コスタリカの症例対照研究","初めての非致死性の心筋梗塞を起こした2,014人と対照2,014人を比べました。C型を1本以上持ち「遅い型」とされた人でだけ、1日4杯以上のコーヒーで心筋梗塞のオッズ比が1.64に上がりました。英国の大規模な追跡では、この型による違いは再現されませんでした。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  uk:["英国の約35万人の追跡","1日6杯を超える飲み方で心血管疾患がやや多かったものの、CYP1A2の型や代謝の速さの遺伝的な指標による違いはありませんでした。遺伝子型でコーヒーの安全な量を決める根拠は確立していません。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  myth:["遺伝子型でコーヒーの量を決める","遺伝子型でコーヒーの安全な量を決めるという考え方は、経験的な仮説（検証されていない）です。コスタリカの症例対照研究では「遅い型」でだけオッズ比が上がりましたが、英国の約35万人の追跡では型による違いはありませんでした。遺伝子検査の「代謝が速い型」を理由に量を増やしません。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-02"),"消費者向け遺伝子検査と医療の遺伝学的検査"]]],
+  a2a:["アデノシンA2A受容体（ADORA2A）","脳の側では、カフェインはアデノシンA2A受容体を塞いで眠気を抑えます。ADORA2Aの多型は、眠りへの影響の個人差にかかわります。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("17-06"),"睡眠・光・運動"]]],
+  e_block:["受容体を塞ぐ","カフェインはアデノシンA2A受容体を塞いで眠気を抑えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  drowsy:["眠気を抑える","カフェインがアデノシンA2A受容体を塞ぐと、眠気が抑えられます。眠りへの影響には個人差があり、ADORA2Aの多型がかかわります。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("17-06"),"睡眠・光・運動"]]],
+  poly:["ADORA2Aの多型（c.1083T>C、rs5751876）","カフェインで眠れなくなると感じる人とそうでない人で、この多型の分布が違いました。オーストラリアの双生児約2,400人のゲノム全体の解析でも、ADORA2Aの多型とカフェインによる不眠との関連が再現されました。ただし1つの多型で決まるわけではありません。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-01"),"SNPと遺伝子多型"]]],
+  diary:["睡眠日誌で確かめる","本人の眠りへの影響は、カフェインの量と時刻を書いた睡眠日誌で確かめます（第34章 34-1）。遺伝子型だけで眠りへの影響を決めません。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("17-06"),"睡眠・光・運動"]]],
+  p200:["妊娠中は1日200mgまで","欧州食品安全機関（EFSA）は、妊娠中は1日200mgまでなら胎児への安全上の懸念はないとしました。米国産科婦人科学会（ACOG）も、1日200mg未満なら流産や早産の大きな要因にはならないとしています。妊娠を考える人と妊娠中の人には、遺伝子型にかかわらずこの量を目安として伝えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("23-09"),"妊娠前からの栄養"],[ar("preconception"),"記事：妊娠を考える人は何を摂り、何を避ける？"]]],
+  a400:["健康な成人は1日400mgまで","欧州食品安全機関（EFSA）は、健康な成人は1日400mgまでとしました。妊娠中の目安は1日200mgまでです。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  jp:["日本の食品安全委員会","ファクトシートは、感受性の個人差が大きく健康への影響を正確に評価するのは難しいとして、一日摂取許容量（ADI）は設けられていないとし、海外の機関の目安を紹介しています。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  caution:["遺伝子型で量を増やさない","妊娠を考える人と妊娠中の人には、遺伝子型にかかわらず1日200mgまでを目安として伝えます。遺伝子検査の「代謝が速い型」を理由に量を増やしません。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  c_cyp:["CYP1A2","摂ったカフェインの約95%は肝臓のCYP1A2で代謝され、主な代謝物はパラキサンチンです。半減期は妊娠していない成人で平均3.4時間（2〜5時間）という報告があり、人による幅が大きいものです。CYP1A2の働きは、遺伝子型のほかに喫煙・薬・妊娠で大きく変わります。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  c_slow:["遅くするもの","フルボキサミン（半減期4.9時間→56時間）、シプロフロキサシン（5.2時間→8.2時間）、エストロゲンを含む経口避妊薬（7.9時間、飲んでいない女性は5.4時間）、妊娠（平均8.3時間）で延びます。禁煙しても、カフェインを体から除く速さが落ちます。フルボキサミンを始めた人と禁煙した人には、カフェインの量を減らすよう伝えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  c_fast:["速くするもの","たばこの煙がCYP1A2を誘導し、半減期は喫煙者で3.5時間、非喫煙者で6.0時間でした。rs762551のA/A型は誘導を受けやすい型とされ、遺伝子型による代謝の差が出たのは喫煙者でした。3週間の禁煙で除く速さは約3分の2に落ちます。",[[it("15-09"),"カフェインの代謝とCYP1A2"]]],
+  c_sleep:["ADORA2Aと睡眠","カフェインは脳のアデノシンA2A受容体を塞いで眠気を抑えます。ADORA2Aの多型（c.1083T>C、rs5751876）は眠りへの影響の個人差にかかわりますが、1つの多型で決まるわけではありません。本人の眠りへの影響は、カフェインの量と時刻を書いた睡眠日誌で確かめます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("17-06"),"睡眠・光・運動"],[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  c_preg:["妊娠","妊娠中はカフェインの半減期が平均8.3時間（3〜16時間）に延びます。EFSAは妊娠中は1日200mgまでなら胎児への安全上の懸念はないとし、ACOGも1日200mg未満なら流産や早産の大きな要因にはならないとしています。日本の食品安全委員会は、これらの海外の目安を紹介しています。遺伝子型にかかわらず1日200mgまでを目安として伝えます。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("23-09"),"妊娠前からの栄養"],[ar("preconception"),"記事：妊娠を考える人は何を摂り、何を避ける？"]]],
+  c_gene:["遺伝子検査の読み方","rs762551の差は主に喫煙者で現れます。遺伝子型によってコーヒーと心血管疾患の関連が変わるという報告は、英国の大規模な研究では再現されませんでした。ADORA2Aの多型も、1つで眠りへの影響が決まるわけではありません。遺伝子型より先に量と時刻・喫煙・薬・妊娠を確かめ、「代謝が速い型」を理由に量を増やしません。",[[it("15-09"),"カフェインの代謝とCYP1A2"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"],[it("15-02"),"消費者向け遺伝子検査と医療の遺伝学的検査"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("cfsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="cfa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="cfg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#2E8B57"/></marker><marker id="cfi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+// 文字だけの組（押せる）
+const txt = (id, ch, rows) => { const g = el("g", {"data-id": id, "data-ch": ch}); rows.forEach(([x, y, s, c]) => { el("text", {x, y, class: c || "note"}, g).textContent = s; }); return g; };
+// 遅くするものの囲みと、CYP1A2へ向かう赤い破線
+const sg = el("g", {"data-id": "slow", "data-ch": "slow"});
+el("rect", {x: 728, y: 142, width: 440, height: 228, rx: 14, class: "grp"}, sg);
+el("text", {x: 742, y: 163, class: "sub r"}, sg).textContent = "遅くする（半減期が延びる）";
+el("path", {d: "M726,256 Q680,140 657,132", class: "inh", "marker-end": "url(#cfi)"}, sg);
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, kind]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: kind === "ind" ? "ind" : "ed", "marker-end": kind === "ind" ? "url(#cfg)" : "url(#cfa)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "gene"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+// 摂る
+txt("caf", "cyp sleep", [[34, 74, "コーヒー・お茶・"], [34, 92, "エナジードリンクなど"]]);
+// 肝臓：半減期
+txt("hl", "cyp slow fast preg", [[264, 284, "半減期：平均3.4時間（2〜5時間）", "big"], [264, 304, "妊娠していない成人の報告。"], [264, 322, "人による幅が大きい"]]);
+// 働きを変えるもの
+el("text", {x: 724, y: 70, class: "sub g"}).textContent = "速くする（誘導）";
+txt("smoke", "fast", [[912, 99, "半減期3.5時間（非喫煙者6.0時間）"], [912, 117, "禁煙3週間で除く速さが約3分の2に"]]);
+txt("fluv", "slow", [[912, 200, "半減期4.9時間→56時間（7人）"]]);
+txt("cipro", "slow", [[912, 248, "5.2時間→8.2時間（健康な男性10人）"]]);
+txt("oc", "slow", [[912, 288, "7.9時間（飲まない女性5.4時間）"], [912, 306, "エストロゲンを含む・3か月以上"]]);
+txt("preg", "slow preg", [[912, 336, "平均8.3時間（3〜16時間）"], [912, 354, "出産後おおむね1か月以内に戻る"]]);
+// 脳
+txt("poly", "sleep gene", [[262, 590, "rs5751876（c.1083T>C）"], [262, 608, "眠れなくなると感じる人と"], [262, 626, "そうでない人で分布が違う"], [262, 644, "1つの多型で決まらない"]]);
+// 遺伝子型
+txt("rs", "gene fast", [[476, 512, "A/A型は誘導を受けやすい型とされる"], [476, 530, "非喫煙者185人では代謝の差がなく、"], [476, 548, "差が出たのは喫煙者51人"]]);
+txt("clin", "gene slow fast", [[476, 600, "動悸・不眠・不安には遺伝子型より先に", "big"], [476, 620, "量と時刻、喫煙と禁煙、薬、"], [476, 638, "経口避妊薬、妊娠の有無を聞く"]]);
+// 心血管の研究
+txt("costa", "gene", [[840, 512, "初めての心筋梗塞2,014人と対照2,014人"], [840, 530, "「遅い型」で1日4杯以上：オッズ比1.64"]]);
+txt("uk", "gene", [[840, 620, "1日6杯超で心血管疾患がやや多いが、"], [840, 638, "CYP1A2の型による違いはなかった"]]);
+txt("myth", "gene", [[840, 662, "遺伝子型で安全な量を決める根拠は確立していない", "big"]]);
+myth("myth", 1062, 470);
+// 目安
+txt("p200", "preg gene", [[40, 806, "EFSA：胎児への安全上の懸念はない"], [40, 824, "ACOG：200mg未満なら流産や早産の大きな要因にならない"]]);
+txt("a400", "", [[380, 806, "EFSAの目安"]]);
+txt("jp", "preg", [[630, 806, "食品安全委員会：感受性の個人差が大きい"], [630, 824, "海外の機関の目安を紹介している"]]);
+txt("caution", "preg gene", [[900, 760, "遺伝子型にかかわらず200mgまで", "big"], [900, 786, "遺伝子検査の「代謝が速い型」を"], [900, 804, "理由に量を増やさない"]]);
+const panel = document.getElementById("cfpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>カフェインは肝臓のCYP1A2で代謝され、脳ではアデノシンA2A受容体を塞いで眠気を抑えます。代謝の速さは遺伝子型のほかに喫煙・薬・妊娠で大きく変わります。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("cfchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "red" ? "red" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/15-09.html">カフェインの代謝とCYP1A2</a></li><li><a href="../items/15-01.html">SNPと遺伝子多型</a></li><li><a href="../items/15-02.html">消費者向け遺伝子検査と医療の遺伝学的検査</a></li><li><a href="../items/15-06.html">結果の読み方 ― 運命ではなく傾向</a></li><li><a href="../items/15-10.html">体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY</a></li><li><a href="../items/17-06.html">睡眠・光・運動</a></li><li><a href="../items/23-09.html">妊娠前からの栄養</a></li><li><a href="../articles/preconception.html">記事：妊娠を考える人は何を摂り、何を避ける？ 葉酸の量とビタミンAの上限</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第15章「カフェインの代謝とCYP1A2」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

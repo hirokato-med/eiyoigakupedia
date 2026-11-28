@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>体内時計の遺伝子のマップ｜栄養医学ペディア</title>
+<meta name="description" content="CLOCK・BMAL1とPER・CRYのフィードバックの輪（REV-ERB・RORの2つ目の輪を含む）、視交叉上核の中枢の時計と肝臓などの末梢の時計、光と食事の時刻による合わせ直し、コルチゾールとメラトニンのリズム、クロノタイプと遺伝子、交代勤務を1枚にした図です。時計遺伝子の輪・光・食事の時刻・ホルモンのリズム・クロノタイプ・交代勤務を選ぶと、関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/clock.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="体内時計の遺伝子のマップ｜栄養医学ペディア">
+<meta property="og:description" content="CLOCK・BMAL1とPER・CRYのフィードバックの輪（REV-ERB・RORの2つ目の輪を含む）、視交叉上核の中枢の時計と肝臓などの末梢の時計、光と食事の時刻による合わせ直し、コルチゾールとメラトニンのリズム、クロノタイプと遺伝子、交代勤務を1枚にした図です。時計遺伝子の輪・光・食事の時刻・ホルモンのリズム・クロノタイプ・交代勤務を選ぶと、関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/clock.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-neuro">
+    <div class="tags g-neuro"><span class="cat">回路マップ</span></div>
+    <h1>体内時計の遺伝子のマップ</h1>
+    <!-- SOURCES keys=15-10,17-01,17-06,21-01,15-06 figs= -->
+<!-- 体内時計の遺伝子のマップ（中身は教科書 15-2「体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY」、15-3「結果の読み方 ― 運命ではなく傾向」、17-1「ストレス反応とHPA軸」、17-3「睡眠・光・運動」、21-1「神経伝達物質の合成と補酵素」から。図は元にないので本文から描いた） -->
+<style>
+.ckmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.ckmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.ckmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.ckmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.ckmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ckmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.ckmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.ckmap .zl{font-size:15px;font-weight:900}
+.ckmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.ckmap .nd rect{fill:var(--card);stroke-width:2}
+.ckmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ckmap [data-id]{cursor:pointer}
+.ckmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.ckmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.ckmap .ez rect{fill:#fff;stroke:#C9CED8}
+.ckmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.ckmap .ez.inhg rect{stroke:#E4A9A2}
+.ckmap .ez.inhg text{fill:#B03A2E}
+.ckmap .my circle{fill:#E0A526}
+.ckmap .my text.q{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ckmap .note{font-size:12.5px;fill:var(--sub)}
+.ckmap .dim{opacity:.15;transition:opacity .2s}
+.ckmap .hl rect,.ckmap .hl circle{stroke:#111;stroke-width:3}
+.ckmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.ckmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.ckmap .panel h3{margin:0 0 8px;font-size:17px}
+.ckmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.ckmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.ckmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.ckmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.ckmap .board{grid-template-columns:1fr}.ckmap .panel{position:static}.ckmap svg{min-width:920px}.ckmap .swipe{display:block}}
+</style>
+<div class="ckmap">
+  <p class="lead">体のほとんどの細胞は、時計遺伝子の転写と翻訳のフィードバックで約24時間のリズムを刻んでいます。視交叉上核の中枢の時計は光で、肝臓などの末梢の時計は食事の時刻でも合わせ直されます。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="ckchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="cksvg" viewBox="0 0 1200 935" role="img" aria-label="体内時計の遺伝子の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="ckpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第15章「体内時計の遺伝子」の本文をもとに、第17章「ストレス反応とHPA軸」「睡眠・光・運動」と第21章「神経伝達物質の合成と補酵素」の内容を加えて描いたものです。赤い破線は抑える作用です。黄色の「？」は、試験で確かめられていない使い方です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {loop:["時計遺伝子の輪","cell"], light:["光","micro"], meal:["食事の時刻","gut"], horm:["ホルモンのリズム","endo"], chrono:["クロノタイプ","lab"], shift:["交代勤務","neuro"]};
+const ZONES = [
+  ["合わせ直すもの",20,20,230,400,"micro"],["中枢の時計：視交叉上核（SCN）",270,20,370,175,"neuro"],["末梢の時計",270,215,370,205,"gut"],
+  ["ホルモンのリズム",660,20,520,400,"endo"],["細胞の中の時計：時計遺伝子の輪",20,440,660,440,"cell"],["クロノタイプと遺伝子",700,440,480,250,"lab"],["交代勤務",700,710,480,170,"neuro"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  light:[135,115,"光（網膜から）","micro","light"], meal:[135,300,"食事の時刻","micro","meal"],
+  scn:[480,105,"視交叉上核（SCN）","neuro","light horm"],
+  per:[480,275,"肝臓・筋肉・脂肪の時計","gut","meal"], glu:[360,355,"血糖のリズム","gut","meal"],
+  cort:[800,95,"コルチゾールの日内リズム","endo","horm light"], ser:[725,255,"セロトニン","endo","horm"], mel:[1030,255,"メラトニン（松果体）","endo","horm"],
+  cb:[130,545,"CLOCK・BMAL1","cell","loop"], tx:[430,545,"PER・CRYの遺伝子の転写","cell","loop"], pc:[430,655,"PER・CRYのたんぱく質","cell","loop"],
+  deg:[430,765,"PER・CRYの分解","cell","loop"], rr:[130,760,"REV-ERB・ROR","cell","loop"],
+  chrono:[940,510,"クロノタイプ（朝型・夜型）","lab","chrono"], rare:[780,605,"まれな変異","lab","chrono"], common:[940,605,"PER3の多型","lab","chrono"], gwas:[1100,605,"351か所の多型","lab","chrono"],
+  shift:[790,775,"交代勤務・夜勤","neuro","shift"], mis:[1040,775,"体内時計と食事・睡眠のずれ","neuro","shift"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 抑える線か]
+  ["e_light","light","scn",300,108,335,110,"毎日合わせ直す","light",0],
+  ["e_meal","meal","per",280,288,320,290,"合わせる","meal",0],
+  ["e_scnp","scn","per",480,190,0,0,"","light meal",0],
+  ["e_glu","per","glu",380,315,0,0,"","meal",0],
+  ["e_scnc","scn","cort",630,100,0,0,"","light horm",0],
+  ["e_mel","ser","mel",877,255,855,292,"アセチル化・メチル化","horm",0],
+  ["e_cbtx","cb","tx",311,545,263,545,"転写を進める","loop",0],
+  ["e_tl","tx","pc",430,600,430,600,"翻訳","loop",0],
+  ["e_inh","pc","cb",230,655,270,645,"核に戻って抑える","loop",1],
+  ["e_pd","pc","deg",430,710,430,710,"分解される","loop",0],
+  ["e_deg","deg","tx",680,655,610,655,"転写が再び始まる","loop",0],
+  ["e_rr","rr","cb",130,650,130,690,"BMAL1の転写を調節","loop",0],
+  ["e_rare","rare","chrono",800,540,0,0,"","chrono",0],
+  ["e_common","common","chrono",940,560,0,0,"","chrono",0],
+  ["e_gwas","gwas","chrono",1080,540,0,0,"","chrono",0],
+  ["e_shift","shift","mis",893,775,893,775,"ずらす","shift",0]
+];
+const INFO = {
+  light:["光（網膜から）","視交叉上核の時計は、網膜からの光で毎日合わせ直されます。コルチゾールの日内リズムも、この合わせ直しで保たれます。朝に光を浴び、夜は暗くするのが基本で、就寝と起床の時刻をそろえ、休みの日も同じ時刻に起きます。",[[it("17-06"),"睡眠・光・運動"],[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  meal:["食事の時刻","肝臓・筋肉・脂肪などの末梢の時計は、SCNからの信号に加えて食事の時刻にも合わせられます。マウスで餌を昼だけにすると、SCNの時計は変わらないまま、肝臓などの時計が最大12時間ずれました。食事の時刻が末梢の時計を動かすことはヒトでも示されていますが、試験は小さいものです。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  scn:["視交叉上核（SCN）","視床下部の視交叉上核が、全身の時計をそろえる中枢です。網膜からの光で毎日合わせ直されます。コルチゾールの日内リズムの時刻も、この時計が決めます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("17-01"),"ストレス反応とHPA軸"]]],
+  per:["末梢の時計","肝臓・筋肉・脂肪などの細胞もそれぞれ時計を持ち、SCNからの信号に加えて食事の時刻にも合わせられます。ヒトでは若い男性10人の3食を5時間遅らせたところ、脂肪組織のPER2が約1時間遅れました。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  glu:["血糖のリズム","若い男性10人の3食を5時間遅らせた試験では、血糖のリズムが約5.7時間遅れました。メラトニンとコルチゾールのリズムは動きませんでした。小さな試験です。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  hmeal:["食事の時刻とホルモンのリズム","若い男性10人の3食を5時間遅らせても、メラトニンとコルチゾールのリズムは動きませんでした。同じ試験で、血糖のリズムと脂肪組織のPER2は遅れました。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  cort:["コルチゾールの日内リズム","明け方から上がって起床のころに最も高くなり、真夜中ごろに最も低くなります。起床後30〜45分にはもう一段急に上がり、これを起床時反応（CAR）と呼びます。CARは起床から採取までの遅れで値が変わるので、採取の時刻と起床からの時間を必ず記録します。リズムの時刻はSCNの時計が決め、毎朝の光で合わせ直されます。",[[it("17-01"),"ストレス反応とHPA軸"],[it("17-06"),"睡眠・光・運動"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  ser:["セロトニン","トリプトファンがトリプトファン水酸化酵素で5-HTPになり、AADCでセロトニンになります。松果体では、セロトニンからメラトニンが作られます。",[[it("21-01"),"神経伝達物質の合成と補酵素"]]],
+  mel:["メラトニン（松果体）","松果体でセロトニンがアセチル化とメチル化を受けてメラトニンになります。メチル化には、メチル基を配るS-アデノシルメチオニン（SAMe）を使います。メラトニンの段階にマグネシウムを置く解説の図がありますが、標準的な補因子にはあたりません。3食を5時間遅らせた試験では、メラトニンのリズムは動きませんでした。",[[it("21-01"),"神経伝達物質の合成と補酵素"],[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  cb:["CLOCK・BMAL1","CLOCKとBMAL1（遺伝子名ARNTL）のたんぱく質が組になって、PERとCRYの遺伝子の転写を進めます。この時計が、代謝やホルモンの分泌にかかわる多くの遺伝子を時刻に合わせて動かします。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  tx:["PER・CRYの遺伝子の転写","CLOCK・BMAL1の組がPERとCRYの遺伝子の転写を進め、PERとCRYのたんぱく質ができます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  pc:["PERとCRYのたんぱく質","できたPERとCRYが核に戻って、CLOCK・BMAL1の働きを抑えます。この転写と翻訳のフィードバックが時計の中心です。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  deg:["PER・CRYの分解","PERとCRYが分解されると、転写が再び始まります。この一巡りがほぼ24時間になります。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  rr:["REV-ERB・ROR（2つ目の輪）","BMAL1の転写をREV-ERBとRORが調節する、2つ目の輪もあります。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  loopn:["時計が動かす遺伝子","体のほとんどの細胞は、約24時間のリズムを自分で刻む時計を持っています。この時計が、代謝やホルモンの分泌にかかわる多くの遺伝子を時刻に合わせて動かします。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  chrono:["クロノタイプ（朝型・夜型）","時計遺伝子の個人差は、朝型・夜型（クロノタイプ）とかかわります。ただし、よくある多型の効果は小さく、本人の睡眠の時刻を当てる力は弱いものです。朝型・夜型は遺伝子でなく、起床・就寝の時刻と平日・休日の差を1〜2週間の睡眠日誌で確かめます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  rare:["まれな単一遺伝子の変異","家族性に寝る時刻が約4時間早まるPER2の変異や、睡眠相後退障害の家系に見つかったCRY1の変異は、まれな単一遺伝子の変化で、睡眠の時刻を大きく変えます。若いころから寝る時刻が極端に早い・遅い人が家族に多いときは、多型の検査でなく睡眠の専門の診療につなぎます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  common:["PER3の多型","よくある多型では、PER3の繰り返し配列の長さが朝型・夜型と関連したという報告があります。しかしノルウェーの大学生432人では関連がなく、PER3の関連は再現されていません。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  gwas:["ゲノム全体の解析","約70万人の解析では、PER1・PER2・PER3・CRY1・ARNTLの近くを含む351か所がクロノタイプと関連しました。それでも朝型側の型を最も多く持つ5%と最も少ない5%で、寝る時刻の平均の差は25分でした。ゲノム全体の多型で説明できるばらつきは13.7%と推計されています。小さな効果の多型をいくつ並べても、本人の睡眠の時刻を当てる力は弱いものです。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  shift:["交代勤務・夜勤","交代勤務は体内時計と生活の時刻をずらします。観察研究のまとめでは、交代勤務で2型糖尿病の相対危険が1.10でした。国際がん研究機関（IARC）は2019年、夜勤を「おそらく発がん性がある」（グループ2A）に分類しています。交代勤務の人には睡眠と食事の時刻、日中の眠気を聞き、体重・血糖・血圧を確かめます。睡眠時無呼吸や勤務の影響も評価します。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("17-06"),"睡眠・光・運動"]]],
+  mis:["体内時計と食事・睡眠のずれ","体内時計から約12時間ずれた時刻に食事と睡眠をとらせた10人の実験では、レプチンが17%下がり、インスリンが22%上がっても血糖が6%上がりました。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  myth:["遺伝子型で生活を決める使い方","時計遺伝子の型に合わせて食事の時刻やサプリを決める方法は、試験で確かめられていない経験的な仮説（検証されていない）で、教科書では勧めません。遺伝子多型は傾向であって運命ではないので、遺伝子型より表現型を目安にします。朝型・夜型は睡眠日誌で、交代勤務の影響は体重・血糖・血圧で確かめます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"]]],
+  e_light:["光による合わせ直し","網膜からの光で、SCNの時計が毎日合わせ直されます。コルチゾールの日内リズムの時刻も、毎朝の光で合わせ直されます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("17-06"),"睡眠・光・運動"]]],
+  e_meal:["食事の時刻による合わせ直し","末梢の時計は食事の時刻にも合わせられます。マウスで餌を昼だけにすると、SCNの時計は変わらないまま、肝臓などの時計が最大12時間ずれました。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  e_scnp:["SCNから末梢へ","時計には階層があり、SCNが全身の時計をそろえます。末梢の時計は、SCNからの信号に加えて食事の時刻にも合わせられます。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  e_scnc:["SCNがコルチゾールの時刻を決める","コルチゾールの日内リズムの時刻を決めるのは、視交叉上核にある体内時計です。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  e_mel:["セロトニンからメラトニンへ","松果体でセロトニンがアセチル化とメチル化を受けてメラトニンになります。メチル化にはSAMeを使います。",[[it("21-01"),"神経伝達物質の合成と補酵素"]]],
+  e_inh:["負のフィードバック","PERとCRYが核に戻ってCLOCK・BMAL1の働きを抑えます。PERとCRYが分解されると転写が再び始まり、この一巡りがほぼ24時間になります。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  e_rr:["2つ目の輪","BMAL1の転写をREV-ERBとRORが調節します。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  c_loop:["時計遺伝子の輪","CLOCK・BMAL1がPER・CRYの転写を進め、できたPER・CRYが核に戻ってCLOCK・BMAL1を抑えます。PER・CRYが分解されると転写が再び始まり、この一巡りがほぼ24時間になります。BMAL1の転写をREV-ERBとRORが調節する2つ目の輪もあります。体のほとんどの細胞がこの時計を持っています。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("15-01"),"SNPと遺伝子多型"]]],
+  c_light:["光","網膜からの光でSCNの時計が毎日合わせ直され、コルチゾールの日内リズムもこれで保たれます。朝に光を浴び、夜は暗くするのが基本です。就寝と起床の時刻をそろえ、休みの日も同じ時刻に起きます。",[[it("17-06"),"睡眠・光・運動"],[it("17-01"),"ストレス反応とHPA軸"]]],
+  c_meal:["食事の時刻","末梢の時計は食事の時刻にも合わせられます。マウスでは餌を昼だけにすると肝臓などの時計が最大12時間ずれ、SCNの時計は変わりませんでした。ヒトでは3食を5時間遅らせると、血糖のリズムが約5.7時間、脂肪組織のPER2が約1時間遅れ、メラトニンとコルチゾールのリズムは動きませんでした。ヒトの試験はまだ小さいものです。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"]]],
+  c_horm:["ホルモンのリズム","コルチゾールは明け方から上がって起床のころに最も高く、真夜中ごろに最も低くなります。時刻はSCNの時計が決めます。睡眠不足もHPA軸を乱し、若い男性で一晩の睡眠を4時間に削るか徹夜すると、翌日の18〜23時のコルチゾールが37〜45%高くなりました。メラトニンは松果体でセロトニンから作られます。",[[it("17-01"),"ストレス反応とHPA軸"],[it("17-06"),"睡眠・光・運動"],[it("21-01"),"神経伝達物質の合成と補酵素"]]],
+  c_chrono:["クロノタイプ","まれな単一遺伝子の変異は睡眠の時刻を大きく変えますが、よくある多型の効果は小さく、PER3の関連は再現されていません。約70万人の解析で351か所が関連しても、本人の睡眠の時刻を当てる力は弱いものです。朝型・夜型は1〜2週間の睡眠日誌で確かめ、遺伝子型で生活を決めません。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("15-06"),"結果の読み方 ― 運命ではなく傾向"],[it("15-01"),"SNPと遺伝子多型"]]],
+  c_shift:["交代勤務","交代勤務は体内時計と生活の時刻をずらし、代謝の乱れや2型糖尿病と関連します。夜勤はIARCのグループ2Aです。交代勤務の人には睡眠と食事の時刻、日中の眠気を聞き、体重・血糖・血圧を確かめ、睡眠時無呼吸や勤務の影響も評価します。",[[it("15-10"),"体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY"],[it("17-06"),"睡眠・光・運動"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("cksvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="cka" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="cki" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, inh]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (inh ? " inhg" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: inh ? "inh" : "ed", "marker-end": inh ? "url(#cki)" : "url(#cka)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+// 説明の文字（押すとパネルが出る）
+const notes = (id, ch, x, y0, lines) => { const g = el("g", {"data-id": id, "data-ch": ch}); lines.forEach((s, i) => { el("text", {x, y: y0 + i * 18, class: "note"}, g).textContent = s; }); };
+notes("light", "light", 36, 160, ["朝に光を浴び、", "夜は暗くする"]);
+notes("meal", "meal", 36, 345, ["マウスでは肝臓などの", "時計が最大12時間ずれた"]);
+notes("scn", "light horm", 290, 160, ["全身の時計をそろえる中枢"]);
+notes("glu", "meal", 432, 348, ["3食を5時間遅らせると", "約5.7時間遅れた"]);
+notes("cort", "horm light", 676, 140, ["明け方から上がり、起床のころに最も高い", "真夜中ごろに最も低い", "起床後30〜45分にもう一段上がる（CAR）"]);
+notes("hmeal", "meal horm", 676, 345, ["3食を5時間遅らせても、メラトニンと", "コルチゾールのリズムは動かなかった"]);
+const sg = el("g", {"data-id": "loopn", "data-ch": "loop"}); el("text", {x: 34, y: 488, class: "sub"}, sg).textContent = "体のほとんどの細胞が、この輪で約24時間を刻む";
+notes("loopn", "loop", 40, 822, ["一巡りがほぼ24時間になる。この時計が、代謝やホルモンの", "分泌にかかわる多くの遺伝子を時刻に合わせて動かす"]);
+notes("rare", "chrono", 732, 646, ["PER2・CRY1", "時刻を大きく変える"]);
+notes("common", "chrono", 890, 646, ["PER3の関連は", "再現されていない"]);
+notes("gwas", "chrono", 1040, 646, ["両端5%の差は25分", "説明は13.7%"]);
+notes("mis", "shift", 716, 822, ["約12時間ずらした10人：レプチン17%低下、", "インスリン22%上昇でも血糖6%上昇"]);
+notes("shift", "shift", 716, 858, ["2型糖尿病の相対危険1.10・夜勤はIARCの2A"]);
+const my = el("g", {class: "my", "data-id": "myth", "data-ch": "chrono shift"});
+el("circle", {cx: 40, cy: 910, r: 12}, my); el("text", {x: 40, y: 910, class: "q"}, my).textContent = "？";
+el("text", {x: 60, y: 915, class: "note"}, my).textContent = "時計遺伝子の型に合わせて食事の時刻やサプリを決める方法は、試験で確かめられていない（教科書では勧めない）";
+const panel = document.getElementById("ckpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>下の左が、どの細胞にもある時計遺伝子の輪です。上は、その時計を光と食事の時刻で合わせ直すしくみと、時計が刻むホルモンのリズムです。右下は、時計遺伝子の個人差と交代勤務です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("ckchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="g-${g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/15-10.html">体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY</a></li><li><a href="../items/15-06.html">結果の読み方 ― 運命ではなく傾向</a></li><li><a href="../items/15-01.html">SNPと遺伝子多型</a></li><li><a href="../items/17-01.html">ストレス反応とHPA軸</a></li><li><a href="../items/17-06.html">睡眠・光・運動</a></li><li><a href="../items/21-01.html">神経伝達物質の合成と補酵素</a></li><li><a href="../articles/adrenal-fatigue.html">記事：「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第15章「体内時計の遺伝子 ― CLOCK・BMAL1・PER・CRY」「結果の読み方 ― 運命ではなく傾向」、第17章「ストレス反応とHPA軸」「睡眠・光・運動」、第21章「神経伝達物質の合成と補酵素」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>
