@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ステロイドホルモンの合成のマップ｜栄養医学ペディア</title>
+<meta name="description" content="コレステロールからプレグネノロンを経て、副腎皮質の3つの層・卵巣・精巣でコルチゾール・アルドステロン・DHEA・エストロゲン・テストステロンが作られる流れと、エストロゲンの代謝を1枚にした図。ACTH・LH/FSH・アロマターゼ・17,20-リアーゼを選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/steroid.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="ステロイドホルモンの合成のマップ｜栄養医学ペディア">
+<meta property="og:description" content="コレステロールからプレグネノロンを経て、副腎皮質の3つの層・卵巣・精巣でコルチゾール・アルドステロン・DHEA・エストロゲン・テストステロンが作られる流れと、エストロゲンの代謝を1枚にした図。ACTH・LH/FSH・アロマターゼ・17,20-リアーゼを選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/steroid.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-endo">
+    <div class="tags g-endo"><span class="cat">回路マップ</span></div>
+    <h1>ステロイドホルモンの合成のマップ</h1>
+    <!-- ステロイドホルモンの合成のマップ（中身は教科書 17-1「ストレス反応とHPA軸」「「副腎疲労」という考え方の検証」、17-4「DHEAとDHEA-S」、23-1「ステロイドの合成と性周期」、23-2「エストロゲンの代謝とエストロボローム」、24-1「テストステロンの作られ方と働き」、6-6「コレステロールは材料」と図「女性ホルモンの合成と性周期」「テストステロンの調節と合成」「DHEAとDHEA-S」「エストロゲンの代謝とエストロボローム」から） -->
+<style>
+.stmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.stmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.stmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.stmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.stmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.stmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.stmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.stmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.stmap .zl{font-size:15px;font-weight:900}
+.stmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.stmap .nd rect{fill:var(--card);stroke-width:2}
+.stmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.stmap [data-id]{cursor:pointer}
+.stmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.stmap .fb{fill:none;stroke:#7C69B5;stroke-width:1.8;stroke-dasharray:5 4}
+.stmap .ez rect{fill:#fff;stroke:#C9CED8}
+.stmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.stmap .my circle{fill:#E0A526}
+.stmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.stmap .note{font-size:12.5px;fill:var(--sub)}
+.stmap .dim{opacity:.15;transition:opacity .2s}
+.stmap .hl rect,.stmap .hl circle{stroke:#111;stroke-width:3}
+.stmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.stmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.stmap .panel h3{margin:0 0 8px;font-size:17px}
+.stmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.stmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.stmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.stmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.stmap .board{grid-template-columns:1fr}.stmap .panel{position:static}.stmap svg{min-width:920px}.stmap .swipe{display:block}}
+</style>
+<div class="stmap">
+  <p class="lead">ステロイドホルモンはどれもコレステロールから作られます。各細胞のミトコンドリアでプレグネノロンになり、副腎皮質の3つの層・卵巣・精巣で、それぞれが持つ酵素によって別のホルモンになります。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="stchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="stsvg" viewBox="0 0 1200 905" role="img" aria-label="ステロイドホルモンの合成の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="stpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』の図「女性ホルモンの合成と性周期」「テストステロンの調節と合成」「DHEAとDHEA-S」「エストロゲンの代謝とエストロボローム」を簡略化したものです。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {acth:["ACTH（HPA軸）","endo"], lhfsh:["LH・FSH","skin"], arom:["アロマターゼ","micro"], lyase:["17,20-リアーゼ","cell"], myth:["よくある説明（検証されていない）","warn"]};
+const ZONES = [
+  ["副腎皮質",20,195,375,390,"endo"],["卵巣",410,195,380,185,"skin"],["精巣",410,395,380,190,"lab"],["標的の組織",805,195,375,390,"micro"],["肝臓と腸（エストロゲンの代謝）",20,620,1160,270,"gut"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  chol:[600,45,"コレステロール","macro","myth"], preg:[600,140,"プレグネノロン","macro","myth"],
+  aldo:[300,282,"アルドステロン","endo",""], cort:[300,372,"コルチゾール","endo","acth"], dhea:[110,490,"DHEA","endo","acth lyase"], dheas:[300,490,"DHEA-S","endo","acth"],
+  prog:[530,250,"プロゲステロン","skin",""], andro:[500,330,"アンドロゲン","skin","lhfsh"], estro:[690,330,"エストロゲン（E1・E2）","skin","arom lhfsh"],
+  andr:[530,460,"アンドロステンジオン","lab","lyase"], testo:[705,460,"テストステロン","lab","lhfsh"],
+  dht:[1010,265,"DHT","micro",""], e2t:[1010,360,"エストラジオール","micro","arom"], intra:[990,480,"組織で性ホルモンに（イントラクリン）","micro",""],
+  ein:[110,700,"エストロゲン","gut",""], ph1:[345,700,"第1相（2-OH・4-OH・16α-OH）","gut","myth"], ph2:[640,700,"第2相（抱合）","gut",""],
+  urine:[850,670,"尿へ","gut",""], bile:[850,760,"胆汁へ","gut",""], gut:[1045,760,"腸内細菌のβ-グルクロニダーゼ","gut",""]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン]
+  ["e_cyp","chol","preg",600,92,705,92,"ミトコンドリアのCYP11A1","myth"],
+  ["e_aldo","preg","aldo",420,190,0,0,"",""],
+  ["e_cort","preg","cort",430,260,0,0,"","acth"],
+  ["e_dhea","preg","dhea",250,190,0,0,"","acth lyase"],
+  ["e_sult","dhea","dheas",205,490,205,465,"SULT2A1",""],
+  ["e_prog","preg","prog",560,190,0,0,"",""],
+  ["e_theca","preg","andro",470,230,450,292,"莢膜細胞（LH）","lhfsh"],
+  ["e_gran","andro","estro",595,330,598,362,"顆粒膜細胞（FSH）・アロマターゼ","arom lhfsh"],
+  ["e_ley1","preg","andr",440,330,455,415,"DHEAを経て","lyase"],
+  ["e_ley2","andr","testo",618,460,618,495,"ライディッヒ細胞（LH）","lhfsh"],
+  ["e_5ar","testo","dht",860,330,890,300,"5α還元酵素",""],
+  ["e_arom","testo","e2t",870,430,900,410,"アロマターゼ","arom"],
+  ["e_intra","dheas","intra",650,700,650,600,"皮膚・脂肪・骨などの組織へ",""],
+  ["e_ph1","ein","ph1",215,700,0,0,"",""],
+  ["e_ph2","ph1","ph2",500,700,0,0,"",""],
+  ["e_urine","ph2","urine",760,680,0,0,"",""],
+  ["e_bile","ph2","bile",760,740,0,0,"",""],
+  ["e_gut","bile","gut",945,760,0,0,"",""],
+  ["e_re","gut","ein",600,890,600,868,"抱合を外して再吸収（腸肝循環）",""]
+];
+const INFO = {
+  chol:["コレステロール","ステロイドホルモン（副腎のコルチゾール・アルドステロン、性ホルモン）の材料です。分子栄養医学の臨床では「LDLコレステロールが低いとテストステロンの材料が足りない」と説明されることがありますが、経験的な仮説（検証されていない）です。スタチンでコレステロールを下げた男性501人の5試験のまとめでも、テストステロンの低下は平均0.66nmol/L（約19ng/dL）と小さいものでした。",[[it("06-17"),"コレステロールは材料"],[it("24-01"),"テストステロンの作られ方と働き"]]],
+  preg:["プレグネノロン","各細胞がミトコンドリアのCYP11A1でコレステロールから作ります。細胞ごとに作られるので、層や臓器をまたいで融通される共通のプールはありません。そのため、コルチゾールを作り続けるとプレグネノロンが奪われて性ホルモンが減るという「コルチゾール・スティール」の説は成り立ちません。",[[it("17-02"),"「副腎疲労」という考え方の検証"],[it("23-01"),"ステロイドの合成と性周期"]]],
+  aldo:["アルドステロン（球状層）","副腎皮質の球状層は17α-水酸化酵素（CYP17）を持たず、アルドステロンを作ります。",[[it("17-02"),"「副腎疲労」という考え方の検証"]]],
+  cort:["コルチゾール（束状層）","視床下部のCRH → 下垂体のACTHを受けて、束状層がコルチゾールを作ります。束状層はCYP17を持ちますが、17,20-リアーゼの活性が乏しいのでコルチゾールになります。副腎皮質はコルチゾールをためられず、ACTHの信号を受けるたびにその場で作ります。コルチゾールが視床下部・下垂体・海馬の受容体に結合すると、CRHとACTHが抑えられます（負のフィードバック）。",[[it("17-01"),"ストレス反応とHPA軸"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  dhea:["DHEA（網状層）","いちばん内側の網状層では、シトクロムb5がCYP17の17,20-リアーゼ活性を高めるので、プレグネノロンからDHEAができやすくなります。分泌を主に促すのはACTHですが、DHEAの量を一定に保つ負のフィードバックはありません。",[[it("17-08"),"DHEAとDHEA-S ― 作られ方と年齢による変化"],[ar("dhea"),"記事：DHEAは「長寿ホルモン」なの？"]]],
+  dheas:["DHEA-S","網状層の硫酸転移酵素（SULT2A1）がDHEAに硫酸を付けて作ります。血中に最も多いステロイドホルモンで、アルブミンに強く結合し、血中から消えるのが遅いため、副腎のアンドロゲンの量はDHEA-Sで見て、年代・性別ごとの基準で読みます。70歳以上の平均は最盛期の約2割です。",[[it("17-08"),"DHEAとDHEA-S ― 作られ方と年齢による変化"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  prog:["プロゲステロン","卵巣の細胞はプレグネノロンからプロゲステロンとアンドロゲンを作ります。排卵のあとの黄体はプロゲステロンを出し、子宮内膜を着床に備えさせて体温を上げます。黄体中期のプロゲステロンが3ng/mLを超えていれば、排卵があったと推定できます。",[[it("23-01"),"ステロイドの合成と性周期"],[it("11-11"),"女性ホルモンの血液検査"]]],
+  andro:["アンドロゲン（莢膜細胞）","卵胞では、外側の莢膜細胞が黄体形成ホルモン（LH）を受けてアンドロゲン（アンドロステンジオン・テストステロン）を作り、隣の顆粒膜細胞へ渡します（2細胞2ゴナドトロピン説）。",[[it("23-01"),"ステロイドの合成と性周期"]]],
+  estro:["エストロゲン（顆粒膜細胞）","内側の顆粒膜細胞が卵胞刺激ホルモン（FSH）を受けて、アロマターゼ（CYP19A1）でアンドロゲンをエストロゲン（エストロン E1・エストラジオール E2）に変えます。主席卵胞の出すE2が増えるとLHが急に上がって排卵が起こります。",[[it("23-01"),"ステロイドの合成と性周期"],[ar("female-hormones"),"記事：閉経の前後で骨とLDLはどう変わる？"]]],
+  andr:["アンドロステンジオン","ライディッヒ細胞はコレステロールをミトコンドリアでプレグネノロンに変え、DHEAやアンドロステンジオンを経てテストステロンを作ります。",[[it("24-01"),"テストステロンの作られ方と働き"]]],
+  testo:["テストステロン（精巣）","男性のテストステロンの大部分は精巣のライディッヒ細胞で作られます。視床下部のGnRHを受けて下垂体がLHとFSHを出し、LHがライディッヒ細胞にテストステロンを作らせます。テストステロンとエストラジオールは視床下部と下垂体に戻ってLHを抑えます。外からテストステロンを入れると、この抑えが強く働いてLHとFSHが下がり、精子形成が抑えられます。血中のテストステロンの多くはSHBGとアルブミンに結合して運ばれます。",[[it("24-01"),"テストステロンの作られ方と働き"],[it("24-03"),"LOH症候群（加齢男性性腺機能低下症）"],[ar("testosterone"),"記事：男性ホルモンは年齢でどう下がる？"]]],
+  dht:["DHT（ジヒドロテストステロン）","標的の組織でテストステロンが5α還元酵素により、より強いDHTに変わります。DHTは前立腺と外性器、ひげや頭髪に働きます。",[[it("24-01"),"テストステロンの作られ方と働き"]]],
+  e2t:["エストラジオール（標的の組織）","テストステロンはアロマターゼでエストラジオールにも変わり、骨・脂肪や視床下部・下垂体への戻りの抑えに働きます。健康な20〜50歳の男性400人の試験では、テストステロンが足りないと除脂肪量と筋力が落ち、エストラジオールが足りないと体脂肪が増え、性欲の低下には両方が関わりました。",[[it("24-01"),"テストステロンの作られ方と働き"]]],
+  intra:["イントラクリン","DHEAそのものの働きは弱く、皮膚・脂肪・骨などの組織に入ってからテストステロンやエストロゲンに変わって働きます。組織が使う分の性ホルモンをその場で作るこのしくみをイントラクリンと呼びます。閉経後の女性では、この経路（副腎のアンドロゲンが脂肪組織でエストロンに変わる分）が性ホルモンの主な供給源になり、65〜75歳の男性でも体内のアンドロゲンの約4割をDHEAがまかないます。",[[it("17-08"),"DHEAとDHEA-S ― 作られ方と年齢による変化"],[it("23-07"),"閉経後に体で起きること"]]],
+  ein:["エストロゲンの代謝","エストロゲンは肝臓で2段階に代謝され、尿と胆汁へ出ます。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"]]],
+  ph1:["第1相（水酸基を付ける）","2位・4位・16α位に水酸基が付きます（CYP1A1・CYP1B1など）。4-OHからできるキノンはDNAに結合しうるため、グルタチオン抱合で処理されます。2-OHや4-OHはCOMTがメチル基を付けてメトキシ体にします。分子栄養医学では2-OHを「善玉」、16α-OHを「悪玉」として尿の2:16比を上げるよう勧めることがありますが、根拠はいずれも観察研究で、比を変えて乳がんが減るかは確かめられていません。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"],[it("15-04"),"COMT・MAOA・DAOなど"]]],
+  ph2:["第2相（抱合）","第1相の産物もグルクロン酸抱合・硫酸抱合を受けて、尿と胆汁へ出ます。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"]]],
+  urine:["尿へ","抱合を受けたエストロゲンは尿に出ます。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"]]],
+  bile:["胆汁へ","胆汁に出た抱合型エストロゲンは腸に届きます。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"]]],
+  gut:["エストロボローム","エストロゲンの代謝に関わる腸内細菌の遺伝子のまとまりです。腸内細菌のβ-グルクロニダーゼが抱合を外すと、活性型のエストロゲンが再吸収されます（腸肝循環）。細菌がエストロゲンを作るのではなく、再吸収を増やします。便のβ-グルクロニダーゼの値で治療を決める根拠はありません。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"]]],
+  e_cyp:["CYP11A1","コレステロールをミトコンドリアに運び、CYP11A1でプレグネノロンに変えます。卵巣・精巣・副腎のどの細胞もこの反応から始めます。",[[it("23-01"),"ステロイドの合成と性周期"],[it("24-01"),"テストステロンの作られ方と働き"]]],
+  e_gran:["2細胞2ゴナドトロピン説","莢膜細胞がLHを受けてアンドロゲンを作り、顆粒膜細胞がFSHを受けてアロマターゼでエストロゲンに変えます。",[[it("23-01"),"ステロイドの合成と性周期"]]],
+  e_re:["腸肝循環","腸内細菌が抱合を外したエストロゲンは再び吸収されます。",[[it("23-04"),"エストロゲンの代謝とエストロボローム"]]],
+  steal:["コルチゾール・スティールの説","コルチゾールを作り続けると共通の材料のプレグネノロンが奪われ、DHEAや性ホルモンが減るという説です。副腎皮質は層ごとに持つ酵素が違い、プレグネノロンは各細胞のミトコンドリアで作られるので、層をまたいで融通される共通のプールはありません。教科書はこの説を成り立たないとしています。ストレス時のDHEAの低下には、高血糖や炎症で網状層の働きが落ちるという説明がありますが、結論は出ていません。",[[it("17-02"),"「副腎疲労」という考え方の検証"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  c_acth:["ACTH（HPA軸）","視床下部のCRH → 下垂体のACTHが、束状層のコルチゾールと網状層のDHEAの分泌を促します。コルチゾールはCRHとACTHを抑えますが、DHEAを一定に保つ負のフィードバックはありません。",[[it("17-01"),"ストレス反応とHPA軸"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  c_lhfsh:["LH・FSH","女性ではLHが莢膜細胞のアンドロゲン、FSHが顆粒膜細胞のエストロゲンの合成を促します。男性ではLHがライディッヒ細胞にテストステロンを作らせ、FSHと精巣内の高いテストステロンが精子を育てます。卵巣予備能をみるときは、FSHとE2を月経2〜4日目に測ります。",[[it("23-01"),"ステロイドの合成と性周期"],[it("24-01"),"テストステロンの作られ方と働き"],[it("11-11"),"女性ホルモンの血液検査"]]],
+  c_arom:["アロマターゼ（CYP19A1）","アンドロゲンをエストロゲンに変える酵素です。卵巣の顆粒膜細胞のほか、脂肪などの組織でも働き、閉経後は副腎のアンドロゲンが脂肪組織でエストロンに変わる分が主な供給源になります。男性でもテストステロンがアロマターゼでエストラジオールになります。",[[it("23-01"),"ステロイドの合成と性周期"],[it("24-01"),"テストステロンの作られ方と働き"]]],
+  c_lyase:["17,20-リアーゼ（CYP17）","性ホルモンの側（DHEA）へ進むかを分ける活性です。球状層はCYP17を持たず、束状層はCYP17を持つが17,20-リアーゼ活性が乏しく、網状層はシトクロムb5がこの活性を高めてDHEAを作ります。",[[it("17-02"),"「副腎疲労」という考え方の検証"],[it("17-08"),"DHEAとDHEA-S ― 作られ方と年齢による変化"]]],
+  c_myth:["よくある説明（検証されていない）","3つあります。①コルチゾール・スティール（プレグネノロンの奪い合い）は、層ごとに別々に作られるので成り立たない。②「LDLが低いとテストステロンの材料が足りない」は経験的な仮説で、スタチンの試験でもテストステロンの低下は小さかった。③尿の2:16比を上げるとよいという説明は、観察研究だけで確かめられていない。",[[it("17-02"),"「副腎疲労」という考え方の検証"],[it("24-01"),"テストステロンの作られ方と働き"],[it("23-04"),"エストロゲンの代謝とエストロボローム"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("stsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="sta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: "ed", "marker-end": "url(#sta)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "myth"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+// 副腎皮質の3つの層（帯）
+[["球状層：CYP17を持たない",240,"aldo"],["束状層：17,20-リアーゼが乏しい",330,"cort"],["網状層：17,20-リアーゼ（b5が高める）",420,"dhea"]].forEach(([l, y, id], i) => {
+  el("rect", {x: 32, y, width: 350, height: i === 2 ? 150 : 82, rx: 10, fill: "var(--c-endo)", "fill-opacity": .05, stroke: "none"});
+  const g = el("g", {"data-id": id, "data-ch": "lyase"}); el("text", {x: 44, y: y + 20, class: "sub"}, g).textContent = l;
+});
+myth("steal", 668, 140); myth("chol", 690, 45); myth("ph1", 478, 682);
+el("text", {x: 690, y: 145, class: "note"}).textContent = "各細胞のミトコンドリアで作る。共通のプールはない";
+el("text", {x: 44, y: 560, class: "note"}).textContent = "70歳以上のDHEA-Sは最盛期の約2割";
+el("text", {x: 822, y: 532, class: "note"}).textContent = "閉経後は副腎のアンドロゲンが";
+el("text", {x: 822, y: 550, class: "note"}).textContent = "脂肪組織でエストロンに変わる分が主";
+el("text", {x: 424, y: 538, class: "note"}).textContent = "外からのテストステロンはLH・FSHを下げ、";
+el("text", {x: 424, y: 556, class: "note"}).textContent = "精子形成を抑える";
+const panel = document.getElementById("stpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>どのステロイドもコレステロール → プレグネノロンから始まります。どの細胞がどの酵素を持つかで、できるホルモンが分かれます。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("stchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/06-17.html">コレステロールは材料</a></li><li><a href="../items/11-10.html">副腎の血液検査 ― コルチゾール・ACTH・DHEA-S</a></li><li><a href="../items/11-11.html">女性ホルモンの血液検査 ― E2・P4・LH・FSH・PRL・AMH</a></li><li><a href="../items/11-12.html">男性ホルモンの血液検査 ― テストステロン・SHBG・LH・PSA</a></li><li><a href="../items/17-01.html">ストレス反応とHPA軸</a></li><li><a href="../items/17-02.html">「副腎疲労」という考え方の検証</a></li><li><a href="../items/17-08.html">DHEAとDHEA-S ― 作られ方と年齢による変化</a></li><li><a href="../items/23-01.html">ステロイドの合成と性周期</a></li><li><a href="../items/23-04.html">エストロゲンの代謝とエストロボローム</a></li><li><a href="../items/23-07.html">閉経後に体で起きること</a></li><li><a href="../items/24-01.html">テストステロンの作られ方と働き</a></li><li><a href="../items/24-03.html">LOH症候群（加齢男性性腺機能低下症）</a></li><li><a href="../articles/dhea.html">記事：DHEAは「長寿ホルモン」？ 観察研究と、補充で長生きできるかを確かめた試験</a></li><li><a href="../articles/testosterone.html">記事：男性ホルモンは年齢でどう下がる？ LOH症候群の見分け方と栄養素の根拠</a></li><li><a href="../articles/female-hormones.html">記事：閉経の前後で骨とLDLはどう変わる？ 女性ホルモンの一生と閉経後の体</a></li><li><a href="../articles/adrenal-fatigue.html">記事：「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第17章「ストレス反応とHPA軸」「「副腎疲労」という考え方の検証」「DHEAとDHEA-S」、第23章「ステロイドの合成と性周期」「エストロゲンの代謝とエストロボローム」、第24章「テストステロンの作られ方と働き」と、図「女性ホルモンの合成と性周期」「テストステロンの調節と合成」「DHEAとDHEA-S」「エストロゲンの代謝とエストロボローム」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>
