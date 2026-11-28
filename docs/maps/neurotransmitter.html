@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>神経伝達物質の合成のマップ｜栄養医学ペディア</title>
+<meta name="description" content="トリプトファン→セロトニン→メラトニン、フェニルアラニン・チロシン→ドーパミン→ノルアドレナリン→アドレナリン、グルタミン酸→GABA、ヒスチジン→ヒスタミンの合成と補因子（BH4・鉄、B6、銅・ビタミンC、SAMe）、血液脳関門での取り合い、キヌレニン経路、腸のセロトニン、BH4の再生を1枚にした図。B6・鉄とBH4・銅・血液脳関門・セロトニン症候群などを選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/neurotransmitter.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="神経伝達物質の合成のマップ｜栄養医学ペディア">
+<meta property="og:description" content="トリプトファン→セロトニン→メラトニン、フェニルアラニン・チロシン→ドーパミン→ノルアドレナリン→アドレナリン、グルタミン酸→GABA、ヒスチジン→ヒスタミンの合成と補因子（BH4・鉄、B6、銅・ビタミンC、SAMe）、血液脳関門での取り合い、キヌレニン経路、腸のセロトニン、BH4の再生を1枚にした図。B6・鉄とBH4・銅・血液脳関門・セロトニン症候群などを選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/neurotransmitter.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-neuro">
+    <div class="tags g-neuro"><span class="cat">回路マップ</span></div>
+    <h1>神経伝達物質の合成のマップ</h1>
+    <!-- SOURCES keys=21-01,21-02,21-03,21-04,21-05,08-09,07-09 figs=脳_合成経路と補因子,脳_トリプトファンの行き先,脳_血液脳関門の取り合い -->
+<!-- 神経伝達物質の合成のマップ（中身は教科書 21-1「神経伝達物質の合成と補酵素」「腸脳相関と炎症」、21-2「神経伝達物質のアンバランスという見方」「食物依存と糖」、21-3「うつ・不安と栄養」、8-2「ビタミンB6」、7-3「アミノ酸から作られるもの」と図「神経伝達物質の合成経路と補因子」「トリプトファンの行き先と腸脳相関」「材料のアミノ酸が脳に届くまで」から） -->
+<style>
+.ntmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.ntmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.ntmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.ntmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.ntmap .chips .red{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.ntmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.ntmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ntmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.ntmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.ntmap .zl{font-size:15px;font-weight:900}
+.ntmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.ntmap .nd rect{fill:var(--card);stroke-width:2}
+.ntmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ntmap [data-id]{cursor:pointer}
+.ntmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.ntmap .dsh{fill:none;stroke:#8A93A3;stroke-width:2;stroke-dasharray:5 4}
+.ntmap .ez rect{fill:#fff;stroke:#C9CED8}
+.ntmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.ntmap .my circle{fill:#E0A526}
+.ntmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ntmap .note{font-size:12.5px;fill:var(--sub)}
+.ntmap .notered{font-size:12.5px;font-weight:800;fill:#B03A2E}
+.ntmap .dim{opacity:.15;transition:opacity .2s}
+.ntmap .hl rect,.ntmap .hl circle{stroke:#111;stroke-width:3}
+.ntmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.ntmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.ntmap .panel h3{margin:0 0 8px;font-size:17px}
+.ntmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.ntmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.ntmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.ntmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.ntmap .board{grid-template-columns:1fr}.ntmap .panel{position:static}.ntmap svg{min-width:920px}.ntmap .swipe{display:block}}
+</style>
+<div class="ntmap">
+  <p class="lead">神経伝達物質はアミノ酸を材料に、酵素の反応を何段か経て作られます。水酸化はBH4と鉄、脱炭酸はビタミンB6（PLP）、ノルアドレナリンへの変換は銅とビタミンC、メチル化はSAMeを使います。トリプトファンは血液脳関門でほかのアミノ酸と運び手を取り合い、遊離の分の大部分はキヌレニン経路に入ります。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="ntchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="ntsvg" viewBox="0 0 1200 1000" role="img" aria-label="神経伝達物質の合成の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="ntpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第21章の図「神経伝達物質の合成経路と補因子」「トリプトファンの行き先と腸脳相関」「材料のアミノ酸が脳に届くまで」を簡略化したものです。矢印の上の札は酵素と、標準の生化学の補因子です。黄色の「？」は、分子栄養医学の解説で使われるが、標準の生化学や試験で確かめられていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {b6:["ビタミンB6（PLP）","micro"], fe:["鉄とBH4","lab"], cu:["銅・ビタミンC","macro"], bbb:["血液脳関門での取り合い","gut"], myth:["直接の補因子ではないもの・検証されていない説明","warn"], ss:["セロトニン症候群の注意","red"]};
+const ZONES = [   // [名前, x, y, 幅, 高さ, 色]
+  ["血液",20,20,230,600,"lab"],["血液脳関門",262,20,120,600,"base"],["セロトニン・メラトニン",395,20,250,600,"neuro"],["カテコールアミン",660,20,275,600,"endo"],["アミノ酸系",950,20,230,600,"cell"],
+  ["トリプトファンの行き先",20,640,620,345,"macro"],["腸の粘膜",655,640,260,345,"gut"],["BH4の流れ",930,640,250,345,"micro"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  prot:[135,90,"食事のたんぱく質","lab","bbb"], trpb:[135,240,"トリプトファン","lab","bbb ss"], lnaa:[135,330,"ほかの大型の中性アミノ酸","lab","bbb"], gabas:[135,470,"GABAのサプリ","lab","bbb myth"],
+  car:[322,285,"共通の運び手","base","bbb"],
+  trp2:[520,90,"トリプトファン","neuro","bbb fe ss"], htp:[520,200,"5-HTP","neuro","b6 fe ss"], ser:[520,310,"セロトニン","neuro","b6 ss"], mel:[520,420,"メラトニン（松果体）","neuro",""], ssn:[520,535,"セロトニン症候群の注意","red","ss"],
+  phe:[797,80,"フェニルアラニン","endo","fe"], tyr:[797,170,"チロシン","endo","fe"], dopa:[797,260,"L-ドーパ","endo","fe b6"], da:[797,350,"ドーパミン","endo","b6 cu"], na:[797,440,"ノルアドレナリン","endo","cu"], adr:[797,530,"アドレナリン（副腎髄質）","endo",""],
+  gln:[1065,80,"グルタミン","cell",""], glu:[1065,170,"グルタミン酸（興奮性）","cell","b6"], gaba:[1065,260,"GABA（抑制性）","cell","b6"], his:[1065,370,"ヒスチジン","cell","b6"], hista:[1065,460,"ヒスタミン","cell","b6"], ach:[1065,555,"アセチルコリン","cell",""],
+  ftrp:[120,740,"遊離のトリプトファン","macro",""], kyn:[345,740,"キヌレニン経路（大部分）","macro",""], tdo:[150,830,"TDO（コルチゾールで誘導）","macro",""], ido:[150,900,"IDO（炎症で誘導）","macro",""],
+  nad:[530,820,"NAD⁺の材料","macro",""], quin:[505,890,"キノリン酸（NMDA受容体を刺激）","macro",""], kyna:[520,950,"キヌレン酸（抑える側）","macro",""],
+  ec:[785,720,"腸のEC細胞","gut","bbb"], gser:[785,830,"腸のセロトニン","gut","bbb"], gfx:[785,920,"腸の運動・血小板","gut",""],
+  gtp:[1055,720,"GTP","micro","fe"], bh4:[1055,810,"BH4","micro","fe"], ubh:[1055,900,"使われたBH4","micro","fe"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 点線か]
+  ["e_prot","prot","trpb",135,165,0,0,"","bbb",0],
+  ["e_trp","trpb","car",250,255,0,0,"","bbb",0],
+  ["e_lnaa","lnaa","car",250,320,0,0,"","bbb",0],
+  ["e_in","car","trp2",420,90,0,0,"","bbb",0],
+  ["e_th","trp2","htp",520,145,520,145,"水酸化酵素：BH4・鉄","fe",0],
+  ["e_aadc1","htp","ser",520,255,520,255,"AADC：B6（PLP）","b6",0],
+  ["e_mel","ser","mel",520,365,520,365,"アセチル化・メチル化：SAMe","ss",0],
+  ["e_ph","phe","tyr",797,125,797,125,"水酸化酵素：BH4・鉄","fe",0],
+  ["e_ty","tyr","dopa",797,215,797,215,"水酸化酵素：BH4・鉄","fe",0],
+  ["e_aadc2","dopa","da",797,305,797,305,"AADC：B6（PLP）","b6",0],
+  ["e_dbh","da","na",797,395,797,395,"β-水酸化酵素：銅・ビタミンC","cu",0],
+  ["e_pnmt","na","adr",797,485,797,485,"メチル化：SAMe","",0],
+  ["e_gln","gln","glu",1065,125,0,0,"","",0],
+  ["e_gad","glu","gaba",1065,215,1065,215,"GAD：B6（PLP）","b6",0],
+  ["e_hdc","his","hista",1065,415,1065,415,"B6（PLP）","b6",0],
+  ["e_kyn","ftrp","kyn",220,740,0,0,"","",0],
+  ["e_tdo","tdo","kyn",270,815,0,0,"","",1],
+  ["e_ido","ido","kyn",280,880,0,0,"","",1],
+  ["e_nad","kyn","nad",530,760,0,0,"","",0],
+  ["e_quin","kyn","quin",355,890,0,0,"","",0],
+  ["e_kyna","kyn","kyna",330,955,0,0,"","",0],
+  ["e_ec","ec","gser",785,775,785,775,"体のセロトニンの9割以上","bbb",0],
+  ["e_gfx","gser","gfx",785,875,0,0,"","",0],
+  ["e_g1","gtp","bh4",1055,765,0,0,"","fe",0],
+  ["e_use","bh4","ubh",975,855,985,855,"水酸化で使う","fe",0],
+  ["e_dhpr","ubh","bh4",1140,855,1125,855,"DHPRで再生","fe",0]
+];
+const L21 = [it("21-01"),"神経伝達物質の合成と補酵素"], L08 = [it("08-09"),"ビタミンB6 ― アミノ酸と神経伝達物質"], L07 = [it("07-09"),"アミノ酸から作られるもの"], L22 = [it("21-02"),"腸脳相関と炎症"], L23 = [it("21-03"),"神経伝達物質のアンバランスという見方"], L25 = [it("21-05"),"うつ・不安と栄養"], LA = [ar("depression-nutrition"),"記事：栄養で手当てする前に何を確かめる？"];
+const INFO = {
+  prot:["食事のたんぱく質","神経伝達物質の材料のアミノ酸はたんぱく質から摂ります。分子栄養医学の臨床では体重1kgあたり1.0g以上を目安にすることが多く、国の推奨量とおおむね重なります。セロトニンやドーパミンが足りない人では、材料のたんぱく質（とその消化）が足りているかを最初に確かめます。",[L21,L07]],
+  trpb:["血液のトリプトファン","トリプトファンは血液脳関門の運び手を、ほかの大型の中性アミノ酸と取り合います。ラットではインスリンの注射や炭水化物の食事で、血液と脳のトリプトファンが増え、脳のセロトニンも増えました（動物での結果）。",[L21]],
+  lnaa:["ほかの大型の中性アミノ酸","トリプトファンと同じ運び手を使うアミノ酸で、血液脳関門でトリプトファンと取り合います。",[L21]],
+  car:["血液脳関門の共通の運び手","トリプトファンはこの運び手をほかの大型の中性アミノ酸と取り合って、脳に入ります。腸で作られるセロトニンは血液脳関門を通りません。",[L21,L22]],
+  gabas:["GABAのサプリ","GABAのサプリは口から摂って血液脳関門を通るかがはっきりせず、効果の根拠も乏しいとされます。GABAやアミノ酸単体のサプリを足す前に、たんぱく質の量と食事の回数を整えます。",[L21]],
+  trp2:["脳のトリプトファン","トリプトファン水酸化酵素で5-HTP（5-ヒドロキシトリプトファン）になります。陽電子放出断層撮影（PET）で脳のセロトニン合成の速さを測った研究では、男性の平均が女性より52%高かった。",[L21]],
+  htp:["5-HTP","芳香族L-アミノ酸脱炭酸酵素（AADC）でセロトニンになります。AADCはビタミンB6の活性型PLPを使います。うつ病への5-HTP・トリプトファンには小規模な陽性試験はありますが、有効性は確立していません。抗うつ薬と重ねるとセロトニン症候群を起こしえます。",[L21,L23,L08]],
+  ser:["セロトニン","松果体でアセチル化とメチル化を受けてメラトニンになります。2022年に公開されたアンブレラ・レビューは、うつ病が低いセロトニンで起こるという一貫した証拠はないと結論しました。抗うつ薬の効果を否定したものではありません。",[L21,L23]],
+  mel:["メラトニン","松果体ではセロトニンがアセチル化とメチル化を受けてメラトニンになります。このメチル化は、メチル基を配るS-アデノシルメチオニン（SAMe）を使います。",[L21]],
+  ssn:["セロトニン症候群の注意","5-HTP、トリプトファン、SAMe、セントジョーンズワートを抗うつ薬（SSRI・SNRI・MAO阻害薬など）、トラマドール、トリプタン、リネゾリドと重ねると、セロトニン症候群を起こしえます。振戦、反射の亢進、クローヌス、発汗、興奮、高体温が出て、重ければ命にかかわります。始める前に併用薬の一覧、躁・軽躁の既往と家族歴、希死念慮を確かめ、栄養介入の開始を理由に抗うつ薬を中止・減量しません。",[L25,LA]],
+  phe:["フェニルアラニン","水酸化されてチロシンになります。この水酸化酵素もBH4と鉄を使います。",[L21]],
+  tyr:["チロシン","チロシン水酸化酵素でL-ドーパになります。チロシンからは甲状腺ホルモンやメラニンも作られます。うつ病へのチロシンは、1日100mg/kgを4週間使った二重盲検試験で抗うつ効果がみられませんでした。",[L21,L07,L23]],
+  dopa:["L-ドーパ","芳香族L-アミノ酸脱炭酸酵素（AADC）でドーパミンになります。AADCはPLPを使います。",[L21,L08]],
+  da:["ドーパミン","ドーパミンβ-水酸化酵素でノルアドレナリンになります。脳の報酬系は中脳の腹側被蓋野から側坐核へ向かうドーパミン神経を中心とし、おいしい食べ物も依存性の薬物もここでドーパミンを出します。",[L21,[it("21-04"),"食物依存と糖"]]],
+  na:["ノルアドレナリン","ドーパミンβ-水酸化酵素がドーパミンから作ります。この酵素は銅とビタミンCを使います。副腎髄質ではさらにアドレナリンになります。",[L21]],
+  adr:["アドレナリン","副腎髄質ではノルアドレナリンがメチル化されてアドレナリンになります。このメチル化はSAMeを使います。",[L21]],
+  gln:["グルタミン","興奮性のグルタミン酸はグルタミンから作られます。",[L21]],
+  glu:["グルタミン酸（興奮性）","グルタミン酸脱炭酸酵素（GAD）で抑制性のGABAになります。キヌレニン経路でできるキノリン酸は、グルタミン酸のNMDA型受容体を刺激します。",[L21,L22]],
+  gaba:["GABA（抑制性）","γ-アミノ酪酸。グルタミン酸からGADで作られ、GADはPLPを使います。",[L21,L08]],
+  his:["ヒスチジン","PLPを使う脱炭酸でヒスタミンになります。",[L08,L07]],
+  hista:["ヒスタミン","ヒスチジンからPLPを使って作られます。",[L08]],
+  ach:["アセチルコリン","コリンとアセチルCoAからできます。",[L21]],
+  ftrp:["遊離のトリプトファン","食事のトリプトファンの多くはたんぱく質の合成に使われます。合成に回らない遊離の分は大部分がキヌレニン経路で分解され、セロトニンとメラトニンになるのはわずかです。",[L22]],
+  kyn:["キヌレニン経路","経路の先ではNAD⁺の材料のほか、NMDA型受容体を刺激するキノリン酸と、抑える側のキヌレン酸ができます。インターフェロンαを治療に使うと一部の人にうつ病が起こり、炎症が抑うつを招くしくみの一つにIDOによるトリプトファンの分解が考えられています。",[L22]],
+  tdo:["TDO（肝臓）","トリプトファン2,3-ジオキシゲナーゼ。キヌレニン経路の入口の酵素で、肝臓にあり、コルチゾールで誘導されます。",[L22]],
+  ido:["IDO（全身の細胞）","インドールアミン2,3-ジオキシゲナーゼ。全身の細胞にあり、インターフェロンγなどの炎症性サイトカインで誘導されます。抑うつのある人で炎症を疑うときは、CRPなど標準の検査と感染・炎症の元の診察から始めます。",[L22]],
+  nad:["NAD⁺の材料","キヌレニン経路の先でNAD⁺の材料ができます。トリプトファンからはナイアシン（NAD）も作られます。",[L22,L07]],
+  quin:["キノリン酸","グルタミン酸のNMDA（N-メチル-D-アスパラギン酸）型受容体を刺激します。",[L22]],
+  kyna:["キヌレン酸","NMDA型受容体を抑える側に働きます。",[L22]],
+  ec:["腸のEC細胞","体のセロトニンの9割以上は腸粘膜の腸クロム親和性細胞（EC細胞）で作られます。マウスでは芽胞を作る腸内細菌がEC細胞のセロトニン合成を促しました。",[L22]],
+  gser:["腸のセロトニン","血液脳関門を通らず、腸の運動と血小板の働きにかかわります。腸から脳への経路には迷走神経、免疫と炎症、細菌の代謝物、HPA軸があります。ヒトでは34の対照試験のメタ解析で、プロバイオティクスはうつ症状に小さな効果を示し、プレバイオティクスはプラセボと差がありませんでした。",[L22]],
+  gfx:["腸の運動・血小板","腸のセロトニンは腸の運動と血小板の働きにかかわります。腸のセロトニン不足で線維筋痛症や片頭痛が起こるという説明は、ヒトで確かめられていません。",[L22]],
+  gtp:["GTP","BH4（テトラヒドロビオプテリン）はGTPから作られます。",[L21]],
+  bh4:["BH4","フェニルアラニン・チロシン・トリプトファンの3つの水酸化酵素は、BH4と鉄を使います。",[L21]],
+  ubh:["使われたBH4","水酸化で使われたBH4は、NADHを使うジヒドロプテリジン還元酵素（DHPR）で再生されます。ナイアシンからできるNADHはこの再生に使われます。",[L21]],
+  e_dhpr:["DHPRによる再生","使われたBH4は、NADHを使うジヒドロプテリジン還元酵素（DHPR）で再生されます。",[L21]],
+  e_th:["トリプトファン水酸化酵素","トリプトファンを5-HTPにする酵素で、BH4と鉄を使います。",[L21]],
+  e_ph:["フェニルアラニンの水酸化","フェニルアラニンを水酸化してチロシンにする段階で、BH4と鉄を使います。",[L21]],
+  e_ty:["チロシン水酸化酵素","チロシンをL-ドーパにする酵素で、BH4と鉄を使います。",[L21]],
+  e_aadc1:["AADC（芳香族L-アミノ酸脱炭酸酵素）","5-HTPをセロトニンに、L-ドーパをドーパミンにする酵素で、PLPを使います。",[L21,L08]],
+  e_aadc2:["AADC（芳香族L-アミノ酸脱炭酸酵素）","L-ドーパをドーパミンに、5-HTPをセロトニンにする酵素で、PLPを使います。",[L21,L08]],
+  e_dbh:["ドーパミンβ-水酸化酵素","ドーパミンをノルアドレナリンにする酵素で、銅とビタミンCを使います。",[L21]],
+  e_mel:["アセチル化とメチル化","松果体でセロトニンがアセチル化とメチル化を受けてメラトニンになります。メチル化はSAMeを使います。SAMeのサプリも、抗うつ薬と重ねるとセロトニン症候群を起こしえます。",[L21,L25]],
+  e_pnmt:["メチル化（アドレナリン）","副腎髄質でノルアドレナリンがメチル化されてアドレナリンになります。メチル化はSAMeを使います。",[L21]],
+  e_gad:["GAD（グルタミン酸脱炭酸酵素）","グルタミン酸をGABAにする酵素で、PLPを使います。",[L21,L08]],
+  e_hdc:["ヒスチジンの脱炭酸","ヒスチジンからヒスタミンを作る段階で、PLPを使います。",[L08]],
+  e_ec:["腸のセロトニン","体のセロトニンの9割以上は腸のEC細胞で作られ、血液脳関門を通りません。",[L22]],
+  q_fol:["水酸化の段階の葉酸・ナイアシン","分子栄養医学の解説の図には、水酸化の段階に葉酸やナイアシンを置くものがあります。ナイアシンからできるNADHはBH4の再生に使われますが、葉酸もナイアシンも水酸化酵素の直接の補因子ではありません。補因子の不足を疑うときは図から推測せず、フェリチン・B12・葉酸などを血液検査で確かめます。",[L21]],
+  q_mg:["メラトニンのマグネシウム","分子栄養医学の解説の図には、メラトニンの段階にマグネシウムを置くものがありますが、メラトニン合成のマグネシウムは標準的な補因子にはあたりません。",[L21]],
+  q_pre:["前駆体を補えば良くなるという説明","分子栄養医学では、うつや不安を神経伝達物質のアンバランスとして捉え、トリプトファン・チロシン・5-HTPなどを補う手当てを組みます。臨床経験からの組み立てで、経験的な仮説（検証されていない）です。前駆体を補うと脳の神経伝達物質が生化学的に増えることはあっても、臨床的な改善を保証しません。「片方だけ続けると他方が枯渇する」という説明の根拠は模式図と1例です。",[L23,LA]],
+  q_gaba:["GABAのサプリ","口から摂って血液脳関門を通るかがはっきりせず、効果の根拠も乏しいとされます。",[L21]],
+  c_b6:["ビタミンB6（PLP）","活性型のPLPは、5-HTP→セロトニン・L-ドーパ→ドーパミン（AADC）、グルタミン酸→GABA（GAD）、ヒスチジン→ヒスタミンの脱炭酸に使われます。PLPへの変換にはビタミンB2（FMN）を使う酵素が関わります。大量のB6は感覚性の末梢神経障害を起こし、耐容上限量は成人40〜60mg/日（欧州は12mg/日）です。経口避妊薬・イソニアジド・多量の飲酒・透析の人ではB6不足を考え、疑わしければ血漿PLPで確かめます。",[L08,L21]],
+  c_fe:["鉄とBH4","フェニルアラニン・チロシン・トリプトファンの3つの水酸化酵素は、BH4と鉄を使います。BH4はGTPから作られ、使われたあとはNADHを使うDHPRで再生されます。神経伝達物質を作る酵素は鉄も必要とするので、補因子の不足を疑うときはフェリチンなどを血液検査で確かめます。",[L21,L07]],
+  c_cu:["銅・ビタミンC","ドーパミンをノルアドレナリンに変えるドーパミンβ-水酸化酵素は、銅とビタミンCを使います。",[L21]],
+  c_bbb:["血液脳関門での取り合い","トリプトファンは血液脳関門の共通の運び手を、ほかの大型の中性アミノ酸と取り合います。腸のEC細胞で作られるセロトニン（体の9割以上）は血液脳関門を通りません。GABAのサプリは通るかがはっきりしません。",[L21,L22]],
+  c_myth:["直接の補因子ではないもの・検証されていない説明","①水酸化の段階の葉酸・ナイアシンと、メラトニンのマグネシウムは、解説の図に見られますが直接の補因子ではありません。②前駆体（トリプトファン・チロシン・5-HTP）を補えば良くなるという組み立ては、経験的な仮説（検証されていない）です。③GABAのサプリが脳に届くかははっきりしません。",[L21,L23]],
+  c_ss:["セロトニン症候群の注意","5-HTP・トリプトファン・SAMe・セントジョーンズワートを抗うつ薬などと重ねると、セロトニン症候群（振戦、反射の亢進、クローヌス、発汗、興奮、高体温）を起こしえ、重ければ命にかかわります。双極性障害ではSAMeや5-HTPでも躁の報告があります。始める前に併用薬・躁の既往・希死念慮を確かめ、抗うつ薬の継続と減薬は精神科の主治医が判断します。",[L25,LA]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("ntsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+const col = c => c === "red" ? "#C0392B" : `var(--c-${c})`;
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="nta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, d]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: d ? "dsh" : "ed", "marker-end": "url(#nta)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+// GABAのサプリ：血液脳関門を通るかはっきりしない（点線）
+const gq = el("g", {class: "ez", "data-id": "gabas", "data-ch": "bbb myth"});
+el("path", {d: "M193,470 L300,470", class: "dsh"}, gq);
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: col(c)}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "myth"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("q_fol", 604, 145); myth("q_fol", 880, 125); myth("q_fol", 880, 215); myth("q_mg", 632, 365); myth("q_pre", 590, 310); myth("q_gaba", 322, 470);
+el("text", {x: 34, y: 382, class: "note"}).textContent = "分子栄養医学の臨床の目安は";
+el("text", {x: 34, y: 400, class: "note"}).textContent = "体重1kgあたり1.0g以上";
+el("text", {x: 322, y: 330, class: "note", "text-anchor": "middle"}).textContent = "取り合う";
+el("text", {x: 322, y: 505, class: "note", "text-anchor": "middle"}).textContent = "通るか";
+el("text", {x: 322, y: 522, class: "note", "text-anchor": "middle"}).textContent = "はっきりしない";
+el("text", {x: 1065, y: 593, class: "note", "text-anchor": "middle"}).textContent = "コリンとアセチルCoAから";
+el("text", {x: 34, y: 690, class: "note"}).textContent = "食事のトリプトファンの多くはたんぱく質の合成に使われる";
+el("text", {x: 34, y: 790, class: "sub"}).textContent = "経路の入口の酵素";
+el("text", {x: 34, y: 960, class: "note"}).textContent = "セロトニン・メラトニンになるのはわずか";
+el("text", {x: 785, y: 962, class: "notered", "text-anchor": "middle"}).textContent = "血液脳関門を通らない";
+const panel = document.getElementById("ntpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>上は血液から血液脳関門を越えて、セロトニン・カテコールアミン・アミノ酸系の神経伝達物質ができるまでです。矢印の札が酵素と補因子です。下はトリプトファンの行き先、腸のセロトニン、BH4の再生です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("ntchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" || g === "red" ? g : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/21-01.html">神経伝達物質の合成と補酵素</a></li><li><a href="../items/21-02.html">腸脳相関と炎症</a></li><li><a href="../items/21-03.html">神経伝達物質のアンバランスという見方</a></li><li><a href="../items/21-04.html">食物依存と糖</a></li><li><a href="../items/21-05.html">うつ・不安と栄養</a></li><li><a href="../items/08-09.html">ビタミンB6 ― アミノ酸と神経伝達物質</a></li><li><a href="../items/07-09.html">アミノ酸から作られるもの</a></li><li><a href="../articles/depression-nutrition.html">記事：うつ・不安に栄養を重ねる前に確かめること ― EPA・ビタミンD・サプリの注意</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第21章「神経伝達物質の合成と補酵素」「腸脳相関と炎症」「神経伝達物質のアンバランスという見方」「食物依存と糖」「うつ・不安と栄養」、第8章「ビタミンB6 ― アミノ酸と神経伝達物質」、第7章「アミノ酸から作られるもの」と図「神経伝達物質の合成経路と補因子」「トリプトファンの行き先と腸脳相関」「材料のアミノ酸が脳に届くまで」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

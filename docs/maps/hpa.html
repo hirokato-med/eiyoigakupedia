@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ストレスとHPA軸のマップ｜栄養医学ペディア</title>
+<meta name="description" content="ストレスに応じる2つの系（HPA軸のCRH→ACTH→コルチゾールと負のフィードバック、交感神経・副腎髄質）、日内リズムとCAR、甘草が11β-HSD2を抑えるしくみ、副腎不全・副腎クリーゼ・クッシング症候群など見逃してはいけない病気を1枚にした図。HPA軸・交感神経・日内リズム・甘草・見逃してはいけない病気・よくある説明を選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/hpa.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="ストレスとHPA軸のマップ｜栄養医学ペディア">
+<meta property="og:description" content="ストレスに応じる2つの系（HPA軸のCRH→ACTH→コルチゾールと負のフィードバック、交感神経・副腎髄質）、日内リズムとCAR、甘草が11β-HSD2を抑えるしくみ、副腎不全・副腎クリーゼ・クッシング症候群など見逃してはいけない病気を1枚にした図。HPA軸・交感神経・日内リズム・甘草・見逃してはいけない病気・よくある説明を選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/hpa.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-endo">
+    <div class="tags g-endo"><span class="cat">回路マップ</span></div>
+    <h1>ストレスとHPA軸のマップ</h1>
+    <!-- SOURCES keys=17-01,17-02,17-03,17-04,17-06,17-07,11-10 figs=副_HPA軸と受容体,副_甘草が効きすぎるしくみ,副_見逃さない病気,副_ステロイド薬と副腎クリーゼ,副_考え方の変遷 -->
+<!-- ストレスとHPA軸のマップ（中身は教科書 17-1「ストレス反応とHPA軸」「「副腎疲労」という考え方の検証」、17-2「見逃してはいけない病気」「唾液コルチゾールと問診」、17-3「睡眠・光・運動」「サプリと植物療法の根拠と注意」、11-4「副腎の血液検査」と図「ストレスに応じる2つの系」「甘草が偽アルドステロン症を起こすしくみ」「長引く疲れで先に除く病気」「ステロイド薬による副腎不全と副腎クリーゼ」「「副腎疲労」という考え方とその検証」から） -->
+<style>
+.hpmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.hpmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.hpmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.hpmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.hpmap .chips .red{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.hpmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.hpmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.hpmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.hpmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.hpmap .zl{font-size:15px;font-weight:900}
+.hpmap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.hpmap .nd rect{fill:var(--card);stroke-width:2}
+.hpmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.hpmap [data-id]{cursor:pointer}
+.hpmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.hpmap .fb{fill:none;stroke:#7C69B5;stroke-width:1.8;stroke-dasharray:5 4}
+.hpmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.hpmap .ez rect{fill:#fff;stroke:#C9CED8}
+.hpmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.hpmap .ez.fbg rect{stroke:#BDB1E0}
+.hpmap .ez.fbg text{fill:#5B4A9A}
+.hpmap .ez.inhg rect{stroke:#E4A9A2}
+.hpmap .ez.inhg text{fill:#B03A2E}
+.hpmap .my circle{fill:#E0A526}
+.hpmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.hpmap .note{font-size:12.5px;fill:var(--sub)}
+.hpmap .notered{font-size:12.5px;font-weight:800;fill:#B03A2E}
+.hpmap .big{font-size:13.5px;font-weight:800;fill:var(--ink)}
+.hpmap .ax{stroke:#8A93A3;stroke-width:1.5}
+.hpmap .curve{fill:none;stroke:#966608;stroke-width:3}
+.hpmap .wake{stroke:#8A93A3;stroke-width:1.5;stroke-dasharray:4 4}
+.hpmap .nd rect.hit{fill:transparent;stroke:none}
+.hpmap .dim{opacity:.15;transition:opacity .2s}
+.hpmap .hl rect,.hpmap .hl circle{stroke:#111;stroke-width:3}
+.hpmap .hl .curve{stroke-width:4.5}
+.hpmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.hpmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.hpmap .panel h3{margin:0 0 8px;font-size:17px}
+.hpmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.hpmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.hpmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.hpmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.hpmap .board{grid-template-columns:1fr}.hpmap .panel{position:static}.hpmap svg{min-width:920px}.hpmap .swipe{display:block}}
+</style>
+<div class="hpmap">
+  <p class="lead">ストレスを受けると、体は交感神経・副腎髄質の系とHPA軸（視床下部 → 下垂体 → 副腎皮質）の2つで応じます。コルチゾールは負のフィードバックで止まり、日内リズムは視交叉上核の時計が光で合わせます。下段には、甘草がコルチゾールの作用を長引かせるしくみと、長引く疲れで先に除く病気をまとめました。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="hpchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="hpsvg" viewBox="0 0 1200 1015" role="img" aria-label="ストレスとHPA軸の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="hppanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第17章の図「ストレスに応じる2つの系」「甘草が偽アルドステロン症を起こすしくみ」「長引く疲れで先に除く病気」「ステロイド薬による副腎不全と副腎クリーゼ」「「副腎疲労」という考え方とその検証」を簡略化したものです。紫の破線は負のフィードバック、赤い破線は甘草が11β-HSD2を抑える作用です。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。教科書は「副腎疲労」を病名として用いません。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {hpa:["HPA軸と負のフィードバック","endo"], sym:["交感神経・副腎髄質","neuro"], rhy:["日内リズムとCAR","micro"], lic:["甘草と11β-HSD2","gut"], dis:["見逃してはいけない病気","red"], myth:["よくある説明（検証されていない）","warn"]};
+const ZONES = [   // [名前, x, y, 幅, 高さ, 色, 名前を右に寄せるか]
+  ["HPA軸",150,20,1030,290,"endo",0],["交感神経・副腎髄質",150,325,1030,120,"neuro",1],
+  ["コルチゾールの日内リズム",20,465,560,250,"micro",0],["腎臓（甘草が効きすぎるしくみ）",600,465,580,250,"gut",0],
+  ["見逃してはいけない病気",20,735,1160,265,"skin",0]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  stress:[80,235,"ストレス","base","hpa sym"],
+  hypo:[300,100,"視床下部：CRH","endo","hpa"], pit:[500,100,"下垂体：ACTH","endo","hpa dis"], ctx:[710,100,"副腎皮質（束状層）","endo","hpa"], cort:[900,100,"コルチゾール","endo","hpa rhy lic"],
+  glu:[1075,70,"糖新生で血糖を保つ","endo","hpa"], inf:[1075,130,"炎症・免疫を抑える","endo","hpa"], mus:[1075,190,"筋肉のたんぱく質を分解","endo","hpa"], grr:[1075,250,"GRの抵抗性","endo","hpa"],
+  hip:[300,190,"海馬","endo","hpa"], mr:[310,275,"MR：低い濃度でもほぼ埋まる","endo","hpa"], gr:[565,275,"GR：ストレス後のブレーキ","endo","hpa"],
+  symp:[300,385,"交感神経","neuro","sym"], med:[500,385,"副腎髄質","neuro","sym"], adr:[760,385,"アドレナリン・ノルアドレナリン","neuro","sym"], hr:[1060,385,"心拍↑・血糖↑","neuro","sym"],
+  scn:[470,545,"視交叉上核（SCN）の時計","micro","rhy"], light:[470,630,"毎朝の光","micro","rhy"],
+  kc:[700,560,"コルチゾール","gut","lic"], hsd:[930,560,"11β-HSD2","gut","lic"], lic:[880,650,"甘草のグリチルリチン酸","gut","lic"], pa:[1085,650,"偽アルドステロン症","gut","lic"],
+  ai1:[200,800,"原発性副腎不全（アジソン病）","skin","dis"], ai2:[200,885,"続発性副腎不全","skin","dis"], ster:[200,955,"ステロイド薬の使用と中止","skin","dis"],
+  cris:[560,842,"副腎クリーゼ（直ちに救急）","red","dis"], cush:[900,842,"クッシング症候群","skin","dis lic"], af:[1040,930,"「副腎疲労」という説明","warn","myth"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 線の種類（0:ふつう 1:抑える 2:負のフィードバック）]
+  ["e_s1","stress","hypo",150,100,0,0,"","hpa",0],
+  ["e_s2","stress","symp",150,385,0,0,"","sym",0],
+  ["e_crh","hypo","pit",400,100,0,0,"","hpa",0],
+  ["e_acth","pit","ctx",605,100,0,0,"","hpa",0],
+  ["e_cort","ctx","cort",815,100,0,0,"","hpa",0],
+  ["e_glu","cort","glu",980,75,0,0,"","hpa",0],
+  ["e_inf","cort","inf",980,125,0,0,"","hpa",0],
+  ["e_mus","cort","mus",960,170,0,0,"","hpa",0],
+  ["e_fb3","cort","hip",640,290,0,0,"","hpa",2],
+  ["e_fb2","cort","hypo",600,240,0,0,"","hpa",2],
+  ["e_fb","cort","pit",700,200,700,162,"負のフィードバック（CRH・ACTHを抑える）","hpa",2],
+  ["e_sy1","symp","med",400,385,0,0,"","sym",0],
+  ["e_sy2","med","adr",590,385,590,350,"数秒のうちに","sym",0],
+  ["e_sy3","adr","hr",940,385,0,0,"","sym",0],
+  ["e_scn","light","scn",470,590,470,588,"時刻を合わせ直す","rhy",0],
+  ["e_k1","kc","hsd",818,560,818,525,"不活性化（ふだんの働き）","lic",0],
+  ["i_lic","lic","hsd",905,605,905,605,"抑える","lic",1],
+  ["e_k2","hsd","pa",1085,580,1085,600,"コルチゾールの作用が長引く","lic",0],
+  ["e_cr1","ai1","cris",440,815,0,0,"","dis",0],
+  ["e_cr2","ai2","cris",440,870,390,885,"発熱・嘔吐・下痢が重なる","dis",0],
+  ["e_st","ster","ai2",200,920,200,920,"多い原因","dis",0],
+  ["e_st2","ster","cush",700,990,643,952,"薬剤性が多い","dis",0]
+];
+const INFO = {
+  stress:["ストレスと2つの系","ストレスを受けると、体は2つの系で応じます。1つは交感神経と副腎髄質の系で、数秒のうちにアドレナリンとノルアドレナリンが出ます。もう1つがHPA軸で、視床下部のCRH → 下垂体のACTH → 副腎皮質のコルチゾールと進みます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  hypo:["視床下部（CRH）","視床下部が副腎皮質刺激ホルモン放出ホルモン（CRH）を出すと、下垂体が副腎皮質刺激ホルモン（ACTH）を出します。コルチゾールが視床下部の受容体に結合すると、CRHが抑えられます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  pit:["下垂体（ACTH）","ACTHを受けて副腎皮質の束状層がコルチゾールを作ります。朝のコルチゾールが低くACTHが基準の上限の2倍を超えれば原発性副腎不全に合い、ACTHが上がらなければ下垂体の病気やステロイド薬をやめたあとの続発性を考えます。",[[it("17-01"),"ストレス反応とHPA軸"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  ctx:["副腎皮質（束状層）","副腎髄質がアドレナリンをためておけるのに対し、副腎皮質はコルチゾールをためられず、ACTHの信号を受けるたびにその場で作ります。ストレスを受けた動物の副腎は縮まずに大きくなり、一般にはACTHの刺激による皮質の肥大と理解されています。",[[it("17-01"),"ストレス反応とHPA軸"],[it("17-02"),"「副腎疲労」という考え方の検証"]]],
+  cort:["コルチゾール","糖新生で血糖を保ち、炎症と免疫を抑え、筋肉のたんぱく質を分解して材料を回します。早朝に高く夜に低いので、血液検査は朝8〜10時ごろにそろえて採ります。血中の約9割は結合たんぱくとアルブミンに結合しており、経口避妊薬や妊娠で結合たんぱくが増えると総量が高く出ます。ステロイド薬は吸入や塗り薬でも値を下げえます。",[[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"],[it("17-01"),"ストレス反応とHPA軸"]]],
+  glu:["コルチゾールの働き","コルチゾールは糖新生で血糖を保ち、炎症と免疫を抑え、筋肉のたんぱく質を分解して材料を回します。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  inf:["コルチゾールの働き","コルチゾールは糖新生で血糖を保ち、炎症と免疫を抑え、筋肉のたんぱく質を分解して材料を回します。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  mus:["コルチゾールの働き","コルチゾールは糖新生で血糖を保ち、炎症と免疫を抑え、筋肉のたんぱく質を分解して材料を回します。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  grr:["GRの抵抗性","慢性ストレスでは細胞のGRの感受性が落ちて、コルチゾールがあっても炎症を抑えにくくなることがあります。長く続く深刻なストレスを最近経験した健康な成人には免疫細胞のGRの抵抗性がみられ、抵抗性がある人ほど、風邪のウイルスを鼻に入れると発症しやすかった。ただし集団で見た所見で、一人ひとりの疲れの原因を決める検査にはなりません。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  hip:["海馬と受容体","コルチゾールが視床下部・下垂体・海馬の受容体に結合すると、CRHとACTHが抑えられます（負のフィードバック）。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  mr:["鉱質コルチコイド受容体（MR）","視床下部・下垂体・海馬にある受容体の1つで、低い濃度でもほぼ埋まります。濃度が高いときに働くのはGRのほうです。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  gr:["グルココルチコイド受容体（GR）","コルチゾールの濃度が高いときに働く受容体です。ストレスのあとにブレーキをかけるのは主にGRの役目です。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  e_fb:["負のフィードバック","出すぎを防ぐしくみです。コルチゾールが視床下部・下垂体・海馬の受容体（MR・GR）に結合すると、CRHとACTHが抑えられます。反応が長く続いたり、うまく止まらなかったりすると、その積み重ね（アロスタティック負荷）が血圧・血糖・脳に害を及ぼします。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  e_fb2:["負のフィードバック","コルチゾールが視床下部の受容体に結合すると、CRHが抑えられます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  e_fb3:["負のフィードバック","コルチゾールは海馬の受容体にも結合し、CRHとACTHを抑える側に働きます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  symp:["交感神経","交感神経と副腎髄質の系は、数秒のうちにアドレナリンとノルアドレナリンを出して、心拍と血糖を上げます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  med:["副腎髄質","副腎髄質はアドレナリンをためておけます。ためられずにそのつど作る副腎皮質のコルチゾールとは違います。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  adr:["アドレナリン・ノルアドレナリン","ストレスを受けて数秒のうちに出て、心拍と血糖を上げます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  hr:["心拍↑・血糖↑","交感神経・副腎髄質の系は、数秒のうちに心拍と血糖を上げます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  rhythm:["コルチゾールの日内リズム","明け方から上がって起床のころに最も高くなり、真夜中ごろに最も低くなります（図の縦は相対の値）。比べるときは採取の時刻と起床からの時間を必ず記録します。",[[it("17-01"),"ストレス反応とHPA軸"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  car:["起床時反応（CAR）","起床後30〜45分にもう一段急に上がる反応です。研究でよく使われる指標ですが、起床から採取までの数分の遅れで値が変わり、診断の基準はありません。1日分はその日の状況に大きく左右され、本人の傾向として信頼できる値には2〜6日分の測定が必要です。",[[it("17-01"),"ストレス反応とHPA軸"],[it("17-04"),"唾液コルチゾールと問診"]]],
+  scn:["視交叉上核（SCN）の時計","リズムの時刻を決めるのは視床下部の視交叉上核にある体内時計で、毎朝の光で合わせ直されます。朝に光を浴び、夜は暗くし、休みの日も同じ時刻に起きます。若い男性で一晩の睡眠を4時間に削るか徹夜すると、翌日の夕方から夜のコルチゾールが37〜45%高くなりました。",[[it("17-06"),"睡眠・光・運動"],[it("17-01"),"ストレス反応とHPA軸"]]],
+  light:["朝の光","コルチゾールの日内リズムは、視交叉上核の時計が光で毎日合わせられることで保たれます。朝に光を浴び、夜は暗くするのが基本です。",[[it("17-06"),"睡眠・光・運動"]]],
+  saliva:["唾液の1日のパターンで段階を決める方法","分子栄養医学の臨床では、唾液を1日に4〜6回採ってコルチゾールのパターンを読み、段階に分けて補食やサプリを組む方法が使われてきました。読み方・段階の分け方・合計値の基準・回復までの期間はどれも経験的な仮説（検証されていない）で、教科書では扱いません。唾液で確立した使い方は、深夜（23〜24時）の値によるクッシング症候群のふるい分けです。",[[it("17-04"),"唾液コルチゾールと問診"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  kc:["腎臓のコルチゾール","腎臓では11β-HSD2がコルチゾールを不活性化します。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  hsd:["11β-HSD2","腎臓でコルチゾールを不活性化する酵素です。甘草の主成分グリチルリチン酸がこれを抑えると、コルチゾールの作用が長引きます。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  e_k1:["11β-HSD2の働き","ふだんは11β-HSD2が腎臓でコルチゾールを不活性化しています。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  lic:["甘草のグリチルリチン酸","補中益気湯の1日量だけでグリチルリチン酸を40〜60mg含み、医療用漢方の多くに甘草が入っています。サプリの甘草と漢方の重複、利尿薬・ステロイド薬との併用、高齢者では特に注意します。使う前に飲んでいる漢方薬と利尿薬を確かめ、始めたら血圧・むくみ・カリウムを見ます。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  i_lic:["グリチルリチン酸 → 11β-HSD2","グリチルリチン酸は11β-HSD2を抑え、コルチゾールの作用を長引かせます。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  e_k2:["コルチゾールの作用が長引く","11β-HSD2が抑えられるとコルチゾールの作用が長引き、過量では偽アルドステロン症になります。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  pa:["偽アルドステロン症","甘草の過量で、高血圧・むくみ・低カリウム血症を起こします。クッシング症候群を調べるときも、検査値を動かす甘草の多用を聞きます。",[[it("17-07"),"サプリと植物療法の根拠と注意"],[it("17-03"),"見逃してはいけない病気"]]],
+  ai1:["原発性副腎不全（アジソン病）","副腎そのものが壊れる病気で、だるさ・体重減少・食欲不振・低血圧・塩分の渇望・色素沈着が出て、低ナトリウム・高カリウム・低血糖がみられます。朝のコルチゾールが低く（5μg/dL未満）、ACTHが基準の上限の2倍を超えれば強く疑い、迅速ACTH負荷試験で30分か60分の値が18μg/dL（500nmol/L）に届かなければ副腎不全とします（区切りは測定法で変わる）。216人の調査では68%が最初は別の病気と診断されました。",[[it("17-03"),"見逃してはいけない病気"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  ai2:["続発性副腎不全","下垂体や視床下部の病気でACTHが出なくなるものです。下垂体の腫瘍や手術、頭部外傷、下垂体炎（免疫チェックポイント阻害薬によるものを含む）で起こり、高カリウムが目立たないので見つけにくいです。",[[it("17-03"),"見逃してはいけない病気"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  ster:["ステロイド薬の使用と中止","続発性副腎不全で日常に多い原因です。74研究のメタ解析では、副腎不全の割合は点鼻の4.2%から関節内注射の52.2%まで幅があり、吸入だけの喘息でも6.8%でした。経路・量・期間のどれをとっても副腎不全を確実に否定できる場合はありません。ステロイド薬を自己判断で急にやめさせません。",[[it("17-03"),"見逃してはいけない病気"]]],
+  cris:["副腎クリーゼ（急性副腎不全）","副腎不全の人に発熱・嘔吐・下痢が重なると起こります。低血圧や意識の変容があるとき、嘔吐で薬や水分がとれないときは疑って直ちに救急に回し、成人では検査結果を待たずにヒドロコルチゾン100mgの静注か筋注と輸液を始めます。副腎不全とわかっている人は、発熱や嘔吐のときにステロイド薬を増やす手順と、飲めないときの注射と救急受診の計画を平時に主治医と決めておきます。",[[it("17-03"),"見逃してはいけない病気"]]],
+  cush:["クッシング症候群","満月様顔貌、中心性肥満、赤紫の皮膚線条、あざができやすい、高血圧、糖尿病があれば疑います。1mgデキサメタゾン抑制試験、深夜の唾液コルチゾール（2回）、24時間尿中遊離コルチゾール（2回以上）のいずれかでふるい分けます。ステロイド薬（外用・吸入・注射を含む）による薬剤性のものが多いので先に使用歴を確かめ、甘草の多用も聞きます。",[[it("17-03"),"見逃してはいけない病気"],[it("17-04"),"唾液コルチゾールと問診"]]],
+  same:["同じ訴えで来る病気","甲状腺の病気、貧血、うつ病、慢性疲労症候群、睡眠時無呼吸などでも同じ訴えが起こります。うつ病では2週間以上続く抑うつと興味の喪失、希死念慮を必ず聞きます。切迫した自殺の意図や具体的な計画・手段があるとき、安全を保てないときは、直ちに安全を確保して緊急の精神科評価につなぎます。",[[it("17-03"),"見逃してはいけない病気"],[it("17-04"),"唾液コルチゾールと問診"]]],
+  af:["「副腎疲労」という説明","1998年に作られた語で、ストレスが続くと副腎が疲弊してホルモンを出せなくなると説明します。2016年に58研究の系統的レビューが根拠はないと結論し、教科書は「副腎疲労」を病名として用いません。症状は副腎不全とほぼ重なるので、症状を「副腎が弱っている」とは説明せず、副腎不全・クッシング症候群・甲状腺の病気・うつ病・睡眠時無呼吸を標準の検査で先に除きます。",[[it("17-02"),"「副腎疲労」という考え方の検証"],[it("17-03"),"見逃してはいけない病気"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  c_hpa:["HPA軸と負のフィードバック","視床下部のCRH → 下垂体のACTH → 副腎皮質の束状層のコルチゾールと進みます。コルチゾールが視床下部・下垂体・海馬の受容体に結合するとCRHとACTHが抑えられ、ストレスのあとのブレーキは主にGRが担います。慢性ストレスではGRの感受性が落ちることがあります。",[[it("17-01"),"ストレス反応とHPA軸"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"]]],
+  c_sym:["交感神経・副腎髄質","もう1つの系で、数秒のうちにアドレナリンとノルアドレナリンが出て、心拍と血糖を上げます。副腎髄質はアドレナリンをためておけます。",[[it("17-01"),"ストレス反応とHPA軸"]]],
+  c_rhy:["日内リズムとCAR","コルチゾールは明け方から上がって起床のころに最も高く、真夜中ごろに最も低くなります。起床後30〜45分にはもう一段上がり（CAR）、採取の遅れで値が変わります。リズムの時刻は視交叉上核の時計が毎朝の光で合わせ直すので、朝の光と一定の起床時刻でそろえます。",[[it("17-01"),"ストレス反応とHPA軸"],[it("17-06"),"睡眠・光・運動"],[it("17-04"),"唾液コルチゾールと問診"]]],
+  c_lic:["甘草と11β-HSD2","甘草のグリチルリチン酸は腎臓でコルチゾールを不活性化する11β-HSD2を抑え、コルチゾールの作用を長引かせます。過量では高血圧・むくみ・低カリウム血症の偽アルドステロン症になります。サプリの甘草と漢方の重複、利尿薬・ステロイド薬との併用、高齢者では特に注意します。",[[it("17-07"),"サプリと植物療法の根拠と注意"]]],
+  c_dis:["見逃してはいけない病気","「副腎疲労」の症状は本物の副腎不全とほぼ重なり、副腎不全は診断が遅れやすい病気です。体重減少・低血圧・低ナトリウム・高カリウム・色素沈着・ステロイド薬の使用歴のどれかがあれば、まず内分泌の検査に回します。ステロイド薬を自己判断で急にやめさせません。血圧が下がる、意識が変わる、嘔吐で薬や水分がとれないときは副腎クリーゼを疑い、直ちに救急に回します。",[[it("17-03"),"見逃してはいけない病気"],[it("11-10"),"副腎の血液検査 ― コルチゾール・ACTH・DHEA-S"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  c_myth:["よくある説明（検証されていない）","3つあります。①「副腎疲労」は2016年の系統的レビューで根拠がないとされ、教科書は病名として用いません。②唾液の1日のパターンから段階を決めて補食やサプリを組む方法は、経験的な仮説（検証されていない）です。③好中球の割合の高さや中性脂肪・ALT・総たんぱくの低さなど、基準範囲の中の値から副腎の状態を読む見方も検証されておらず、診断に使いません。",[[it("17-02"),"「副腎疲労」という考え方の検証"],[it("17-04"),"唾液コルチゾールと問診"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("hpsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+const col = c => c === "red" ? "#C0392B" : c === "warn" ? "#E0A526" : `var(--c-${c})`;
+ZONES.forEach(([l, x, y, w, h, g, end]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); const t = el("text", {x: end ? x + w - 14 : x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}); if (end) t.setAttribute("text-anchor", "end"); t.textContent = l; });
+el("defs", {}).innerHTML = '<marker id="hpa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="hpf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#7C69B5"/></marker><marker id="hpi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+// 日内リズムの模式図（図「ストレスに応じる2つの系」の右の曲線を縮めたもの。縦は相対の値）
+const rg = el("g", {class: "nd chart", "data-id": "rhythm", "data-ch": "rhy"});
+el("rect", {x: 50, y: 500, width: 380, height: 185, class: "hit"}, rg);
+el("line", {x1: 60, y1: 650, x2: 420, y2: 650, class: "ax"}, rg);
+[["0時",60],["6時",150],["12時",240],["18時",330],["24時",416]].forEach(([s, x]) => { el("text", {x, y: 672, class: "note", "text-anchor": "middle"}, rg).textContent = s; });
+el("line", {x1: 165, y1: 518, x2: 165, y2: 650, class: "wake"}, rg);
+el("text", {x: 165, y: 510, class: "note", "text-anchor": "middle"}, rg).textContent = "起床";
+el("path", {d: "M1040,612 C1060,614 1080,612 1100,592 C1120,560 1138,470 1157,436 C1162,426 1164,398 1172,394 C1180,390 1184,420 1194,440 C1210,468 1222,488 1240,505 C1280,548 1320,576 1360,594 C1400,606 1420,610 1440,612", class: "curve", transform: "translate(-876,313.4) scale(0.9,0.55)", "vector-effect": "non-scaling-stroke"}, rg);
+el("text", {x: 60, y: 702, class: "note"}).textContent = "縦はコルチゾールの相対値";
+const cg = el("g", {class: "nd", "data-id": "car", "data-ch": "rhy"});
+el("text", {x: 205, y: 524, class: "big"}, cg).textContent = "起床時反応（CAR）";
+el("text", {x: 205, y: 542, class: "note"}, cg).textContent = "起床後30〜45分";
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, ty]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (ty === 1 ? " inhg" : ty === 2 ? " fbg" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: ty === 1 ? "inh" : ty === 2 ? "fb" : "ed", "marker-end": ty === 1 ? "url(#hpi)" : ty === 2 ? "url(#hpf)" : "url(#hpa)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: col(c)}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "myth"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+el("text", {x: 604, y: 62, class: "note"}).textContent = "ためられず、ACTHの信号のたびに作る";
+el("text", {x: 170, y: 244, class: "sub"}).textContent = "受容体（視床下部・下垂体・海馬）";
+el("text", {x: 988, y: 290, class: "note"}).textContent = "炎症を抑えにくくなることがある";
+el("text", {x: 985, y: 692, class: "note"}).textContent = "高血圧・むくみ・低カリウム血症";
+el("text", {x: 620, y: 692, class: "note"}).textContent = "補中益気湯は1日量で40〜60mg";
+const sg = el("g", {class: "nd", "data-id": "same", "data-ch": "dis"});
+el("text", {x: 620, y: 784, class: "note"}, sg).textContent = "同じ訴えで来る病気：甲状腺の病気・貧血・うつ病・慢性疲労症候群・睡眠時無呼吸";
+el("text", {x: 110, y: 994, class: "notered"}).textContent = "自己判断で急にやめさせない";
+myth("saliva", 300, 698); el("text", {x: 318, y: 702, class: "note"}).textContent = "唾液の1日のパターンで段階を決める方法";
+myth("af", 1150, 912);
+const panel = document.getElementById("hppanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>上の2段がストレスに応じる2つの系（HPA軸と交感神経・副腎髄質）、左下がコルチゾールの日内リズム、右下が甘草の作用、いちばん下が長引く疲れで先に除く病気です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("hpchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" || g === "red" ? g : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/17-01.html">ストレス反応とHPA軸</a></li><li><a href="../items/17-02.html">「副腎疲労」という考え方の検証</a></li><li><a href="../items/17-03.html">見逃してはいけない病気</a></li><li><a href="../items/17-04.html">唾液コルチゾールと問診</a></li><li><a href="../items/17-06.html">睡眠・光・運動</a></li><li><a href="../items/17-07.html">サプリと植物療法の根拠と注意</a></li><li><a href="../items/11-10.html">副腎の血液検査 ― コルチゾール・ACTH・DHEA-S</a></li><li><a href="../articles/adrenal-fatigue.html">記事：「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第17章「ストレス反応とHPA軸」「「副腎疲労」という考え方の検証」「見逃してはいけない病気」「唾液コルチゾールと問診」「睡眠・光・運動」「サプリと植物療法の根拠と注意」、第11章「副腎の血液検査 ― コルチゾール・ACTH・DHEA-S」と図「ストレスに応じる2つの系」「甘草が偽アルドステロン症を起こすしくみ」「長引く疲れで先に除く病気」「ステロイド薬による副腎不全と副腎クリーゼ」「「副腎疲労」という考え方とその検証」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

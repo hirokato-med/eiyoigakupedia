@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>甲状腺ホルモンの一生のマップ｜栄養医学ペディア</title>
+<meta name="description" content="ヨウ素がNISで取り込まれ、TPO（鉄）でT4・T3になり、セレンを持つ脱ヨウ素酵素でT3・rT3に変わって核内受容体で働くまでと、下垂体のTSH、検査の読み方（ビオチンの干渉など）、レボチロキシンの飲み方と鉄・カルシウムとの間隔を1枚にした図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/thyroid-map.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="甲状腺ホルモンの一生のマップ｜栄養医学ペディア">
+<meta property="og:description" content="ヨウ素がNISで取り込まれ、TPO（鉄）でT4・T3になり、セレンを持つ脱ヨウ素酵素でT3・rT3に変わって核内受容体で働くまでと、下垂体のTSH、検査の読み方（ビオチンの干渉など）、レボチロキシンの飲み方と鉄・カルシウムとの間隔を1枚にした図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/thyroid-map.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-endo">
+    <div class="tags g-endo"><span class="cat">回路マップ</span></div>
+    <h1>甲状腺ホルモンの一生のマップ</h1>
+    <!-- SOURCES keys=18-01,18-02,18-03,18-04,18-05,18-06,09-13,09-25,09-26 figs=甲_ホルモンの一生,ミネ_ヨウ素と甲状腺,ミネ_セレンの働きと適量,鉄_甲状腺と鉄,甲_薬の1日,甲_TSHの目盛り -->
+<!-- 甲状腺ホルモンの一生のマップ（中身は教科書 18-1「甲状腺ホルモンができるまで」「甲状腺機能低下症の原因」、18-2「検査の読み方と潜在性甲状腺機能低下症」「エネルギー不足から見る甲状腺」、18-3「栄養と食事」「甲状腺ホルモン薬と付き合う」、9-2「甲状腺と鉄」、9-7「セレン」「ヨウ素」と図「甲状腺ホルモンの一生」「ヨウ素と甲状腺」「セレンの働きと適量」「甲状腺と鉄」「レボチロキシンの1日」「TSHの目盛り」から） -->
+<style>
+.thmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.thmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.thmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.thmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.thmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.thmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.thmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.thmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.thmap .zl{font-size:15px;font-weight:900}
+.thmap .nd rect{fill:var(--card);stroke-width:2}
+.thmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.thmap [data-id]{cursor:pointer}
+.thmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.thmap .fb{fill:none;stroke:#7C69B5;stroke-width:1.8;stroke-dasharray:5 4}
+.thmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.thmap .ez rect{fill:#fff;stroke:#C9CED8}
+.thmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.thmap .ez.fbg rect{stroke:#B9AEDC}
+.thmap .ez.fbg text{fill:#5B4A99}
+.thmap .ez.inhg rect{stroke:#E4A9A2}
+.thmap .ez.inhg text{fill:#B03A2E}
+.thmap .my circle{fill:#E0A526}
+.thmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.thmap .note{font-size:12.5px;fill:var(--sub)}
+.thmap .dim{opacity:.15;transition:opacity .2s}
+.thmap .hl rect,.thmap .hl circle{stroke:#111;stroke-width:3}
+.thmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.thmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.thmap .panel h3{margin:0 0 8px;font-size:17px}
+.thmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.thmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.thmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.thmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.thmap .board{grid-template-columns:1fr}.thmap .panel{position:static}.thmap svg{min-width:920px}.thmap .swipe{display:block}}
+</style>
+<div class="thmap">
+  <p class="lead">甲状腺はヨウ素とチロシンからT4を作り、その段で鉄を持つTPOが働きます。T4はセレンを持つ脱ヨウ素酵素で活性型のT3か不活性なrT3に変わり、T3が核内受容体に結合して働きます。下垂体のTSH、検査の読み方、甲状腺ホルモン薬の飲み方も1枚にまとめました。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="thchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="thsvg" viewBox="0 0 1200 800" role="img" aria-label="甲状腺ホルモンの一生の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="thpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』の図「甲状腺ホルモンの一生」「ヨウ素と甲状腺」「セレンの働きと適量」「甲状腺と鉄」「レボチロキシンの1日」「TSHの目盛り」を簡略化したものです。紫の破線はFT4とTSHの関係、赤い破線はレボチロキシンの吸収を妨げるものです。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {iod:["ヨウ素","micro"], fe:["鉄","macro"], se:["セレン","cell"], tsh:["TSHと検査の読み方","lab"], drug:["薬と飲み合わせ","skin"], myth:["よくある説明（検証されていない）","warn"]};
+const ZONES = [
+  ["視床下部・下垂体",20,20,1160,120,"endo"],["食事",20,160,185,330,"micro"],["甲状腺の細胞",220,160,440,330,"endo"],["血液",675,160,210,330,"macro"],["全身の組織（甲状腺の外）",900,160,280,330,"cell"],
+  ["検査で読む",20,510,580,270,"lab"],["甲状腺ホルモン薬と飲み合わせ",615,510,565,270,"skin"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  hypo:[200,85,"視床下部","endo","tsh"], pit:[520,85,"下垂体（TSH）","endo","tsh"],
+  iod:[112,240,"ヨウ素","micro","iod"], nis:[290,240,"NIS","endo","iod"], tg:[510,240,"サイログロブリンのチロシン","endo","iod"], mitdit:[510,340,"MIT・DIT","endo",""], t4t3:[510,435,"T4・T3","endo",""],
+  bound:[780,435,"結合型（大部分）","macro",""], free:[780,340,"FT4・FT3（遊離型）","macro","tsh"],
+  deio:[1040,240,"脱ヨウ素酵素（セレン）","cell","se"], t3:[965,340,"T3（活性）","cell","se"], rt3:[1110,340,"rT3（不活性）","cell","se"], recep:[1040,435,"核内受容体 TRα・TRβ","cell",""],
+  prim:[175,580,"原発性：FT4低値・TSH高値","lab","tsh"], sub:[175,645,"潜在性：TSHだけ高値","lab","tsh"], cent:[175,710,"中枢性：TSHが上がらない","lab","tsh"],
+  bio:[460,580,"高用量ビオチン","lab","tsh"], opt:[445,710,"分子栄養医学の目安 TSH 1前後","lab","myth"],
+  lt4:[770,590,"レボチロキシン（T4製剤）","skin","drug"], mine:[1075,590,"鉄・カルシウムなど","skin","drug fe"], acid:[1075,665,"胃酸が少ない（PPIなど）","skin","drug"],
+  stop:[770,665,"自己判断でやめない","skin","drug"], dte:[770,740,"乾燥甲状腺・体温で増量","skin","drug myth"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 線の種類（0矢印・1吸収を妨げる・2 FT4とTSHの関係）]
+  ["e_hp","hypo","pit",360,85,0,0,"","tsh",0],
+  ["e_tsh","pit","tg",515,165,570,168,"TSHが甲状腺へ","tsh",0],
+  ["fb","free","pit",800,100,765,118,"FT4が低いとTSHが上がる","tsh",2],
+  ["e_iod","iod","nis",205,240,205,240,"ヨウ化物","iod",0],
+  ["e_nis","nis","tg",360,240,0,0,"","iod",0],
+  ["e_tpo","tg","mitdit",510,290,380,290,"TPO（ヘム鉄）がヨウ素を付ける","fe iod",0],
+  ["e_join","mitdit","t4t3",510,388,580,388,"つながる","",0],
+  ["e_out","t4t3","bound",620,435,0,0,"","",0],
+  ["e_free","bound","free",780,388,0,0,"","",0],
+  ["e_in","free","deio",900,250,0,0,"","",0],
+  ["e_t3","deio","t3",965,290,985,290,"1型・2型","se",0],
+  ["e_rt3","deio","rt3",1110,290,1110,290,"3型","se",0],
+  ["e_act","t3","recep",990,400,0,0,"","",0],
+  ["e_lt4","lt4","bound",775,500,835,492,"腸から吸収","drug",0],
+  ["i_mine","mine","lt4",934,590,934,622,"4時間ほどあける","drug fe",1],
+  ["i_acid","acid","lt4",930,665,915,690,"必要量が増える","drug",1]
+];
+const INFO = {
+  hypo:["視床下部","重い病気や栄養不足が長引くと視床下部が抑えられ、TSHも上がらなくなります。下垂体や視床下部の病気でTSHが十分に出ないと、甲状腺そのものは正常でも働きが落ちます（中枢性甲状腺機能低下症）。",[[it("18-02"),"甲状腺機能低下症の原因"],[it("18-04"),"エネルギー不足から見る甲状腺"]]],
+  pit:["下垂体のTSH（甲状腺刺激ホルモン）","ヨウ素が不足するとTSHが上がって甲状腺が腫れ（甲状腺腫）、機能が落ちます。原発性の機能低下ではFT4が低くTSHが高くなります。中枢性ではFT4が低いのにTSHは低いか基準内にとどまるので、TSHだけを見ていると見逃します。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-02"),"甲状腺機能低下症の原因"]]],
+  e_tsh:["甲状腺刺激ホルモン（TSH）","下垂体や視床下部の病気でTSHが十分に出ないと、甲状腺そのものは正常でも働きが落ちます。甲状腺の働きはTSHとFT4の組み合わせで判断します。",[[it("18-02"),"甲状腺機能低下症の原因"],[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"]]],
+  fb:["FT4とTSHの関係","原発性の機能低下ではFT4が低くTSHが高くなり、FT4が基準内でTSHだけが高い状態が潜在性甲状腺機能低下症です。逆に、長くT4を飲む1万7,684人では、TSHが0.03以下に抑えられた人で心血管病・不整脈・骨折が増えました。中枢性ではFT4が低くてもTSHは低いか基準内にとどまります。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-04"),"エネルギー不足から見る甲状腺"]]],
+  lowt3:["低T3症候群（非甲状腺疾患症候群）","重い病気や絶食のあとにはT3が下がり、長引くとT4とTSHも下がります。たんぱく質とエネルギーが足りないときもT3が下がります。病気や栄養不足への適応とみられ、この状態で甲状腺ホルモンを補って経過がよくなるという証拠はありません。主食と主菜をそろえ、三食でエネルギーとたんぱく質を切らさないことが基本です。",[[it("18-04"),"エネルギー不足から見る甲状腺"],[it("18-02"),"甲状腺機能低下症の原因"],[it("18-05"),"栄養と食事"]]],
+  iod:["ヨウ素","甲状腺ホルモンの材料で、体内のヨウ素の70〜80%は甲状腺にあります。日本人は昆布と昆布だしから多く摂り、平均は1〜3mg/日と推定されています。推奨量は成人140μg/日、耐容上限量は3,000μg/日（妊婦・授乳婦は2,000μg/日）です。不足でも過剰でも甲状腺腫や機能低下が起こり、橋本病のように慢性の炎症がある甲状腺では、摂りすぎで機能が落ちやすく、控えるだけで戻ることがあります。",[[it("09-26"),"ヨウ素"],[it("18-05"),"栄養と食事"]]],
+  iodmyth:["大量のヨウ素で臭素を追い出す説","臭素やフッ素を追い出すためにヨウ素を多く摂るという主張は主流の見解ではなく、ヨード負荷テストでヨウ素不足を判定する方法も検証されていません（経験的な仮説・検証されていない）。教科書は適応を特定しない上限超えのヨウ素の摂取を勧めません。すでに上限を超えて摂り続けている人には中止を勧め、TSHとFT4で甲状腺機能を確かめます。",[[it("09-26"),"ヨウ素"],[it("18-05"),"栄養と食事"]]],
+  nis:["NIS（ナトリウム/ヨウ素共輸送体）","甲状腺の細胞はNISで血液からヨウ化物を取り込みます。ヨウ素を急に多く摂ると、甲状腺はヨウ素をホルモンに組み込む反応をいったん止めます（Wolff-Chaikoff効果）。多くの人はやがてこの抑制から抜け出しますが（escape）、過剰が長く続くと抜け出せずに機能低下や甲状腺腫が起こります。",[[it("09-26"),"ヨウ素"],[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  tg:["サイログロブリンのチロシン","甲状腺はサイログロブリンという大きなたんぱく質を土台にしてホルモンを作ります。そのチロシンにヨウ素が付きます。",[[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  e_tpo:["甲状腺ペルオキシダーゼ（TPO）","TPOは過酸化水素を使い、ヨウ素をサイログロブリンのチロシンに付けます。活性中心にヘム（鉄）を持ち、鉄欠乏性貧血のラットではTPOの働きが落ちました。女性に機能低下が多い理由の一つに鉄不足が挙げられています。疲れや寒がりを訴える人では、甲状腺の検査と並べて鉄（フェリチン）とたんぱく質の摂取を確かめます。",[[it("09-13"),"甲状腺と鉄"],[it("18-01"),"甲状腺ホルモンができるまで"],[ar("ferritin"),"記事：フェリチンが低いと言われたら？"]]],
+  mitdit:["MIT・DIT","ヨウ素が1個付いたMITと2個付いたDITがつながり、ヨウ素4個のT4と3個のT3ができます。",[[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  t4t3:["T4・T3（甲状腺が出すホルモン）","甲状腺が出すホルモンの大部分は前駆体にあたるT4です。血中のT3の約8割は甲状腺の外でT4から作られ、甲状腺から直接出る分は2割ほどです。",[[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  bound:["結合型","血中のT4とT3の大部分は、結合たんぱくとアルブミンに結合して運ばれます。",[[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  free:["FT4・FT3（遊離型）","結合していない遊離型が細胞に入って働きます。甲状腺の働きはTSHとFT4の組み合わせで判断し、日本甲状腺学会のガイドライン（2024）は遊離T3の低値を参考にとどめます。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  deio:["脱ヨウ素酵素（セレン）","T4からヨウ素を1個外す酵素で、セレンを含むセレノプロテインです。1型と2型はT4をT3に変え、3型は不活性なリバースT3（rT3）に変えます。1型は主に肝臓と腎臓に、2型は脳・下垂体・褐色脂肪・骨格筋など全身の組織にあって、その場でT3を作ります。T3づくりは主に肝臓の仕事と説明されることが多いものの、2型による分も大きいとされます。",[[it("18-01"),"甲状腺ホルモンができるまで"],[it("09-25"),"セレン"]]],
+  e_t3:["1型・2型の脱ヨウ素酵素","T4をT3に変えます。血中のT3の約8割は、こうして甲状腺の外でT4から作られます。",[[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  e_rt3:["3型の脱ヨウ素酵素","T4を不活性なrT3に変えます。",[[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  t3:["T3（活性型）","1型と2型の脱ヨウ素酵素がT4から作ります。T3の働きの強さはT4の3倍とも5倍とも説明されますが、どちらにしても受容体にはT3のほうがはるかに強く結合します。",[[it("18-01"),"甲状腺ホルモンができるまで"],[it("18-04"),"エネルギー不足から見る甲状腺"]]],
+  rt3:["rT3（リバースT3）","3型の脱ヨウ素酵素がT4を不活性なrT3に変えます。rT3を測って副腎の状態を読む方法は、日常診療での使い道が確立していません。",[[it("18-01"),"甲状腺ホルモンができるまで"],[it("18-04"),"エネルギー不足から見る甲状腺"]]],
+  m_rt3:["rT3や「副腎疲労」で読む説明","経験的な仮説（検証されていない）です。rT3を測って副腎の状態を読む方法は日常診療での使い道が確立しておらず、唾液や起床時のコルチゾールで判定する「副腎疲労」は系統的レビューで病態として裏づけられていません。標準医療で「副腎が先」となるのは、器質的な副腎不全が甲状腺機能低下と重なる場面です。",[[it("18-04"),"エネルギー不足から見る甲状腺"],[ar("adrenal-fatigue"),"記事：「副腎疲労」は病気なの？"]]],
+  recep:["核内受容体（TRα・TRβ）","T3は核内の甲状腺ホルモン受容体に結合し、遺伝子の働きを調節します。この受容体はレチノイドX受容体（RXR）と組んで働きます。T3はミトコンドリアの働きと熱産生を高めて基礎代謝と体温を上げ、肝臓ではコレステロールと糖の代謝を調節します。そのため機能が落ちるとLDLコレステロールが上がり、脈が遅くなり、寒がりになります。亜鉛は受容体がDNAに結合する部分（亜鉛フィンガー）に使われます。",[[it("18-01"),"甲状腺ホルモンができるまで"],[it("18-05"),"栄養と食事"]]],
+  prim:["原発性：FT4低値・TSH高値","日本甲状腺学会のガイドライン（2024）は、原発性の検査所見を遊離T4低値とTSH高値とします。ヨウ素が足りている国の成人では原因の多くは慢性甲状腺炎（橋本病）で、日本では昆布などからのヨウ素の摂りすぎも原因になります。アミオダロン・リチウムなどの薬や、甲状腺の手術・放射性ヨウ素治療も原因になるので、服用中の薬と治療歴を聞きます。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-02"),"甲状腺機能低下症の原因"]]],
+  sub:["潜在性：FT4基準内でTSHだけ高値","一過性のこともあるので、早い対応が必要な症状や妊娠などがなければ、原則2〜3か月後にTSH・FT4を測り直し、抗TPO抗体もまだなら測ります。65歳以上の737人のTRUST試験では、レボチロキシンを1年飲んでも症状と疲れの点数はプラセボと変わりませんでした。妊娠を希望している、TSHが10以上、FT4が低い人は専門医で判断します。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[ar("thyroid"),"記事：TSHが少し高いと言われたら？"]]],
+  cent:["中枢性：FT4が低くてもTSHが上がらない","下垂体や視床下部の病気でTSHが十分に出ない状態です。FT4が低いのにTSHは低いか基準内にとどまり（軽く上がることもある）、副腎や性腺など他のホルモンの不足を伴うことがあります。「副腎疲労」と読まず、下垂体と他のホルモンを調べられる内分泌内科へつなぎます。補充の量はFT4と症状・所見で決め、始める前に副腎不全を評価します。",[[it("18-02"),"甲状腺機能低下症の原因"],[it("18-04"),"エネルギー不足から見る甲状腺"]]],
+  bio:["高用量ビオチン","髪や爪のサプリに多い高用量のビオチンは、ビオチンを使う免疫測定を狂わせます。健康な成人6人が10mg/日を7日飲むと、23の測定系のうち9つで値がずれました。TSHが低くFT4が高く出て、バセドウ病のように見えることがあります。採血の前にはビオチンのサプリを止めてもらい、症状と合わない結果では測定系の干渉も疑います。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-06"),"甲状腺ホルモン薬と付き合う"]]],
+  opt:["分子栄養医学の目安「TSH 1前後」","分子栄養医学の臨床ではTSH 1前後、FT3 3〜4pg/mLを最適とし、TSH 2.5超やFT3 2.5未満なら注意します。経験的な仮説（検証されていない）で、基準範囲の中の値を異常と読む根拠はありません。成人13万4,346人の解析で心血管病と死亡が最も少なかったのはTSHの60〜80パーセンタイルでしたが、観察研究の関連なので治療の目標にはできません。教科書はこの目安を補充の開始や量の調整には使いません。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[ar("thyroid"),"記事：TSHが少し高いと言われたら？"]]],
+  lt4:["レボチロキシン（T4製剤）","標準治療は合成のT4製剤レボチロキシンを1日1回飲むことです。T4は体の中に長くとどまるので血中濃度が安定し、体が必要な分をT3に変えます。胃が空のときによく吸収されるので、朝食の60分前か、夕食から3時間以上たった就寝前に、毎日水で飲みます。量は原発性ではTSH、中枢性ではFT4と症状・所見で決めます。長くT4を飲む人でTSHが0.03以下に抑えられると、心血管病・不整脈・骨折が増えました。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"],[it("18-04"),"エネルギー不足から見る甲状腺"],[ar("thyroid"),"記事：TSHが少し高いと言われたら？"]]],
+  e_lt4:["腸からの吸収","レボチロキシンは胃が空のときによく吸収されます。鉄・カルシウム・マグネシウム・制酸薬や、胃酸の少なさで吸収が落ちます。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"]]],
+  mine:["鉄・カルシウム・マグネシウム・制酸薬","鉄とは腸の中で結合し、機能低下症の14人が硫酸鉄を同時に12週飲むと、TSHは1.6から5.4mU/Lに上がりました。炭酸カルシウムを同時に飲んだ20人でもTSHは1.6から2.7mIU/Lに上がり、やめると戻りました。これらとは4時間ほどあけます（例：朝にレボチロキシン、夜に鉄）。この間隔は慣例で、試験で確かめられた値ではありません。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"],[it("09-13"),"甲状腺と鉄"]]],
+  i_mine:["4時間ほどあける","鉄・カルシウム・マグネシウム・制酸薬とは4時間ほどあけます。鉄やカルシウムのサプリを始める・やめるときは主治医に伝え、原発性ならTSH、中枢性ならFT4を測り直してもらいます。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"],[it("09-13"),"甲状腺と鉄"]]],
+  acid:["胃酸が少ない人","吸収には胃酸も必要です。甲状腺腫でT4を飲む248人では、ピロリ菌胃炎や萎縮性胃炎がある人の必要量が22〜34%多くなりました。プロトンポンプ阻害薬（PPI）のオメプラゾールを始めた10人では、全員でTSHが上がりました。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"]]],
+  i_acid:["胃酸が少ないと必要量が増える","ピロリ菌胃炎・萎縮性胃炎・PPIで胃酸が少ない人では、レボチロキシンの必要量が増えます。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"]]],
+  stop:["自己判断でやめない","栄養を整えても、処方されたレボチロキシンを自己判断でやめさせず、減らすかどうかはTSHとFT4を測りながら主治医が決めます。橋本病で甲状腺の働きが失われた人では、補充は多くの場合ずっと続きます。首のしこりが急に大きくなる、強い眠気や低体温でぼんやりする（粘液水腫性昏睡の前ぶれ）ときはすぐ受診します。動悸・体重減少・手の震えや、妊娠の希望・妊娠がわかったときも受診します。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"]]],
+  dte:["乾燥甲状腺と基礎体温での増量","分子栄養医学の臨床ではT4製剤で良くならない人に乾燥甲状腺を使い、基礎体温を見て増やすことがありますが、経験的な仮説（検証されていない）です。レボチロキシンで安定していた70人の二重盲検クロスオーバー試験では、乾燥甲状腺とで症状と認知機能に差がありませんでした。米国甲状腺学会（ATA）の指針はレボチロキシン単剤を標準とし、妊娠中はT4製剤だけを使います。「甲状腺サポート」をうたうサプリからT3やT4が見つかった調査もあり、知らないうちに甲状腺ホルモンを飲んでいることがあります。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"],[it("18-05"),"栄養と食事"]]],
+  c_iod:["ヨウ素","食事のヨウ素はNISで甲状腺に取り込まれ、TPOがサイログロブリンのチロシンに付けます。日本人は摂りすぎの側で、平均1〜3mg/日と推定されています。甲状腺機能低下を見たら、昆布・昆布だし・ヨウ素うがい薬・海外のヨウ素サプリや海藻サプリの使用を聞き、使っていればやめてから測り直します。妊娠中・授乳中は昆布の多食を控えます。",[[it("09-26"),"ヨウ素"],[it("18-05"),"栄養と食事"]]],
+  c_fe:["鉄","TPOは活性中心にヘム（鉄）を持ち、鉄が足りないと甲状腺ホルモンが作りにくくなります。一方で、鉄の薬やサプリはレボチロキシンと腸の中で結合するので、腸を通る時間をずらします（例：朝にレボチロキシン、夜に鉄）。",[[it("09-13"),"甲状腺と鉄"],[it("18-06"),"甲状腺ホルモン薬と付き合う"],[ar("ferritin"),"記事：フェリチンが低いと言われたら？"]]],
+  c_se:["セレン","脱ヨウ素酵素はセレンを含み、T4をT3かrT3に変えます。甲状腺はホルモンを作るときに過酸化水素を使うので、セレンを含むGPxによる守りも欠かせません。日本人は平均約100μg/日を摂っていて推奨量を大きく上回り、必要な量と有害な量の幅が狭いため、欠乏を防ぐ目的以外のサプリでセレンを増やすことは控えます（食事摂取基準2025年版）。橋本病では抗TPO抗体が下がった試験がありますが、甲状腺機能や生活の質の改善ははっきりしません。",[[it("09-25"),"セレン"],[it("18-01"),"甲状腺ホルモンができるまで"]]],
+  c_tsh:["TSHと検査の読み方","甲状腺の働きはTSHとFT4の組み合わせで判断し、抗TPO抗体と抗サイログロブリン抗体は原因の手がかりにします。基準範囲は試薬で違い、医療系学生用基準範囲ではTSH 0.61〜4.23μU/mLです。原発性はFT4低値・TSH高値、潜在性はFT4基準内でTSHだけ高値、中枢性はFT4が低くてもTSHが上がりません。高用量のビオチンで値がずれることがあるので、採血の前にはビオチンのサプリを止めてもらいます。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-02"),"甲状腺機能低下症の原因"],[ar("thyroid"),"記事：TSHが少し高いと言われたら？"]]],
+  c_drug:["薬と飲み合わせ","レボチロキシンは空腹時に水で飲み、鉄・カルシウム・マグネシウム・制酸薬とは4時間ほどあけます。胃酸が少ない人（ピロリ菌胃炎・萎縮性胃炎・PPI）では必要量が増えます。処方された甲状腺ホルモン薬を栄養療法の代わりにやめさせず、減らすかどうかはTSHとFT4を測りながら主治医が決めます。首のしこりの増大、強い眠気、動悸や手の震えがあればすぐ受診します。",[[it("18-06"),"甲状腺ホルモン薬と付き合う"],[it("09-13"),"甲状腺と鉄"]]],
+  c_myth:["よくある説明（検証されていない）","4つあります。①TSH 1前後を最適とする目安は経験的なもので、そこへ一律に調整することを支持する介入試験はない。②基礎体温を見て乾燥甲状腺などを増やす方法は検証されていない。③rT3や唾液のコルチゾールで「副腎疲労」を読む方法は確立していない。④臭素を追い出すための大量のヨウ素やヨード負荷テストは主流の見解ではない。",[[it("18-03"),"検査の読み方と潜在性甲状腺機能低下症"],[it("18-04"),"エネルギー不足から見る甲状腺"],[it("09-26"),"ヨウ素"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("thsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="tha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="thf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#7C69B5"/></marker><marker id="thi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+const KIND = [["ed", "tha", ""], ["inh", "thi", " inhg"], ["fb", "thf", " fbg"]];
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, kd]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy), [cls, mk, gc] = KIND[kd];
+  const g = el("g", {class: "ez" + gc, "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: cls, "marker-end": `url(#${mk})`}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "myth"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+const notes = (id, ch, x, y, lines) => { const g = el("g", {"data-id": id, "data-ch": ch}); lines.forEach((s, i) => { el("text", {x, y: y + i * 18, class: "note"}, g).textContent = s; }); };
+notes("iod", "iod", 34, 285, ["昆布・昆布だしから", "多く摂る", "平均：1〜3mg/日", "推奨量：140μg/日", "上限：3,000μg/日", "妊婦・授乳婦は2,000μg/日"]);
+myth("iodmyth", 46, 444); el("text", {x: 64, y: 449, class: "note"}).textContent = "大量ヨウ素の主張";
+notes("lowt3", "tsh", 912, 64, ["重い病気・絶食・エネルギー不足では", "まずT3が下がり、長引くとTSHも", "上がらなくなる（低T3症候群）"]);
+notes("recep", "", 914, 476, ["熱産生・基礎代謝・体温を上げる"]);
+myth("m_rt3", 1068, 384); el("text", {x: 1086, y: 389, class: "note"}).textContent = "副腎を読む説明";
+notes("bio", "tsh", 395, 616, ["TSHが低く、FT4が高く出る", "採血の前に止める"]);
+notes("c_tsh", "tsh", 330, 666, ["基準範囲 TSH 0.61〜4.23μU/mL"]);
+myth("opt", 583, 690);
+notes("sub", "tsh", 34, 762, ["潜在性は原則2〜3か月後にTSH・FT4を測り直す（FT4が低ければ待たない）"]);
+notes("lt4", "drug", 905, 725, ["空腹時に水で：朝食の60分前か、", "夕食から3時間以上たった就寝前"]);
+myth("dte", 880, 740);
+const panel = document.getElementById("thpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>ヨウ素が甲状腺でT4・T3になり、血液で運ばれ、全身の組織でT3に変わって働くまでを左から右へ並べました。下の段は検査の読み方と甲状腺ホルモン薬です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("thchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/18-01.html">甲状腺ホルモンができるまで</a></li><li><a href="../items/18-02.html">甲状腺機能低下症の原因</a></li><li><a href="../items/18-03.html">検査の読み方と潜在性甲状腺機能低下症</a></li><li><a href="../items/18-04.html">エネルギー不足から見る甲状腺</a></li><li><a href="../items/18-05.html">栄養と食事</a></li><li><a href="../items/18-06.html">甲状腺ホルモン薬と付き合う</a></li><li><a href="../items/09-13.html">甲状腺と鉄</a></li><li><a href="../items/09-25.html">セレン</a></li><li><a href="../items/09-26.html">ヨウ素</a></li><li><a href="../articles/thyroid.html">記事：TSHが少し高いと言われたら？ 潜在性甲状腺機能低下症の読み方と栄養</a></li><li><a href="../articles/ferritin.html">記事：フェリチンが低いと言われたら？ 貧血でない鉄欠乏の見分け方と判定値</a></li><li><a href="../articles/adrenal-fatigue.html">記事：「副腎疲労」は病気なの？ 唾液コルチゾールの限界と見逃せない病気</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第18章「甲状腺ホルモンができるまで」「甲状腺機能低下症の原因」「検査の読み方と潜在性甲状腺機能低下症」「エネルギー不足から見る甲状腺」「栄養と食事」「甲状腺ホルモン薬と付き合う」、第9章「甲状腺と鉄」「セレン」「ヨウ素」と図「甲状腺ホルモンの一生」「ヨウ素と甲状腺」「セレンの働きと適量」「甲状腺と鉄」「レボチロキシンの1日」「TSHの目盛り」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

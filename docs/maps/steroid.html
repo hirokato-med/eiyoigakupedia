@@ -25,7 +25,8 @@
   <article class="art g-endo">
     <div class="tags g-endo"><span class="cat">回路マップ</span></div>
     <h1>ステロイドホルモンの合成のマップ</h1>
-    <!-- ステロイドホルモンの合成のマップ（中身は教科書 17-1「ストレス反応とHPA軸」「「副腎疲労」という考え方の検証」、17-4「DHEAとDHEA-S」、23-1「ステロイドの合成と性周期」、23-2「エストロゲンの代謝とエストロボローム」、24-1「テストステロンの作られ方と働き」、6-6「コレステロールは材料」と図「女性ホルモンの合成と性周期」「テストステロンの調節と合成」「DHEAとDHEA-S」「エストロゲンの代謝とエストロボローム」から） -->
+    <!-- SOURCES keys=06-17,11-10,11-11,17-01,17-02,17-08,23-01,23-04,23-07,24-01,24-03,15-04 figs=女_ステロイド合成と性周期,男_合成と調節,DHEA_作られ方と年齢,女_エストロゲン代謝 -->
+<!-- ステロイドホルモンの合成のマップ（中身は教科書 17-1「ストレス反応とHPA軸」「「副腎疲労」という考え方の検証」、17-4「DHEAとDHEA-S」、23-1「ステロイドの合成と性周期」、23-2「エストロゲンの代謝とエストロボローム」、24-1「テストステロンの作られ方と働き」、6-6「コレステロールは材料」と図「女性ホルモンの合成と性周期」「テストステロンの調節と合成」「DHEAとDHEA-S」「エストロゲンの代謝とエストロボローム」から） -->
 <style>
 .stmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
 .stmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
@@ -87,7 +88,7 @@ const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係�
   ["e_cyp","chol","preg",600,92,705,92,"ミトコンドリアのCYP11A1","myth"],
   ["e_aldo","preg","aldo",420,190,0,0,"",""],
   ["e_cort","preg","cort",430,260,0,0,"","acth"],
-  ["e_dhea","preg","dhea",250,190,0,0,"","acth lyase"],
+  ["e_dhea","preg","dhea",120,230,0,0,"","acth lyase"],
   ["e_sult","dhea","dheas",205,490,205,465,"SULT2A1",""],
   ["e_prog","preg","prog",560,190,0,0,"",""],
   ["e_theca","preg","andro",470,230,450,292,"莢膜細胞（LH）","lhfsh"],
@@ -158,13 +159,12 @@ const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "dat
 // 副腎皮質の3つの層（帯）
 [["球状層：CYP17を持たない",240,"aldo"],["束状層：17,20-リアーゼが乏しい",330,"cort"],["網状層：17,20-リアーゼ（b5が高める）",420,"dhea"]].forEach(([l, y, id], i) => {
   el("rect", {x: 32, y, width: 350, height: i === 2 ? 150 : 82, rx: 10, fill: "var(--c-endo)", "fill-opacity": .05, stroke: "none"});
-  const g = el("g", {"data-id": id, "data-ch": "lyase"}); el("text", {x: 44, y: y + 20, class: "sub"}, g).textContent = l;
+  const g = el("g", {"data-id": id, "data-ch": "lyase"}); el("text", {x: i === 2 ? 150 : 44, y: y + 20, class: "sub"}, g).textContent = l;
 });
 myth("steal", 668, 140); myth("chol", 690, 45); myth("ph1", 478, 682);
 el("text", {x: 690, y: 145, class: "note"}).textContent = "各細胞のミトコンドリアで作る。共通のプールはない";
 el("text", {x: 44, y: 560, class: "note"}).textContent = "70歳以上のDHEA-Sは最盛期の約2割";
-el("text", {x: 822, y: 532, class: "note"}).textContent = "閉経後は副腎のアンドロゲンが";
-el("text", {x: 822, y: 550, class: "note"}).textContent = "脂肪組織でエストロンに変わる分が主";
+["閉経後は副腎のアンドロゲンが", "脂肪組織でエストロンに", "変わる分が主"].forEach((s, i) => { el("text", {x: 1000, y: 524 + i * 17, class: "note"}).textContent = s; });
 el("text", {x: 424, y: 538, class: "note"}).textContent = "外からのテストステロンはLH・FSHを下げ、";
 el("text", {x: 424, y: 556, class: "note"}).textContent = "精子形成を抑える";
 const panel = document.getElementById("stpanel");

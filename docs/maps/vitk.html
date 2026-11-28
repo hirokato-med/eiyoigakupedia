@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ビタミンKサイクルのマップ｜栄養医学ペディア</title>
+<meta name="description" content="食事のK（K1・MK-4・MK-7）が還元型になってGla化の補酵素として働き、VKORで戻されて繰り返し使われる回路と、Glaで働く凝固因子・オステオカルシン・MGP、ワルファリンを飲む人の注意、Kが不足しやすい人を1枚にした図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/vitk.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="ビタミンKサイクルのマップ｜栄養医学ペディア">
+<meta property="og:description" content="食事のK（K1・MK-4・MK-7）が還元型になってGla化の補酵素として働き、VKORで戻されて繰り返し使われる回路と、Glaで働く凝固因子・オステオカルシン・MGP、ワルファリンを飲む人の注意、Kが不足しやすい人を1枚にした図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/vitk.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-micro">
+    <div class="tags g-micro"><span class="cat">回路マップ</span></div>
+    <h1>ビタミンKサイクルのマップ</h1>
+    <!-- SOURCES keys=08-21,08-23 figs=ビ_K回路とGlaたんぱく質 -->
+<!-- ビタミンKサイクルのマップ（中身は教科書 8-7「ビタミンK ― 凝固・骨・血管」、8-8「薬とビタミン」と図「ビタミンK回路とGlaたんぱく質」から） -->
+<style>
+.vkmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.vkmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.vkmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.vkmap .chips .red{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.vkmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.vkmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.vkmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.vkmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.vkmap .zl{font-size:15px;font-weight:900}
+.vkmap .nd rect{fill:var(--card);stroke-width:2}
+.vkmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.vkmap [data-id]{cursor:pointer}
+.vkmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.vkmap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.vkmap .ez rect{fill:#fff;stroke:#C9CED8}
+.vkmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.vkmap .note{font-size:12.5px;fill:var(--sub)}
+.vkmap .dim{opacity:.15;transition:opacity .2s}
+.vkmap .hl rect{stroke:#111;stroke-width:3}
+.vkmap .hl text.note{fill:var(--ink);font-weight:800}
+.vkmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.vkmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.vkmap .panel h3{margin:0 0 8px;font-size:17px}
+.vkmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.vkmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.vkmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.vkmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.vkmap .board{grid-template-columns:1fr}.vkmap .panel{position:static}.vkmap svg{min-width:900px}.vkmap .swipe{display:block}}
+</style>
+<div class="vkmap">
+  <p class="lead">ビタミンKは、たんぱく質のグルタミン酸をGlaに変える酵素の補酵素です。Glaになった凝固因子・オステオカルシン・MGPが働き、使ったKはVKORで戻されて繰り返し使われます（K回路）。ワルファリンはこのVKORを止める薬なので、服用中はKの摂り方に注意が必要です。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="vkchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="vksvg" viewBox="0 0 1200 640" role="img" aria-label="ビタミンKサイクルの図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="vkpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第8章の図「ビタミンK回路とGlaたんぱく質」を簡略化したものです。赤い破線はワルファリンが止める反応（VKOR）です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {food:["食事のK","micro"], cycle:["K回路","cell"], warf:["ワルファリンを飲む人","red"], lab:["不足と検査","lab"], bone:["骨と血管","endo"]};
+const ZONES = [
+  ["食事から入るK",20,20,290,370,"micro"],["K回路（繰り返し使われる）",325,20,455,370,"cell"],["Gla化で働くたんぱく質",795,20,385,370,"endo"],
+  ["ワルファリンを飲む人",20,410,560,210,"skin"],["Kが不足しやすい人",595,410,585,210,"lab"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  k1:[165,110,"K1（緑の葉野菜）","micro","food"], mk4:[165,210,"MK-4（肉類・バター）","micro","food"], mk7:[165,290,"MK-7（納豆）","micro","food warf"],
+  quin:[400,200,"キノン型K","cell","cycle"], red:[560,95,"還元型K","cell","cycle"], epo:[560,305,"エポキシド型K","cell","cycle"], warf:[505,225,"ワルファリン","skin","warf"],
+  gla:[870,200,"Glu → Gla","endo","cycle"], fac:[1050,90,"凝固因子II・VII・IX・X","endo","lab"], oc:[1050,200,"オステオカルシン","endo","bone"], mgp:[1050,310,"MGP（血管壁・軟骨）","endo","bone"],
+  w_food:[175,475,"納豆・クロレラ・青汁は避ける","skin","warf"], w_supp:[440,475,"Kのサプリを足さない","skin","warf"], w_veg:[175,545,"緑の野菜は毎日の量をそろえる","skin","warf"], w_doac:[440,545,"DOACはKを介さない","skin","warf"],
+  d_nb:[760,475,"新生児（K2シロップ）","lab","lab"], d_abx:[1030,475,"食事が摂れない＋抗菌薬","lab","lab"], d_drug:[760,545,"NMTT側鎖のセフェム系","lab","lab"], d_fat:[1030,545,"脂肪の吸収を落とす薬","lab","lab"]
+};
+const P = {vk1:[440,280,52], vk2:[497,160,52]};   // 矢印の先にするラベルの位置（VKOR）
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 止める線か]
+  ["e_k1","k1","mk4",165,160,165,160,"体の中でも作られる","food",0],
+  ["e_f1","k1","quin",300,150,0,0,"","food",0],
+  ["e_f2","mk4","quin",300,205,0,0,"","food",0],
+  ["e_f3","mk7","quin",300,260,0,0,"","food",0],
+  ["e_fsp","quin","red",390,95,424,117,"FSP1","cycle warf",0],
+  ["e_vk2","quin","red",510,170,497,160,"VKOR","cycle warf",0],
+  ["e_epo","red","epo",650,200,615,200,"反応のあと","cycle",0],
+  ["e_vk1","epo","quin",430,300,440,280,"VKOR","cycle warf",0],
+  ["e_carb","red","gla",780,95,700,97,"カルボキシラーゼ","cycle",0],
+  ["e_g1","gla","fac",930,95,0,0,"","lab",0],
+  ["e_g2","gla","oc",960,200,0,0,"","bone",0],
+  ["e_g3","gla","mgp",930,305,0,0,"","bone",0],
+  ["i_1","warf","vk1",470,265,0,0,"","warf",1],
+  ["i_2","warf","vk2",505,185,0,0,"","warf",1]
+];
+const INFO = {
+  k1:["K1（フィロキノン）","緑の葉野菜に多いビタミンKです。MK-4は体の中でもK1から作られます。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  mk4:["MK-4","K2（メナキノン類）は側鎖の長さでMK-4、MK-7などと呼び分けます。MK-4は肉類やバターに含まれ、体の中でもK1から作られます。骨粗鬆症の治療薬メナテトレノン（MK-4）は1日45mgと、目安量の300倍の量で使われ、ワルファリンの作用を打ち消すためワルファリン服用中は使えません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  mk7:["MK-7（納豆）","MK-7は納豆菌が作り、納豆は100gあたり600〜930μgと飛び抜けて多く含みます。目安量は成人150μg/日（日本人の食事摂取基準2025年版）なので、納豆1パックで超えます。多く摂っても健康被害がみられないため、耐容上限量は定められていません。ワルファリンを飲む人は納豆を避けます。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  e_k1:["体の中で作られるMK-4","MK-4は肉類やバターに含まれるほか、体の中でもK1から作られます。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  quin:["キノン型K","VKORで還元型に戻ります。食事やサプリから入るキノン型のKは、ワルファリンで止まらない別の還元酵素（FSP1）でも還元型になります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  red:["還元型K","還元型のKはγ-グルタミルカルボキシラーゼの補酵素で、特定のたんぱく質のグルタミン酸残基をγ-カルボキシグルタミン酸（Gla）に変えます。反応のあとKはエポキシド型になります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  epo:["エポキシド型K","反応のあとのKです。ビタミンKエポキシド還元酵素（VKOR）でキノン型、還元型と戻されて繰り返し使われます（K回路）。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  e_epo:["反応のあと","還元型のKはGla化の反応のあと、エポキシド型になります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  e_vk1:["VKOR（ビタミンKエポキシド還元酵素）","エポキシド型のKをキノン型、還元型と戻して、Kを繰り返し使えるようにします。ワルファリンはここを止めて凝固因子のGla化を減らします。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  e_vk2:["VKOR（ビタミンKエポキシド還元酵素）","キノン型のKを還元型に戻します。ワルファリンはVKORを止めて凝固因子のGla化を減らします。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  e_fsp:["FSP1","ワルファリンで止まらない別の還元酵素で、食事やサプリから入るキノン型のKはここでも還元型になります。このためKを多く摂るとワルファリンの作用が弱まり、効きすぎたときにはKを投与して戻します。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  warf:["ワルファリン","VKORを止めて凝固因子のGla化を減らす薬です。食事やサプリから入るKはワルファリンで止まらないFSP1でも還元型になるので、Kを多く摂るとワルファリンの作用が弱まります。服用中は納豆・クロレラ・青汁を避け、Kを含むサプリを自己判断で追加せず、緑の野菜など食事のKは大きく変動させません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  i_1:["ワルファリンがVKORを止める","ワルファリンはVKORを止め、Kが還元型に戻るのを妨げます。その結果、凝固因子のGla化が減ります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  i_2:["ワルファリンがVKORを止める","ワルファリンはVKORを止め、Kが還元型に戻るのを妨げます。FSP1の経路は止まりません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  e_carb:["γ-グルタミルカルボキシラーゼ","還元型のKを補酵素として、特定のたんぱく質のグルタミン酸（Glu）をGlaに変えます。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  gla:["Glu → Gla","グルタミン酸残基がγ-カルボキシグルタミン酸（Gla）になると、その部分がカルシウムと結合し、たんぱく質は初めて働けるようになります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  fac:["凝固因子II・VII・IX・X","肝臓で作られる凝固因子II（プロトロンビン）・VII・IX・Xは、Gla化されて血液を固める働きをもちます。Kが足りないとGla化されない凝固因子が血中に増え、PIVKA-IIとして測れます。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  pivka:["PIVKA-II","Gla化されない凝固因子です。食事が摂れない高齢者や抗菌薬を長く使う人でPT-INRが延びたら、K不足を疑ってPIVKA-IIを測ります。PIVKA-IIは肝細胞がんの腫瘍マーカーでもあり、K不足やワルファリンでも上がるので、値を読む前に服薬と食事を確かめます。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  oc:["オステオカルシン","骨芽細胞が作るGlaたんぱく質です。閉経後の骨粗鬆症の女性約4,400人の非盲検のRCTでは、カルシウム剤にメナテトレノンを加えても、新しい椎体骨折は減りませんでした。閉経後女性のRCT16本をまとめた解析では腰椎の骨密度は上がったものの、骨折は全体では減りませんでした。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  ucoc:["ucOC（低カルボキシル化オステオカルシン）","Kが足りないと血中に増える、Gla化されないオステオカルシンです。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  mgp:["MGP（マトリックスGlaたんぱく質）","血管壁や軟骨で作られ、石灰化を抑えます。MGPを欠くマウスは、生後2か月以内に動脈の石灰化で血管が破れて死にます。大動脈弁の石灰化がある高齢男性365人にMK-7 720μgとビタミンD 25μgを2年間飲ませたRCTでは、dp-ucMGPは下がったものの石灰化の進み方は変わりませんでした。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  dp:["dp-ucMGP（不活性なMGP）","血管で働けない不活性なMGPです。観察研究をまとめると、dp-ucMGPが多い人ほど心血管病か死亡が多くなっていました。同じ解析で石灰化の進みを測った3試験（計407人）をまとめると進みは9%ほど抑えられましたが、試験は少なく結果もばらついていました。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  w_food:["納豆・クロレラ・青汁は避ける","ワルファリンを飲む人は納豆・クロレラ・青汁を避けます。ビタミンK拮抗薬でINRを2.0に合わせた健康な15人の小規模な試験では、MK-7を1日10μg足しただけで4割以上にINRの意味のある低下がみられました。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  w_supp:["Kのサプリを自己判断で足さない","ワルファリンを飲む人は、Kを含むサプリを自己判断で追加しません。メナテトレノン（MK-4）もワルファリンの作用を打ち消すため、服用中は使えません。新しい薬が始まったら、添付文書の相互作用の欄を確かめます。",[[it("08-23"),"薬とビタミン"],[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  w_veg:["食事のKは大きく変えない","緑の野菜など食事のKは大きく変動させず、毎日の量をそろえます。Kを多く摂るとワルファリンの作用が弱まり、効きすぎたときにはKを投与して戻します。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  w_doac:["DOAC（直接作用型経口抗凝固薬）","DOACはKを介さないので、Kについての食事の制限は必要ありません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  menat:["メナテトレノン（MK-4）","骨粗鬆症の治療薬で、1日45mgと目安量の300倍の量で使われます。ワルファリンの作用を打ち消すため、ワルファリン服用中は使えません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  d_nb:["新生児","新生児はKが胎盤を通りにくいうえ母乳にも少なく、腸内細菌による産生も少ないので、出血を起こしやすくなります。そのため哺乳の確立時と、生後1週か産科退院時の早いほうに飲ませ、その後は生後3か月まで週1回、K2シロップを飲ませることが勧められています。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  d_abx:["食事が摂れない・抗菌薬を長く使う","成人でも食事が摂れないまま抗菌薬を長く使うと、Kが不足して出血することがあります。抗菌薬を長く使うと、腸内細菌が作るKが減ります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  d_drug:["NMTT側鎖を持つセフェム系","セフメタゾールなどNMTT側鎖を持つ一部のセフェム系はK回路を妨げ、食事の摂れない人ではPT-INRが延びて出血しえます。",[[it("08-23"),"薬とビタミン"]]],
+  d_fat:["脂肪の吸収を落とす薬","コレスチラミンやオルリスタットは、脂肪とともにA・D・E・Kの吸収を落とします。",[[it("08-23"),"薬とビタミン"]]],
+  inr:["PT-INRとPIVKA-II","食事が摂れない高齢者や抗菌薬を長く使う人でPT-INRが延びたら、K不足を疑ってPIVKA-IIを測ります。PIVKA-IIは肝細胞がんの腫瘍マーカーでもあり、K不足やワルファリンでも上がります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  c_food:["食事のK","K1は緑の葉野菜、K2はMK-4（肉類・バター、体内でK1から）とMK-7（納豆）です。目安量は成人150μg/日で、納豆1パックで超えます。多く摂っても健康被害がみられないため、耐容上限量は定められていません。ただし、Kを多く摂るとワルファリンの作用が弱まります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  c_cycle:["K回路","還元型のKがグルタミン酸をGlaに変えるとエポキシド型になり、VKORがキノン型、還元型と戻して繰り返し使います。食事やサプリから入るキノン型のKは、ワルファリンで止まらないFSP1でも還元型になります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]],
+  c_warf:["ワルファリンを飲む人","ワルファリンはVKORを止めて凝固因子のGla化を減らします。服用中は納豆・クロレラ・青汁を避け、Kを含むサプリを自己判断で追加せず、緑の野菜など食事のKは大きく変動させません。メナテトレノン（MK-4）はワルファリン服用中は使えません。DOACはKを介さないので、Kについての食事の制限は必要ありません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  c_lab:["不足と検査","Kが足りないとGla化されないたんぱく質が血中に増え、凝固因子ではPIVKA-II、骨ではucOCとして測れます。新生児、食事が摂れないまま抗菌薬を長く使う人、NMTT側鎖のセフェム系や脂肪の吸収を落とす薬を使う人で不足が起こりえます。PIVKA-IIは肝細胞がんの腫瘍マーカーでもあり、ワルファリンでも上がります。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"],[it("08-23"),"薬とビタミン"]]],
+  c_bone:["骨と血管","オステオカルシンは骨で働き、MGPは血管壁や軟骨で石灰化を抑えます。閉経後女性のRCT16本をまとめた解析では腰椎の骨密度は上がったものの、骨折は全体では減りませんでした。大動脈弁の石灰化がある365人のRCTでも、石灰化の進み方は変わりませんでした。骨折予防や血管の石灰化への補充の効果は、大きな試験では確かめられていません。",[[it("08-21"),"ビタミンK ― 凝固・骨・血管"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("vksvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="vka" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="vki" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+const box = id => { if (P[id]) { const [x, y, w] = P[id]; return {x, y, w, h: 26}; } const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (Q, tx, ty) => { const dx = tx - Q.x, dy = ty - Q.y; const k = Math.min((Q.w / 2 + 5) / (Math.abs(dx) || 1e-9), (Q.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [Q.x + dx * k, Q.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, inh]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: inh ? "inh" : "ed", "marker-end": inh ? "url(#vki)" : "url(#vka)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const note = (id, ch, x, y, s) => { const g = el("g", {"data-id": id, "data-ch": ch}); el("text", {x, y, class: "note"}, g).textContent = s; };
+note("mk7", "food", 34, 336, "納豆100gあたり600〜930μg");
+note("c_food", "food", 34, 356, "目安量：成人150μg/日");
+note("c_food", "food", 34, 376, "耐容上限量：なし");
+note("e_fsp", "cycle warf", 340, 66, "FSP1はワルファリンで止まらない");
+note("fac", "lab", 955, 130, "肝臓で作られ、血液を固める");
+note("pivka", "lab warf", 955, 148, "不足で血中に増える：PIVKA-II");
+note("oc", "bone", 955, 240, "骨芽細胞が作り、骨で働く");
+note("ucoc", "lab bone", 955, 258, "不足で血中に増える：ucOC");
+note("mgp", "bone", 955, 350, "血管壁・軟骨で石灰化を抑える");
+note("dp", "lab bone", 955, 368, "不足で血中に増える：dp-ucMGP");
+note("menat", "warf bone", 34, 600, "メナテトレノン（MK-4 45mg/日）もワルファリン服用中は使えない");
+note("inr", "lab", 609, 600, "PT-INRが延びたらK不足を疑ってPIVKA-IIを測る");
+const panel = document.getElementById("vkpanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>食事のKはキノン型で入り、還元型になってGla化の補酵素として働き、エポキシド型からVKORで戻されます。下の段はワルファリンを飲む人の注意と、Kが不足しやすい人です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("vkchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "red" ? "red" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/08-21.html">ビタミンK ― 凝固・骨・血管</a></li><li><a href="../items/08-23.html">薬とビタミン</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第8章「ビタミンK ― 凝固・骨・血管」「薬とビタミン」と図「ビタミンK回路とGlaたんぱく質」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

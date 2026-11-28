@@ -521,3 +521,6 @@ h1.hx-catch span.q::before{content:'';position:absolute;left:0;right:0;bottom:.0
 
 .maplink{background:var(--c-neuro-s)!important;border-color:var(--c-neuro)!important} .art .maplink{display:block;margin:16px 0;padding:14px 18px;border-radius:12px;border:1.5px solid;font-weight:800}
 .maplink small{display:block;font-size:12px;color:var(--c-neuro-t);margin-bottom:2px}
+
+.mlist .mdesc{display:block;margin-top:6px;font-size:12.5px;font-weight:400;color:var(--sub);line-height:1.6}
+.mapsec .relcards a{min-height:84px}
