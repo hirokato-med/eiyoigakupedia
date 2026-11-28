@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>腸内細菌と腸の免疫のマップ｜栄養医学ペディア</title>
+<meta name="description" content="食物繊維→腸内細菌→短鎖脂肪酸（酪酸は上皮の燃料、Tregを増やしたのはマウスの結果）、粘液層とタイトジャンクション、パイエル板からIgAとTregが育つ腸の免疫を3段の断面にし、腸管透過性の測り方とリーキーガットの位置づけ、粘膜どうしのつながり（CMIS）を添えた図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/gut-immune.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="腸内細菌と腸の免疫のマップ｜栄養医学ペディア">
+<meta property="og:description" content="食物繊維→腸内細菌→短鎖脂肪酸（酪酸は上皮の燃料、Tregを増やしたのはマウスの結果）、粘液層とタイトジャンクション、パイエル板からIgAとTregが育つ腸の免疫を3段の断面にし、腸管透過性の測り方とリーキーガットの位置づけ、粘膜どうしのつながり（CMIS）を添えた図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/gut-immune.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-gut">
+    <div class="tags g-gut"><span class="cat">回路マップ</span></div>
+    <h1>腸内細菌と腸の免疫のマップ</h1>
+    <!-- SOURCES keys=19-01,19-02,19-03,20-01,20-02,10-11 figs=腸内_細菌叢と短鎖脂肪酸,腸内_粘液とTJ,腸内_リーキーガットの変遷,免_腸管免疫の地図,免_Th細胞と寛容,免_腸の免疫でよく聞く説明,消_大腸と食物繊維 -->
+<!-- 腸内細菌と腸の免疫のマップ（中身は教科書 19-1「腸内細菌叢と短鎖脂肪酸」「粘液層とタイトジャンクション」、19-2「リーキーガットという考え方」、20-1「自然免疫と獲得免疫」「腸と粘膜の免疫」、10-4「大腸と食物繊維・短鎖脂肪酸」と図「腸内細菌叢の数と働き」「腸のバリアの断面」「リーキーガットという考え方と標準医療の見方」「腸と粘膜の免疫」「ヘルパーT細胞の4つの型と寛容」「腸の免疫でよく使われる説明」「大腸で起こる発酵」から） -->
+<style>
+.gimap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.gimap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.gimap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.gimap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.gimap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.gimap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gimap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.gimap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.gimap .zl{font-size:15px;font-weight:900}
+.gimap .nd rect{fill:var(--card);stroke-width:2}
+.gimap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.gimap [data-id]{cursor:pointer}
+.gimap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.gimap .inh{fill:none;stroke:#C0392B;stroke-width:2.2;stroke-dasharray:6 4}
+.gimap .ez rect{fill:#fff;stroke:#C9CED8}
+.gimap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.gimap .ez.inhg rect{stroke:#E4A9A2}
+.gimap .ez.inhg text{fill:#B03A2E}
+.gimap .my circle{fill:#E0A526}
+.gimap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.gimap .note{font-size:12.5px;fill:var(--sub)}
+.gimap .dim{opacity:.15;transition:opacity .2s}
+.gimap .hl rect,.gimap .hl circle{stroke:#111;stroke-width:3}
+.gimap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.gimap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.gimap .panel h3{margin:0 0 8px;font-size:17px}
+.gimap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.gimap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.gimap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.gimap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.gimap .board{grid-template-columns:1fr}.gimap .panel{position:static}.gimap svg{min-width:920px}.gimap .swipe{display:block}}
+</style>
+<div class="gimap">
+  <p class="lead">小腸で消化されなかった食物繊維は大腸で腸内細菌に発酵されて短鎖脂肪酸になり、酪酸は大腸の上皮の燃料になります。腸のバリアは粘液・上皮・タイトジャンクションと粘膜の免疫が合わさった働きで、パイエル板から入った抗原に対してIgAを作る細胞とTregが育ちます。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="gichips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="gisvg" viewBox="0 0 1200 715" role="img" aria-label="腸内細菌と腸の免疫の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="gipanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』の図「腸内細菌叢の数と働き」「腸のバリアの断面」「リーキーガットという考え方と標準医療の見方」「腸と粘膜の免疫」「ヘルパーT細胞の4つの型と寛容」「腸の免疫でよく使われる説明」「大腸で起こる発酵」を簡略化したものです。赤い破線はTregがほかのT細胞を抑える作用です。黄色の「？」は、よく使われるが確かめられていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {scfa:["食物繊維と短鎖脂肪酸","cell"], barrier:["粘液とタイトジャンクション","gut"], iga:["IgAと粘膜の免疫","neuro"], tol:["Tregと寛容","endo"], myth:["よく聞く説明（確かめられていない）","warn"]};
+const ZONES = [
+  ["腸の中（内腔）",20,20,780,170,"cell"],["粘液と上皮（腸のバリア）",20,205,780,195,"gut"],["粘膜の内側（腸の免疫）",20,415,780,285,"neuro"],
+  ["腸管透過性とリーキーガット",815,20,365,380,"lab"],["共通粘膜免疫系（CMIS）",815,415,365,285,"endo"]];
+const N = {   // id: [x, y, 表示, 区画の色, 関係するボタン]
+  l_fiber:[100,85,"食物繊維","cell","scfa"], l_bact:[290,85,"腸内細菌叢","cell","scfa"], l_scfa:[480,85,"短鎖脂肪酸","cell","scfa"],
+  l_mod:[290,155,"食事・抗菌薬","cell","scfa"], l_ag:[640,85,"食べ物の抗原","cell","iga tol"], l_acid:[745,150,"胃酸","cell","tol"],
+  b_mucus:[130,265,"粘液層（MUC2）","gut","barrier"], b_goblet:[130,355,"杯細胞","gut","barrier"], b_tj:[310,265,"タイトジャンクション","gut","barrier"],
+  b_akk:[310,355,"アッカーマンシア","gut","barrier"], b_epi:[480,265,"上皮細胞","gut","scfa barrier"], b_m:[640,265,"M細胞（パイエル板）","gut","iga"],
+  b_siga:[760,330,"sIgA","gut","iga barrier"],
+  i_vita:[250,480,"ビタミンA","neuro","iga tol"], i_dc:[640,480,"樹状細胞","neuro","iga tol"], i_tb:[640,570,"T細胞・B細胞","neuro","iga"],
+  i_iga:[650,655,"IgAを作る細胞","neuro","iga"], i_treg:[480,575,"Treg（FOXP3）","neuro","scfa tol"], i_th:[150,600,"Th1・Th2・Th17","neuro","tol"],
+  i_tol:[320,665,"免疫寛容","neuro","tol"],
+  r_test:[997,95,"尿の糖の比で測る","lab","barrier"], r_up:[997,190,"透過性が上がる場面","lab","barrier"], r_leaky:[997,290,"リーキーガットという考え方","lab","myth"],
+  r_naso:[900,510,"上咽頭・扁桃","endo","iga"], r_gut:[1110,510,"腸","endo","iga"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 抑える線か]
+  ["e_fb","l_fiber","l_bact",195,85,0,0,"","scfa",0],
+  ["e_ferm","l_bact","l_scfa",385,85,385,85,"発酵","scfa",0],
+  ["e_mod","l_mod","l_bact",290,120,0,0,"","scfa",0],
+  ["e_fuel","l_scfa","b_epi",480,175,455,175,"酪酸を燃料に","scfa",0],
+  ["e_but","l_scfa","i_treg",585,330,525,440,"酪酸（マウス）","scfa tol",0],
+  ["e_acid","l_acid","l_ag",705,115,0,0,"","tol",0],
+  ["e_ag","l_ag","b_m",640,175,640,190,"M細胞が取り込む","iga",0],
+  ["e_gob","b_goblet","b_mucus",130,310,130,310,"ムチンを出す","barrier",0],
+  ["e_mdc","b_m","i_dc",640,375,640,375,"抗原を渡す","iga",0],
+  ["e_dctb","i_dc","i_tb",640,525,0,0,"","iga",0],
+  ["e_tbiga","i_tb","i_iga",645,612,0,0,"","iga",0],
+  ["e_out","i_iga","b_siga",790,520,755,506,"粘膜の外へ","iga",0],
+  ["e_dctreg","i_dc","i_treg",560,520,0,0,"","tol",0],
+  ["e_vdc","i_vita","i_dc",420,480,420,480,"レチノイン酸","iga tol",0],
+  ["i_sup","i_treg","i_th",318,588,318,588,"抑える","tol",1],
+  ["e_tol","i_treg","i_tol",420,640,0,0,"","tol",0],
+  ["e_cm1","r_naso","r_gut",1005,450,1005,480,"行き来する","iga",0],
+  ["e_cm2","r_gut","r_naso",1005,570,0,0,"","iga",0]
+];
+const INFO = {
+  l_fiber:["食物繊維","小腸で消化されなかった食物繊維やレジスタントスターチを、大腸の菌が発酵させて短鎖脂肪酸を作ります。発酵しやすいものほど短鎖脂肪酸を多く作りますが、ガスも増えます。抗菌薬を使うときも、食物繊維を含むふだんの食事を続けてもらいます。",[[it("19-01"),"腸内細菌叢と短鎖脂肪酸"],[it("10-11"),"大腸と食物繊維・短鎖脂肪酸"]]],
+  l_bact:["腸内細菌叢","腸には細菌を中心に古細菌・真菌・ウイルスがすみます。細菌は体重70kgの標準的な男性で約3.8×10¹³個、重さ約0.2kgと推計され、人の細胞とほぼ同じ桁で、「100兆個」「2kg」という説明は過大です。菌の大半は大腸にいて、胃と小腸の上部には少ないものです。主な菌群はFirmicutesとBacteroidetesで、日本人はビフィズス菌が多く、メタンを作る古細菌が少ないという研究があります。",[[it("19-01"),"腸内細菌叢と短鎖脂肪酸"],[ar("gut-microbiota"),"記事：腸内細菌は「100兆個・2kg」ではなかった？"]]],
+  l_mod:["食事と抗菌薬","健康な成人が動物性の食品だけの食事を5日間続けると組成は数日のうちに変わり、ふだんの食事に戻すと2日ほどで元に近づきました。5日間のシプロフロキサシンを2回飲んだ3人の研究では、飲み始めて3〜4日で多様性が落ち、元の状態に戻りきらない人がいました。抗菌薬は必要なときに必要な期間だけ使うよう処方医と話します。",[[it("19-01"),"腸内細菌叢と短鎖脂肪酸"]]],
+  l_scfa:["短鎖脂肪酸","菌が作る主な短鎖脂肪酸は酢酸・プロピオン酸・酪酸で、大腸と便ではおよそ60:20:20の割合です。約95%は大腸の上皮から吸収され、プロピオン酸と酢酸の多くは門脈から肝臓に取り込まれます。食物繊維を多く摂る人に大腸がんが少ないことは観察研究で示されていますが、酪酸がその理由かどうかはヒトでは確かめられていません。",[[it("10-11"),"大腸と食物繊維・短鎖脂肪酸"],[it("19-01"),"腸内細菌叢と短鎖脂肪酸"]]],
+  e_fuel:["酪酸は上皮の燃料","大腸の上皮細胞はエネルギーの60〜70%を短鎖脂肪酸から得ており、とくに酪酸を好んで使います。酪酸は細胞どうしをつなぐたんぱく質の発現を保つとされます。",[[it("10-11"),"大腸と食物繊維・短鎖脂肪酸"],[it("19-01"),"腸内細菌叢と短鎖脂肪酸"]]],
+  e_but:["酪酸とTreg（マウス）","酪酸はヒストン脱アセチル化酵素（HDAC）を抑えてFOXP3の遺伝子を働かせ、大腸のTregを増やしました。マウスでは菌が作る酪酸がTregを増やして腸炎を抑えましたが、ヒトで同じことが起こるかは確かめられていません。",[[it("20-02"),"腸と粘膜の免疫"],[it("19-01"),"腸内細菌叢と短鎖脂肪酸"]]],
+  y_but:["酪酸を増やせばアレルギーが減るか","「酪酸がTregを増やすので、酪酸を増やせばアレルギーが減る」という説明の原著はマウスの実験です。ヒトで酪酸を増やすとアレルギーが減るかは確かめられておらず、経験的な仮説（検証されていない）として扱います。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  b_epi:["上皮細胞","腸の内側は一層の上皮細胞で外界と隔てられ、その上を粘液が覆っています。上皮細胞どうしのすき間はタイトジャンクションでふさがれています。大腸の上皮は短鎖脂肪酸、とくに酪酸を燃料にします。",[[it("19-02"),"粘液層とタイトジャンクション"],[it("10-11"),"大腸と食物繊維・短鎖脂肪酸"]]],
+  b_mucus:["粘液層","マウスの大腸では粘液が上皮から約150μmの厚さで二層に分かれ、内側の層は密で上皮に固く付き、菌がほとんどいませんでした。外側の層はゆるく菌がすみつきます。小腸の粘液は一層ではがれやすく、抗菌ペプチドとIgAが菌を上皮から遠ざけています。粘液層を「数ミリ」とする説明は実測と合いません。",[[it("19-02"),"粘液層とタイトジャンクション"]]],
+  b_goblet:["杯細胞（ムチンMUC2）","粘液の主成分は杯細胞が出すムチン（MUC2）です。MUC2を欠くマウスでは菌が上皮に直接触れ、腸炎やがんが起こりました。",[[it("19-02"),"粘液層とタイトジャンクション"]]],
+  b_akk:["アッカーマンシア","Verrucomicrobia門の菌です。粘液を作る菌ではなく、粘液を分解して栄養にする菌です。",[[it("19-02"),"粘液層とタイトジャンクション"],[it("19-01"),"腸内細菌叢と短鎖脂肪酸"]]],
+  b_tj:["タイトジャンクション（TJ）","上皮細胞どうしの継ぎ目で、オクルディン・クローディン・ZO-1などのたんぱく質でできています。小さなイオンや分子を選んで通すpore経路と、より大きな分子がゆっくり通るleak経路があり、炎症性サイトカインはleak経路を広げます。上皮が傷んで細胞が抜けると、大きさに関係なく通る道ができます。",[[it("19-02"),"粘液層とタイトジャンクション"],[ar("leaky-gut"),"記事：腸のバリアは本当に“漏れる”のか？"]]],
+  l_ag:["食べ物の抗原","食べ物のたんぱく質は体が最も多く出会う異物ですが、口から入った抗原には寛容が起こりやすいしくみが腸に備わっています。腸の中の菌や食べ物の抗原は、分泌型IgAによって粘膜の表面にとどめられます。",[[it("20-01"),"自然免疫と獲得免疫"],[it("20-02"),"腸と粘膜の免疫"]]],
+  l_acid:["胃酸と食物の抗原","胃でたんぱく質が分解されると、抗原としての力が落ちます。制酸薬で胃のpHが上がると未消化のまま腸に届き、動物実験とヒトの観察研究では食物への感作が増えると報告されています。制酸薬を長く使っている人で食物の症状が増えたら、薬の必要性を主治医と見直します。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  b_m:["M細胞（パイエル板）","腸は体の中で最も広く外の世界にふれる場所で、免疫細胞が多く集まります。小腸の粘膜に点在するパイエル板では、表面のM細胞が腸の中の抗原を取り込み、下で待つ樹状細胞に渡します。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  b_siga:["分泌型IgA（sIgA）","IgAは2つが結合した分泌型IgAとして粘膜の外に出され、菌や食べ物の抗原を粘膜の表面にとどめて体の中に入れません。1日に作られる抗体約8gのうち約5gをIgAが占めるとされます。",[[it("20-02"),"腸と粘膜の免疫"],[it("20-01"),"自然免疫と獲得免疫"]]],
+  i_dc:["樹状細胞","抗原を取り込んでT細胞に見せ、その抗原に合うT細胞とB細胞を数日かけて増やします。腸の樹状細胞はビタミンAからレチノイン酸を作ります。マウスでは腸の樹状細胞が食物の抗原をリンパ節に運んでTregを作り、そのTregが腸の粘膜に戻って増えることで寛容が成り立ちました。",[[it("20-01"),"自然免疫と獲得免疫"],[it("20-02"),"腸と粘膜の免疫"]]],
+  i_tb:["T細胞・B細胞","B細胞が作る抗体にはIgM、IgD、IgG、IgA、IgEの5種類があり、IgAは粘膜の表面に出て働きます。樹状細胞から抗原を見せられたB細胞は、IgAを作る細胞に変わります。",[[it("20-01"),"自然免疫と獲得免疫"],[it("20-02"),"腸と粘膜の免疫"]]],
+  i_iga:["IgAを作る細胞","B細胞から変わったIgAを作る細胞は、血流を回ってから腸の粘膜に戻ってきます。レチノイン酸はB細胞に腸へ戻るための受容体（α4β7インテグリン、CCR9）を持たせ、IgAを作る細胞への切り替えを助けます。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  i_vita:["ビタミンA（レチノイン酸）","腸の樹状細胞はビタミンAからレチノイン酸を作り、B細胞の腸へ戻る受容体とIgAへの切り替えを助け、TGF-βとともにTregも誘導します。分子栄養医学で「IgAにはビタミンAとグルタミンが必要」と説明される背景です。粘膜免疫の改善のために示される1日3万IU以上の量は、耐容上限量（約9,000IU）の3倍を超えます。使うときは耐容上限量と妊娠の可能性を必ず確かめます。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  i_treg:["Treg（制御性T細胞）","転写因子FOXP3を持ち、ほかのT細胞を抑えて、自分の体や無害な抗原への反応を止めます。寛容は免疫を止めることではなく、抗原に出会い続けるうちに抑える側の細胞が育つことで起こります。",[[it("20-01"),"自然免疫と獲得免疫"],[it("20-02"),"腸と粘膜の免疫"]]],
+  i_sup:["Tregがほかの型を抑える","TregはTh1・Th2・Th17などほかのT細胞を抑えます。患者には「免疫を上げる」「免疫を止める」という言い方をせず、反応の向きと強さを整えると説明します。",[[it("20-01"),"自然免疫と獲得免疫"]]],
+  i_th:["ヘルパーT細胞の型","出すサイトカインで型が分かれます。Th1はインターフェロンγで細胞の中にすむ病原体と、Th2はIL-4・IL-5・IL-13でIgEと好酸球を増やして寄生虫と、Th17はIL-17で好中球を集めて細菌や真菌と戦います。Th2が行き過ぎると花粉症・喘息・アトピー性皮膚炎の側に傾き、Th17は乾癬などの自己免疫にも関わります。",[[it("20-01"),"自然免疫と獲得免疫"]]],
+  i_tol:["免疫寛容","無害なものに反応しない状態を免疫寛容と呼びます。標準の診療では、乳児期の食物の早期摂取を食物アレルギーの発症予防として使います。すでにある食物アレルギーで食べ直すかどうかは、専門医と判断します。",[[it("20-01"),"自然免疫と獲得免疫"]]],
+  r_test:["腸管透過性の測り方","吸収されにくい大きいラクツロースと小さいマンニトールを一緒に飲み、尿中に出た量の比を出します。採尿の最初の0〜2時間はおもに小腸を、8〜24時間はほぼ大腸を映すとされます。糖の量や採尿の時間、基準値は施設ごとにそろっていません。透過性の値だけで食事制限やサプリの量を決めません。",[[it("19-02"),"粘液層とタイトジャンクション"]]],
+  r_up:["透過性が上がる場面","腸の通過の速さや腎臓の働きで値が動くほか、NSAIDs、持久的な激しい運動、妊娠でも透過性は上がります。健康な23人の試験では、人前でのスピーチの課題で小腸の透過性が上がりました。炎症性腸疾患・セリアック病・NSAIDsの使用・一部の過敏性腸症候群では透過性の上昇が測定上示されていますが、病気の原因か結果かはわかっていません。",[[it("19-02"),"粘液層とタイトジャンクション"],[it("19-03"),"リーキーガットという考え方"]]],
+  r_leaky:["リーキーガットという考え方","上皮のすき間がゆるんで食べ物の断片や菌の成分が体に入り、免疫と炎症を起こすという考え方です。多くの不調の本体とみる説明から、異化や慢性炎症の結果とみる説明まで、位置づけには幅があります。透過性の指標と症状がともに改善した試験は特定の患者群に限られます。「リーキーガット症候群」は確立した診断名ではないので、患者には腸の炎症や消化の不調として具体的な所見で説明します。",[[it("19-03"),"リーキーガットという考え方"],[ar("leaky-gut"),"記事：腸のバリアは本当に“漏れる”のか？"]]],
+  y_leaky:["グリアジン→ゾヌリン→TJの筋道","小麦のグリアジンがゾヌリンを出させてTJを開くという筋道は、セリアック病の研究から出た仮説で、細胞や組織の実験が中心です。広く使われた市販の測定法は、本来のゾヌリンを捉えていなかったとわかりました。リーキーガットを多くの不調の本体とみる説明は、経験的な仮説（検証されていない）です。",[[it("19-03"),"リーキーガットという考え方"],[ar("leaky-gut"),"記事：腸のバリアは本当に“漏れる”のか？"]]],
+  r_naso:["上咽頭・扁桃","上咽頭の咽頭扁桃と口蓋扁桃は、空気と食べ物から入る抗原に最初に出会うリンパ組織です。ある粘膜で抗原に出会ったリンパ球は血流に乗ってほかの粘膜にも戻り、IgAを出します。ただし戻り先には偏りがあり、鼻で誘導されたリンパ球は気道と生殖器に戻りやすいとされます。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  r_gut:["腸で誘導されたリンパ球","腸で抗原に出会ったリンパ球は、腸に戻りやすいとされます。粘膜どうしのつながりを共通粘膜免疫系（CMIS）と呼びます。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  y_cmis:["扁桃・上咽頭と腸はひと続きか","分子栄養医学の臨床では、扁桃・上咽頭と腸をひと続きの粘膜免疫とみて、両方の慢性炎症に手を打つ考え方があります。腸を整えて咽頭の炎症が治まるかを確かめた試験はなく、経験的な仮説（検証されていない）です。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  y_six:["免疫細胞の6〜7割が腸にある","広く使われる説明ですが、出典ははっきりしません。腸が体の中で最も広く外の世界にふれる場所で、免疫細胞が多く集まることは確かです。数字そのものは検証されていない説明として扱います。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  c_scfa:["食物繊維と短鎖脂肪酸","食物繊維を大腸の菌が発酵させて短鎖脂肪酸ができます。酪酸は大腸の上皮の燃料になり、マウスでは大腸のTregを増やしました。菌叢の組成は食事で数日のうちに動き、抗菌薬のあとは戻りきらないことがあります。",[[it("19-01"),"腸内細菌叢と短鎖脂肪酸"],[it("10-11"),"大腸と食物繊維・短鎖脂肪酸"],[ar("gut-microbiota"),"記事：腸内細菌は「100兆個・2kg」ではなかった？"]]],
+  c_barrier:["粘液とタイトジャンクション","腸のバリアは粘液、一層の上皮、その継ぎ目のタイトジャンクション、IgAなどの粘膜の免疫が合わさった働きです。透過性という測れる量と、腸のバリアという働きを分けて考えるべきだという整理もあります。透過性の検査を考えるときは、NSAIDsの使用、直前の激しい運動、妊娠、腎臓の働きを先に確かめます。",[[it("19-02"),"粘液層とタイトジャンクション"],[it("19-03"),"リーキーガットという考え方"],[ar("leaky-gut"),"記事：腸のバリアは本当に“漏れる”のか？"]]],
+  c_iga:["IgAと粘膜の免疫","パイエル板のM細胞が抗原を取り込み、樹状細胞がB細胞をIgAを作る細胞に変えます。この細胞は血流を回って腸の粘膜に戻り、sIgAが抗原を粘膜の表面にとどめます。ビタミンA由来のレチノイン酸が、腸へ戻る受容体とIgAへの切り替えを助けます。",[[it("20-02"),"腸と粘膜の免疫"]]],
+  c_tol:["Tregと寛容","口から入った食物の抗原では、腸の樹状細胞がTregを育てて寛容が成り立ちます（マウスの知見）。TregはほかのヘルパーT細胞を抑え、Th2の行き過ぎはアレルギーにつながります。胃でたんぱく質が分解されることも、抗原としての力を落とします。",[[it("20-01"),"自然免疫と獲得免疫"],[it("20-02"),"腸と粘膜の免疫"]]],
+  c_myth:["よく聞く説明（確かめられていない）","4つあります。①全身の免疫細胞の6〜7割が腸にある（出典がはっきりしない）。②リーキーガットが多くの不調の本体である。③酪酸を増やせばアレルギーが減る（原著はマウス）。④扁桃・上咽頭と腸を整えれば咽頭の炎症も治まる（確かめた試験はない）。いずれも経験的な仮説（検証されていない）として扱います。",[[it("19-03"),"リーキーガットという考え方"],[it("20-02"),"腸と粘膜の免疫"],[ar("leaky-gut"),"記事：腸のバリアは本当に“漏れる”のか？"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("gisvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="gia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="gii" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0L5,10" stroke="#C0392B" stroke-width="3"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, inh]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (inh ? " inhg" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: inh ? "inh" : "ed", "marker-end": inh ? "url(#gii)" : "url(#gia)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+const myth = (id, x, y) => { const g = el("g", {class: "my", "data-id": id, "data-ch": "myth"}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("y_six", 218, 434); myth("y_leaky", 1125, 290); myth("y_but", 562, 603); myth("y_cmis", 1005, 510);
+const notes = (xs, y0, lines) => lines.forEach((s, i) => { el("text", {x: xs, y: y0 + i * 18, class: "note"}).textContent = s; });
+notes(835, 132, ["大きいラクツロースと小さいマンニトール", "方法と基準値は施設ごとにそろわない"]);
+notes(835, 228, ["炎症性腸疾患・セリアック病・NSAIDs", "激しい運動・妊娠・ストレスでも上がる"]);
+notes(835, 328, ["原因か結果かは不明", "「リーキーガット症候群」は", "確立した診断名ではない"]);
+notes(835, 590, ["戻り先には偏りがある", "鼻で誘導 → 気道・生殖器", "腸で誘導 → 腸"]);
+notes(835, 652, ["腸を整えて咽頭の炎症が治まるかを", "確かめた試験はない"]);
+const panel = document.getElementById("gipanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>図の左側は、腸の中・粘液と上皮・粘膜の内側の免疫の3段に分けた断面です。右側には腸管透過性の測り方とリーキーガットの位置づけ、粘膜どうしのつながりをまとめました。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("gichips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/19-01.html">腸内細菌叢と短鎖脂肪酸</a></li><li><a href="../items/19-02.html">粘液層とタイトジャンクション</a></li><li><a href="../items/19-03.html">リーキーガットという考え方</a></li><li><a href="../items/20-01.html">自然免疫と獲得免疫</a></li><li><a href="../items/20-02.html">腸と粘膜の免疫</a></li><li><a href="../items/10-11.html">大腸と食物繊維・短鎖脂肪酸</a></li><li><a href="../articles/gut-microbiota.html">記事：腸内細菌は「100兆個・2kg」ではなかった？ 菌の数と短鎖脂肪酸</a></li><li><a href="../articles/leaky-gut.html">記事：腸のバリアは本当に“漏れる”のか？ 腸管透過性の研究でわかっている範囲</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第19章「腸内細菌叢と短鎖脂肪酸」「粘液層とタイトジャンクション」「リーキーガットという考え方」、第20章「自然免疫と獲得免疫」「腸と粘膜の免疫」、第10章「大腸と食物繊維・短鎖脂肪酸」と図「腸内細菌叢の数と働き」「腸のバリアの断面」「リーキーガットという考え方と標準医療の見方」「腸と粘膜の免疫」「ヘルパーT細胞の4つの型と寛容」「腸の免疫でよく使われる説明」「大腸で起こる発酵」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

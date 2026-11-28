@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NAD⁺の合成と消費のマップ｜栄養医学ペディア</title>
+<meta name="description" content="NAMを作り直すサルベージ経路（NAMPT・NMNAT）、ニコチン酸・トリプトファン・NR・NMNから作る道、サーチュイン・PARP・CD38・SARM1による消費、ミトコンドリアのSIRT3とSOD2、加齢で減ると考えられている理由と悪循環を1枚にした図。サルベージ経路・ナイアシン・4つの酵素・ミトコンドリア・加齢・前駆体を選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/nad.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="NAD⁺の合成と消費のマップ｜栄養医学ペディア">
+<meta property="og:description" content="NAMを作り直すサルベージ経路（NAMPT・NMNAT）、ニコチン酸・トリプトファン・NR・NMNから作る道、サーチュイン・PARP・CD38・SARM1による消費、ミトコンドリアのSIRT3とSOD2、加齢で減ると考えられている理由と悪循環を1枚にした図。サルベージ経路・ナイアシン・4つの酵素・ミトコンドリア・加齢・前駆体を選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/nad.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-cell">
+    <div class="tags g-cell"><span class="cat">回路マップ</span></div>
+    <h1>NAD⁺の合成と消費のマップ</h1>
+    <!-- SOURCES keys=04-18,08-07 figs=ミト_NADの合成と消費 -->
+<!-- NAD⁺の合成と消費のマップ（中身は教科書 4-6「NAD⁺ ― 作る道、使う酵素、加齢で減る理由」、8-2「ナイアシンとNAD」と図「NAD⁺の合成と消費」から） -->
+<style>
+.nadmap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.nadmap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.nadmap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.nadmap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.nadmap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.nadmap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.nadmap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.nadmap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.nadmap .zl{font-size:15px;font-weight:900}
+.nadmap .grp rect{fill:var(--c-neuro);fill-opacity:.06;stroke:var(--c-neuro);stroke-opacity:.5;stroke-width:1.5}
+.nadmap .nd rect{fill:var(--card);stroke-width:2}
+.nadmap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.nadmap [data-id]{cursor:pointer}
+.nadmap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.nadmap .dsh{fill:none;stroke:#8A93A3;stroke-width:2;stroke-dasharray:6 4}
+.nadmap .ez rect{fill:#fff;stroke:#C9CED8}
+.nadmap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.nadmap .my circle{fill:#E0A526}
+.nadmap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.nadmap .note{font-size:12.5px;fill:var(--sub)}
+.nadmap .cap{font-size:13px;font-weight:800;fill:var(--c-neuro-t);text-anchor:middle}
+.nadmap .big{font-size:16px;font-weight:900;fill:var(--c-endo-t);text-anchor:middle}
+.nadmap .dim{opacity:.15;transition:opacity .2s}
+.nadmap .hl rect,.nadmap .hl circle{stroke:#111;stroke-width:3}
+.nadmap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.nadmap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.nadmap .panel h3{margin:0 0 8px;font-size:17px}
+.nadmap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.nadmap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.nadmap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.nadmap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.nadmap .board{grid-template-columns:1fr}.nadmap .panel{position:static}.nadmap svg{min-width:920px}.nadmap .swipe{display:block}}
+</style>
+<div class="nadmap">
+  <p class="lead">体内のNAD⁺の大半は、使い終わったニコチンアミド（NAM）を作り直すサルベージ経路で補われます。NAD⁺は電子の運び役として使い回されるほか、サーチュイン・PARP・CD38・SARM1に分解されてNAMに戻ります。加齢で減ると考えられている理由と、前駆体（NMN・NR）で分かっていることを1枚にした図です。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="nadchips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="nadsvg" viewBox="0 0 1200 870" role="img" aria-label="NAD⁺の合成と消費の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="nadpanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第4章の図「NAD⁺の合成と消費」を簡略化し、第8章「ナイアシンとNAD」の内容を足したものです。破線はマウスで報告され議論が続いている経路です。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {salv:["サルベージ経路","cell"], nia:["ナイアシン（B3）","micro"], cons:["NAD⁺を使う4つの酵素","neuro"], mito:["ミトコンドリアとSIRT3","lab"], age:["加齢で減る理由","endo"], prec:["前駆体（NMN・NR）","warn"]};
+const ZONES = [
+  ["細胞の外",20,20,230,400,"micro"],["細胞の中",270,20,910,560,"cell"],["ミトコンドリア",900,400,265,165,"lab",1],
+  ["加齢で起こると考えられていること（主に動物・細胞のデータ）",20,600,1160,250,"endo"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  nmno:[135,100,"NMN（飲んだもの）","micro","prec"], nro:[135,230,"NR","micro","prec"], iv:[135,345,"NAD⁺点滴","micro","prec"],
+  nmn:[600,160,"NMN","cell","salv prec"], nam:[420,300,"NAM（ニコチンアミド）","cell","salv nia"], nad:[800,300,"NAD⁺","cell","salv cons mito nia"],
+  trp:[960,70,"トリプトファン","cell","nia"], na:[1080,160,"ニコチン酸","cell","nia"], nadh:[1080,300,"NADH","cell","nia"],
+  sirt:[380,440,"① サーチュイン","neuro","cons mito"], parp:[530,440,"② PARP","neuro","cons age"], cd38:[670,440,"③ CD38","neuro","cons age"], sarm:[810,440,"④ SARM1","neuro","cons"],
+  mnad:[960,455,"NAD⁺","lab","mito"], sirt3:[1090,455,"SIRT3","lab","mito cons"], sod2:[1030,530,"SOD2（マンガンSOD）","lab","mito"],
+  a1:[170,670,"NAMPTが落ちる（合成↓）","endo","age salv"], a2:[170,790,"PARP1・CD38が増える（消費↑）","endo","age cons"], a3:[450,730,"NAD⁺が減る","endo","age"],
+  a4:[660,660,"SIRT3が働かない","endo","age mito"], a5:[900,660,"SOD2が活性化されない","endo","age mito"], a6:[1070,730,"活性酸素が増える","endo","age"],
+  a7:[900,800,"DNA損傷","endo","age"], a8:[660,800,"PARPがNAD⁺を使う","endo","age cons"]
+};
+const BX = {grp:{x:585, y:480, w:590, h:160}};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 破線か]（from・toは [x, y] の点でもよい）
+  ["e_cd73","nmno","nro",135,165,135,165,"CD73","prec",0],
+  ["e_in","nro","nmn",370,205,360,200,"取り込まれる","prec salv",0],
+  ["e_slc","nmno","nmn",450,90,420,85,"Slc12a8？（マウスで報告・議論あり）","prec",1],
+  ["e_nampt","nam","nmn",470,215,505,235,"NAMPT（律速）","salv age",0],
+  ["e_nmnat","nmn","nad",760,170,745,200,"NMNAT","salv",0],
+  ["e_trp","trp","nad",880,150,0,0,"","nia",0],
+  ["e_pre","na","nad",925,222,930,240,"Preiss-Handler経路","nia",0],
+  ["e_h1","nad","nadh",940,265,0,0,"","nia",0],
+  ["e_h2","nadh","nad",940,330,0,0,"","nia",0],
+  ["e_use","nad",[800,400],800,350,800,352,"分解して使う","cons",0],
+  ["e_back",[420,400],"nam",420,360,420,360,"NAMに戻る","cons salv",0],
+  ["e_slc25","nad","mnad",880,360,880,372,"SLC25A51","mito",0],
+  ["e_m1","mnad","sirt3",1025,455,0,0,"","mito",0],
+  ["e_m2","sirt3","sod2",1075,500,1125,500,"活性化","mito",0],
+  ["e_a1","a1","a3",330,690,0,0,"","age salv",0],
+  ["e_a2","a2","a3",330,770,0,0,"","age cons",0],
+  ["e_l1","a3","a4",540,680,0,0,"","age mito",0],
+  ["e_l2","a4","a5",780,660,0,0,"","age mito",0],
+  ["e_l3","a5","a6",1030,670,0,0,"","age mito",0],
+  ["e_l4","a6","a7",1030,790,0,0,"","age",0],
+  ["e_l5","a7","a8",780,800,0,0,"","age cons",0],
+  ["e_l6","a8","a3",540,790,520,800,"さらに減る","age cons",0]
+];
+const AL = {e_cd73:"nmno", e_in:"nmno", e_use:"grp", e_back:"grp", e_slc25:"mnad", e_m1:"sirt3", e_m2:"sod2", e_trp:"trp", e_pre:"na", e_h1:"nadh", e_h2:"nadh",
+  a1:"agecause", a2:"agecause", e_a1:"agecause", e_a2:"agecause", a4:"loop", a5:"loop", a6:"loop", a7:"loop", a8:"loop", e_l1:"loop", e_l2:"loop", e_l3:"loop", e_l4:"loop", e_l5:"loop", e_l6:"loop", vc:"loop"};
+const INFO = {
+  nmno:["飲んだNMNの入り方","飲んだNMNは、細胞の外でCD73によりNR（ニコチンアミドリボシド）に変えられてから取り込まれるとする説が有力です。ただしマウスではNMNの輸送体（Slc12a8）も報告されており、議論が続いています。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  e_slc:["Slc12a8","マウスで報告されたNMNの輸送体です。飲んだNMNがそのまま細胞に入るのか、CD73でNRに変えられてから入るのかは、議論が続いています。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  nro:["NR（ニコチンアミドリボシド）","NAD⁺の前駆体の一つです。NR 1,000mg/日・6週間の交差試験（健康な中高年24人）では、血液の単核球のNAD⁺がプラセボより約60%高くなりました。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  iv:["NAD⁺点滴","NAD⁺を細胞に運ぶ主な輸送体はまだ特定されておらず、血中のNAD⁺の多くは細胞の外でCD38やCD73などの酵素に分解され、NAMやNRになってから取り込まれると考えられています。点滴で老化や病気を防げるという説明はヒトで確かめられておらず、経験的な仮説（検証されていない）です。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  precq:["前駆体で老化を防げるか","NMNやNRで血液のNAD⁺やその代謝物が上がることは確かめられており、12週間までの試験で目立った有害事象も出ていません。老化や病気を防ぐという説明はヒトではまだ確かめられておらず、経験的な仮説（検証されていない）です。前駆体で臓器の働きがよくなるという報告の多くは動物のものです。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[it("08-07"),"ナイアシンとNAD"]]],
+  nmn:["NMN（ニコチンアミドモノヌクレオチド）","サルベージ経路でNAMPTがNAMから作り、NMNATがNAD⁺にします。NMN 250mg/日・10週間（前糖尿病の閉経後女性25人のRCT）では筋肉のインスリン感受性が上がりましたが、体組成・血圧・脂質と筋肉のNAD⁺量は変わりませんでした。NMN 250mg/日・12週間（健康な中年36人のRCT）では有害事象はなく、脈波伝播速度に有意な群間差はありませんでした。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  nam:["NAM（ニコチンアミド）","NAD⁺を分解する酵素から出てきて、サルベージ経路で作り直されます。ナイアシンはニコチン酸とニコチンアミドの総称です。皮膚がん（基底細胞がんと有棘細胞がん）をくり返す人では、ニコチンアミド1日1gを1年飲むと新しい皮膚がんが23%減りましたが、やめると効果は消え、臓器移植後の人では減りませんでした。耐容上限量（2025年版）はニコチンアミドで男性300〜350mg/日・女性250mg/日です。",[[it("08-07"),"ナイアシンとNAD"],[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  e_nampt:["NAMPT（律速段階）","NAMをNMNに変える酵素で、サルベージ経路の律速段階です。加齢ではNAMPTの低下で合成が落ちると考えられています。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  e_nmnat:["NMNAT","NMNをNAD⁺にする酵素です。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  nad:["NAD⁺","ナイアシンは体内でNAD⁺とNADP⁺になります。NAD⁺は解糖系、TCA回路、β酸化、アルコールの分解で水素を受け取り、NADPHは脂肪酸の合成やグルタチオンの再生に使われます。NAD⁺とNADP⁺を使う酵素は500以上あるとされます。",[[it("08-07"),"ナイアシンとNAD"],[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  nadh:["NADH（電子の運び役）","NAD⁺は水素を受け取ってNADHになり、電子の運び役として使い回されます。この使われ方では分解されません。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[it("08-07"),"ナイアシンとNAD"]]],
+  trp:["トリプトファン","トリプトファンからもNAD⁺が作られます。トリプトファン60mgからナイアシン1mgが作られるため、食事摂取基準はナイアシン当量（NE）で数えます。カルチノイド症候群ではトリプトファンが腫瘍のセロトニン合成に回り、ハートナップ病ではトリプトファンの吸収が落ちるので、どちらもペラグラを起こしえます。",[[it("08-07"),"ナイアシンとNAD"]]],
+  na:["ニコチン酸（Preiss-Handler経路）","Preiss-Handler経路でNAD⁺になります。1日1.5〜2gでHDLが上がり中性脂肪とLDLが下がりますが（ニコチンアミドにこの作用はない）、スタチンに上乗せした大規模試験AIM-HIGHでは心血管イベントは減らず、HPS2-THRIVEでは糖尿病の悪化・感染・出血などの重い副作用が増えました。ニコチン酸は顔のほてり（フラッシング）、肝障害（特に徐放型）、血糖と尿酸の上昇を起こします。耐容上限量（2025年版）は男性80〜85mg/日・女性65mg/日です。",[[it("08-07"),"ナイアシンとNAD"]]],
+  grp:["NAD⁺を使う4つの酵素","NAD⁺は電子の運び役として使い回されるだけでなく、サーチュイン・PARP・CD38・SARM1に分解されてNAMに戻ります。分解で出たNAMはサルベージ経路で作り直されます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[it("08-07"),"ナイアシンとNAD"]]],
+  sirt:["サーチュイン","NAD⁺を分解して使い、修復や抗酸化の遺伝子を動かします。ミトコンドリアのSIRT3はマンガンSOD（SOD2）を活性化します。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  parp:["PARP","DNAの1本鎖切断を見つけて修復を始めます。傷ついたDNAをPARPが直すためにNAD⁺がさらに減り、悪循環になると考えられています。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  cd38:["CD38","免疫細胞に多い酵素で、抗原の刺激や炎症性サイトカイン、老化細胞が出す炎症物質（SASP）で増えます。加齢ではPARP1とCD38による消費が増えると考えられています。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  sarm:["SARM1","神経の軸索が傷つくと働き、NAD⁺を急速に分解して軸索の変性を進めます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  mnad:["ミトコンドリアのNAD⁺","細胞質のNAD⁺は、SLC25A51という輸送体でミトコンドリアに運ばれます。ミトコンドリアのNAD⁺が減るとSIRT3が働かず、SOD2が活性化されないので活性酸素が増えます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  sirt3:["SIRT3","ミトコンドリアのサーチュインで、マンガンSOD（SOD2）を活性化します。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  sod2:["SOD2（マンガンSOD）","ミトコンドリアの抗酸化酵素で、SIRT3が活性化します。NAD⁺が減ってSIRT3が働かないと、SOD2が活性化されず活性酸素が増えます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  agecause:["加齢で減る理由","加齢でNAD⁺が減るのは、NAMPTの低下で合成が落ちるうえに、PARP1とCD38による消費が増えるためと考えられています。こうした説明の根拠は主に動物と細胞の実験です。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  a3:["NAD⁺が減る","ヒトでも皮膚・脳・筋肉のNAD⁺が加齢で下がるという観察研究があります。NAD⁺を増やす方法として、カロリー制限と運動、前駆体（NMN・NR）、CD38やPARPの抑制（研究段階）、概日リズムの調整が挙げられます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  loop:["活性酸素とDNA損傷の悪循環","ミトコンドリアのNAD⁺が減るとSIRT3が働かず、SOD2が活性化されないので活性酸素が増えます。傷ついたDNAをPARPが直すためにNAD⁺がさらに減り、悪循環になります。こうした説明の根拠は主に動物と細胞の実験です。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]],
+  c_salv:["サルベージ経路","体内のNAD⁺の大半は、使い終わったNAMを作り直すサルベージ経路で補われます。NAMPTがNAMをNMNに変え、NMNATがNMNをNAD⁺にします。律速段階はNAMPTの反応です。ほかにニコチン酸（Preiss-Handler経路）、NR、トリプトファンから作る経路もあります。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  c_nia:["ナイアシン（ビタミンB3）","ナイアシンはニコチン酸とニコチンアミドの総称です。推奨量（2025年版、18〜64歳）は男性15〜16mgNE/日、女性11〜12mgNE/日で、魚や肉から十分に摂れている日本人が多いとされます。欠乏症のペラグラは日光の当たる部位の皮膚炎・下痢・認知症を起こし、今はアルコール多飲や吸収不良の人、イソニアジドなど一部の薬を使う人で見られます。ニコチン酸とニコチンアミドは作用も上限も別に扱い、上限を超える量は適応が示された場合に限って医師の管理のもとで使い、その間は数か月ごとに肝機能（AST・ALT）・血糖（HbA1c）・尿酸を測ります。",[[it("08-07"),"ナイアシンとNAD"]]],
+  c_cons:["NAD⁺を使う4つの酵素","サーチュイン（修復・抗酸化の遺伝子）、PARP（DNAの修復）、CD38（免疫細胞・炎症で増える）、SARM1（軸索の変性）が、NAD⁺を分解して使います。分解で出たNAMはサルベージ経路で作り直されます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[it("08-07"),"ナイアシンとNAD"]]],
+  c_mito:["ミトコンドリアとSIRT3","細胞質のNAD⁺はSLC25A51でミトコンドリアに運ばれます。ミトコンドリアのSIRT3はマンガンSOD（SOD2）を活性化し、NAD⁺が減るとこの働きが落ちて活性酸素が増えます。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]],
+  c_age:["加齢で減る理由","合成（NAMPT）が落ち、PARP1とCD38による消費が増えると考えられています。ミトコンドリアのNAD⁺が減るとSIRT3とSOD2が働かず、増えた活性酸素がDNAを傷つけ、PARPがその修復にNAD⁺を使うので、さらに減る悪循環になります。根拠は主に動物と細胞の実験です。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"]]],
+  c_prec:["前駆体（NMN・NR）","短期の試験ではNMNやNRで安全にNAD⁺の代謝を動かせますが、老化や病気への効果はヒトでまだ確かめられていません。NAD⁺検査で分かるのは血液（血漿や赤血球の中）のNAD⁺で、組織やミトコンドリアの量は分かりません。前糖尿病女性の試験でも、血液の単核球のNAD⁺は上がりましたが筋肉のNAD⁺は増えませんでした。耐容上限量はNRとNMNには定められていません。",[[it("04-18"),"NAD⁺ ― 作る道、使う酵素、加齢で減る理由"],[it("08-07"),"ナイアシンとNAD"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("nadsvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g, r]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: r ? x + w - 14 : x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`, "text-anchor": r ? "end" : "start"}).textContent = l; });
+// NAD⁺を使う4つの酵素の枠
+const gb = BX.grp, gg = el("g", {class: "grp", "data-id": "grp", "data-ch": "cons"});
+el("rect", {x: gb.x - gb.w / 2, y: gb.y - gb.h / 2, width: gb.w, height: gb.h, rx: 14}, gg);
+el("text", {x: gb.x, y: gb.y + gb.h / 2 - 14, class: "cap"}, gg).textContent = "4つともNAD⁺を分解して使い、NAMに戻す";
+el("defs", {}).innerHTML = '<marker id="nada" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker>';
+const box = id => { if (BX[id]) return BX[id]; const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+const end = (a, cx, cy) => Array.isArray(a) ? a : port(box(a), cx, cy);
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, d]) => {
+  const [x1, y1] = end(a, cx, cy), [x2, y2] = end(b, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: d ? "dsh" : "ed", "marker-end": "url(#nada)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+// 4つの酵素の働き
+[[380, ["修復・抗酸化の遺伝子"]], [530, ["DNAの1本鎖切断を", "見つけて修復を始める"]], [670, ["免疫細胞に多い。", "炎症・SASPで増える"]], [810, ["傷ついた神経軸索の", "変性を進める"]]].forEach(([x, ls]) => ls.forEach((s, i) => { el("text", {x, y: 480 + i * 18, class: "note", "text-anchor": "middle"}).textContent = s; }));
+el("text", {x: 1080, y: 340, class: "note", "text-anchor": "middle"}).textContent = "電子の運び役。分解されない";
+const vg = el("g", {"data-id": "vc", "data-ch": "age"}); el("text", {x: 780, y: 736, class: "big"}, vg).textContent = "悪循環";
+const myth = (id, x, y, ch) => { const g = el("g", {class: "my", "data-id": id, "data-ch": ch}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("precq", 230, 132, "prec"); myth("iv", 200, 345, "prec");
+const panel = document.getElementById("nadpanel");
+const show = id => { const [t, p, links] = INFO[AL[id] || id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>上の段は、NAD⁺がNAMから作り直され（サルベージ経路）、4つの酵素に分解されてNAMに戻る流れです。下の段は、加齢で減ると考えられている理由と悪循環で、根拠は主に動物と細胞の実験です。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[AL[g.dataset.id] || g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("nadchips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/04-07.html">活性酸素 ― できる流れと、消すしくみ</a></li><li><a href="../items/04-18.html">NAD⁺ ― 作る道、使う酵素、加齢で減る理由</a></li><li><a href="../items/08-07.html">ナイアシンとNAD</a></li><li><a href="../articles/mitochondria.html">記事：ミトコンドリアの働きはなぜ落ちる？ 6つの要因と栄養素・抗酸化サプリ</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第4章「NAD⁺ ― 作る道、使う酵素、加齢で減る理由」、第8章「ナイアシンとNAD」と図「NAD⁺の合成と消費」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

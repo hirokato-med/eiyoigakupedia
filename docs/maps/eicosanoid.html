@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>脂肪酸と炎症の物質のマップ｜栄養医学ペディア</title>
+<meta name="description" content="ω6（リノール酸→アラキドン酸）とω3（αリノレン酸→EPA→DHA）が膜から切り出され、COX・LOX・CYPの3系統で炎症を始める物質と終わらせる物質（SPM・リポキシン）になる流れ、クラススイッチ、ω3を補うときの注意（心房細動・抗凝固薬・酸化）を1枚にした図。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/eicosanoid.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="脂肪酸と炎症の物質のマップ｜栄養医学ペディア">
+<meta property="og:description" content="ω6（リノール酸→アラキドン酸）とω3（αリノレン酸→EPA→DHA）が膜から切り出され、COX・LOX・CYPの3系統で炎症を始める物質と終わらせる物質（SPM・リポキシン）になる流れ、クラススイッチ、ω3を補うときの注意（心房細動・抗凝固薬・酸化）を1枚にした図。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/eicosanoid.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-macro">
+    <div class="tags g-macro"><span class="cat">回路マップ</span></div>
+    <h1>脂肪酸と炎症の物質のマップ</h1>
+    <!-- SOURCES keys=03-05,06-01,06-02,06-03,06-12,06-13,06-14,06-16 figs=脂_脂肪酸の分類,脂_脂質メディエーターの3系統,脂_炎症の始まりと収束,脂_ω3と心臓 -->
+<!-- 脂肪酸と炎症の物質のマップ（中身は教科書 3-2「エイコサノイド ― 膜の脂肪酸が炎症体質を決める」、6-1「体の脂質は3種類」「脂肪酸の見分け方」「二重結合は柔らかく、酸化しやすい」、6-5「ω3とω6」「ω3と心臓・血管」「ω3と脳・こころ」「油の使い分け」と図「脂肪酸の分類」「脂質メディエーターの3系統」「炎症の始まりと収束」「ω3と心臓」から） -->
+<style>
+.eimap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.eimap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.eimap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.eimap .chips .warn{--g:#B7791F;--gs:#FFF4D2;--gt:#8A5A00}
+.eimap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.eimap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.eimap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.eimap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.eimap .zl{font-size:15px;font-weight:900}
+.eimap .sub{font-size:12px;font-weight:800;fill:var(--sub)}
+.eimap .nd rect{fill:var(--card);stroke-width:2}
+.eimap .nd.mo rect{stroke-dasharray:5 4}
+.eimap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.eimap .nd text.vt{font-size:12.5px;font-weight:800;fill:#B03A2E;writing-mode:vertical-rl;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.eimap [data-id]{cursor:pointer}
+.eimap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.eimap .fb{fill:none;stroke:#7C69B5;stroke-width:1.8;stroke-dasharray:5 4}
+.eimap .bar{stroke:#C0392B;stroke-width:1.8;stroke-dasharray:6 4}
+.eimap .ez rect{fill:#fff;stroke:#C9CED8}
+.eimap .ez text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.eimap .ch text.t{font-size:13.5px}
+.eimap .note{font-size:12.5px;fill:var(--sub)}
+.eimap .nc{font-size:12.5px;fill:var(--sub);text-anchor:middle}
+.eimap .dim{opacity:.15;transition:opacity .2s}
+.eimap .hl rect{stroke:#111;stroke-width:3}
+.eimap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.eimap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.eimap .panel h3{margin:0 0 8px;font-size:17px}
+.eimap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.eimap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.eimap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.eimap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.eimap .board{grid-template-columns:1fr}.eimap .panel{position:static}.eimap svg{min-width:920px}.eimap .swipe{display:block}}
+</style>
+<div class="eimap">
+  <p class="lead">ω6のアラキドン酸と、ω3のEPA・DHAは、細胞膜のリン脂質に入っています。刺激を受けると膜から切り出され、COX・LOX・CYPの3系統の酵素で、炎症を始める物質と終わらせる物質になります。膜にどちらが多いかで、作られる物質が決まります。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="eichips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="eisvg" viewBox="0 0 1200 900" role="img" aria-label="脂肪酸と炎症の物質の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="eipanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』の図「脂肪酸の分類」「脂質メディエーターの3系統」「炎症の始まりと収束」「ω3と心臓」を簡略化したものです。破線の枠はマウス（一部カニクイザル）で見られた結果で、ヒトでアレルギーが改善したというデータはまだありません。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {cox:["COX","endo"], lox:["LOX","cell"], cyp:["CYP","lab"], spm:["炎症を終わらせる物質","cell"], ratio:["膜の脂肪酸を測る","neuro"], warn:["ω3を補うときの注意","warn"]};
+const ZONES = [
+  ["必須脂肪酸（食事から）",20,20,330,720,"macro"],["炎症の経過 ― 途中で主役が入れ替わる",370,20,810,190,"endo"],
+  ["脂質メディエーター（刺激でホスホリパーゼA2が膜から切り出して作る）",370,230,810,510,"cell"],["ω3を補うときの注意",20,760,1160,120,"micro"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン, 1ならマウスの結果]
+  la:[265,90,"リノール酸","macro",""], gla:[265,170,"γリノレン酸","macro",""], dgla:[265,250,"DGLA","macro",""], aa:[265,382,"アラキドン酸","macro","ratio"],
+  ala:[105,90,"αリノレン酸","gut",""], epa:[105,537,"EPA","gut","ratio"], dha:[105,672,"DHA","gut","ratio"], ratio:[200,460,"EPA/AA比","neuro","ratio"],
+  start:[520,110,"始まり（好中球が集まる）","endo",""], res:[900,75,"収束（マクロファージが片付ける）","cell","spm"], chron:[900,165,"慢性炎症","endo",""],
+  coxh:[520,292,"COX（シクロオキシゲナーゼ）","endo","cox"], loxh:[790,292,"LOX（リポキシゲナーゼ）","cell","lox"], cyph:[1055,292,"CYP（シトクロムP450）","lab","cyp"],
+  pge2:[520,382,"PGE2・TXA2","endo","cox"], ltb4:[790,345,"LTB4","endo","lox"], lxa4:[790,415,"リポキシンA4","cell","lox spm"],
+  pg3:[520,537,"3系のPG・TX","cell","cox"], lt5:[790,480,"5系のLT","cell","lox"], rv:[790,537,"レゾルビンE1〜E3","cell","lox spm"], hepe:[790,594,"15-HEPE","cell","lox",1], epete:[1055,537,"17,18-EpETE","cell","cyp",1],
+  pd1:[790,672,"プロテクチンD1など","cell","lox spm"],
+  af:[170,815,"心房細動が増える","micro","warn"], bleed:[440,815,"抗凝固薬・抗血小板薬","micro","warn"], oxid:[720,815,"酸化した油は逆効果","micro","warn"], trial:[1000,815,"介入試験は結果が割れる","micro","warn"]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 破線か]
+  ["e_la","la","gla",265,130,0,0,"",""], ["e_gla","gla","dgla",265,210,0,0,"",""], ["e_dgla","dgla","aa",265,316,0,0,"",""],
+  ["e_conv","ala","epa",105,300,105,300,"変換はわずか",""], ["e_epa","epa","dha",105,604,0,0,"",""],
+  ["e_aa","aa","pge2",394,382,394,382,"切り出す","cox ratio"], ["e_epa2","epa","pg3",300,537,300,537,"切り出す","cox ratio"], ["e_dha2","dha","pd1",300,672,300,672,"切り出す","lox ratio"],
+  ["e_res","start","res",690,88,690,88,"SPMが出る","spm"], ["e_chron","start","chron",690,192,690,175,"ω3が足りない・刺激が続く",""],
+  ["e_cs","ltb4","lxa4",790,380,790,380,"クラススイッチ","lox spm",1], ["e_cs2","pge2","lxa4",650,410,0,0,"","lox spm",1]
+];
+const INFO = {
+  la:["リノール酸（ω6）","ω6系の必須脂肪酸で、体内で作れないため食事から摂ります。「C18:2 n-6」と書き、炭素18個・二重結合2つ・ω6系という意味です。体内でγリノレン酸、ジホモγリノレン酸（DGLA）を経てアラキドン酸に変わります。大豆油・コーン油・紅花油などリノール酸の多い油や揚げ物・加工食品からの摂りすぎを減らしますが、その分を飽和脂肪酸で埋めることではありません。",[[it("06-02"),"脂肪酸の見分け方"],[it("06-16"),"油の使い分け"]]],
+  gla:["γリノレン酸","リノール酸から作られ、ジホモγリノレン酸（DGLA）を経てアラキドン酸になります。ヒトでは炭素鎖を延ばす酵素に比べて、二重結合を増やす不飽和化酵素の働きが弱いとされます。アトピー性皮膚炎ではこの酵素が弱いという仮説からγリノレン酸が試されましたが、月見草油とボラージ油の試験をまとめた解析では、効果はプラセボと変わりませんでした。",[[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  dgla:["DGLA（ジホモγリノレン酸）","γリノレン酸から作られます。DGLAからは1系のエイコサノイドが作られ、DGLAからアラキドン酸に進むと2系のエイコサノイドの材料になります。",[[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  aa:["アラキドン酸（ω6）","膜のリン脂質に入っているω6系の脂肪酸です。刺激を受けるとホスホリパーゼA2が膜から切り出し、PGE2・TXA2・LTB4など炎症を始める物質の材料になります。膜のリン脂質にどの脂肪酸がついているかで、膜の柔らかさや作られるエイコサノイドの種類が決まります。アラキドン酸由来のLTB4が腸のIgA抗体を増やすなど、ω6にも欠かせない役割があります。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"],[it("06-01"),"体の脂質は3種類"]]],
+  ala:["αリノレン酸（ω3）","ω3系の必須脂肪酸で、えごま油・亜麻仁油に多く含まれます。体内でEPA、DHAに変わりますが、その量はわずかです。えごま油・亜麻仁油は加熱せずに小さじ1〜2杯で、予防の食事としては使いやすい油です。",[[it("06-02"),"脂肪酸の見分け方"],[it("06-16"),"油の使い分け"]]],
+  epa:["EPA（ω3）","膜のEPAからは、作用の穏やかな3系・5系のエイコサノイドと、炎症を終わらせるレゾルビンが作られます。EPA由来のPGI3は血小板凝集を抑え、TXA3は凝集作用が弱いので、膜の脂肪酸をEPA寄りに変えると凝固しにくくなります。運動習慣のない過体重の中高年138人に魚油を4か月飲んでもらった試験では、高用量群でIL-6が12%下がり、プラセボ群では36%上がりました。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  dha:["DHA（ω3）","EPAからさらに作られますが、αリノレン酸からの変換はEPAより少なくなります。膜のDHAからはプロテクチンD1などのSPMが作られます。神経の膜にはDHAが多く、DHAが神経の膜を柔らかくしてセロトニン受容体の働きを助けることなどが考えられています。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("06-14"),"ω3と脳・こころ"]]],
+  e_conv:["αリノレン酸からEPAへ","変換率は男性で約8%、女性で最大約21%で、DHAへはさらに少なくなります。そのため、治療としてEPA・DHAを増やしたいときは、魚かサプリメント・製剤で直接摂ります。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  barrier:["ω6とω3は行き来できない","ヒトはリノール酸（ω6）をαリノレン酸（ω3）に変える酵素を持ちません。ω6系とω3系は体内で互いに変換できないので、両方を食事から摂る必要があります。ω9系のオレイン酸は体内で作れます。",[[it("06-02"),"脂肪酸の見分け方"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  ratio:["EPA/AA比","膜にどちらの脂肪酸が多いかで作られる物質が決まり、その状態は血液の脂肪酸分画（EPA/AA比、オメガ3/6比など）で確かめられます。EPA/AA比は高いほど炎症が収まりやすく、若い世代ほど低い値です。久山町研究では、hs-CRPが1.0mg/L以上の人で、血清EPA/AA比が0.20下がるごとに心血管病が1.52倍になり、hs-CRPの低い人でははっきりした関連がありませんでした。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("06-13"),"ω3と心臓・血管"]]],
+  start:["炎症の始まり","炎症は、傷を治すために短期間なら必要です。始まりの主役はアラキドン酸由来のプロスタグランジンとロイコトリエンで、好中球が集まります。解熱鎮痛薬（NSAIDs）やステロイドは、この流れを止める薬です。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  res:["炎症の収束","途中で主役が入れ替わり、EPA・DHA由来のSPMが出て、マクロファージが死んだ細胞を片付けます。SPMは炎症を止めるのではなく、後始末をして治します。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[ar("chronic-inflammation"),"記事：炎症はなぜ続く？"]]],
+  chron:["慢性炎症","膜にEPAが少なく、始まった炎症を収束させられないと、慢性炎症として続きます。ω3が足りないことと、刺激が続くことが原因になります。例として、動脈硬化・糖尿病、アトピー・花粉症・喘息、歯周病・脂肪肝、うつ・認知症、関節リウマチがあります。炎症が長引く人ではω3の不足を考え、可能なら脂肪酸分画を測ります。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"],[ar("chronic-inflammation"),"記事：炎症はなぜ続く？"]]],
+  coxh:["COX（シクロオキシゲナーゼ）","プロスタグランジンとトロンボキサンを作る酵素です。アラキドン酸からはPGE2・TXA2が、EPAからは作用の穏やかな3系のPG・TXが作られます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  loxh:["LOX（リポキシゲナーゼ）","ロイコトリエン・リポキシン・レゾルビンなどを作る酵素です。アラキドン酸からは5-LOXでLTB4が作られます。EPAからは5系のLTと、18-HEPEを経てレゾルビンE1〜E3が作られます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  cyph:["CYP（シトクロムP450）","エポキシ体などを作る酵素です。亜麻仁油を与えたマウスでは腸でEPAが増え、EPAからCYPによって17,18-EpETEが作られていました。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  pge2:["PGE2・TXA2","アラキドン酸からCOXで作られます。PGE2は発熱・腫れ・痛みを起こし、TXA2は血小板を固め、血管を締めます。アラキドン酸由来のPGI2は血小板凝集を抑え、TXA2は促すので、この2つの釣り合いで血液は固まらずに流れ、出血すれば止まります。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  ltb4:["LTB4（ロイコトリエンB4）","アラキドン酸から5-LOXで作られ、白血球（好中球）を呼んで炎症を始めます。腸のIgA抗体を増やすなど、欠かせない役割もあります。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  lxa4:["リポキシンA4","アラキドン酸から作られる、炎症を収める物質です。15-LOXと5-LOX（または5-LOXと血小板の12-LOX）が細胞をまたいで順に働いて作られます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  e_cs:["クラススイッチ","炎症の途中でPGE2・PGD2が好中球の15-LOXを増やすと、同じアラキドン酸からLTB4ではなくリポキシンが作られるようになります。これを脂質メディエーターのクラススイッチといい、そこにω3由来のレゾルビンなどが加わって炎症が収まっていきます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[ar("chronic-inflammation"),"記事：炎症はなぜ続く？"]]],
+  pg3:["3系のPG・TX","EPAからCOXで作られる3系のエイコサノイドです。作用が穏やかで、炎症と血小板凝集を起こしにくく、アラキドン酸と材料を奪い合います。",[[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"],[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  lt5:["5系のLT","EPAからLOXで作られる5系のロイコトリエンで、作用は穏やかです。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  rv:["レゾルビンE1〜E3","EPAから18-HEPEを経て作られるSPM（炎症収束性脂質メディエーター）です。炎症を止めるのではなく、好中球が集まるのを止め、マクロファージに死んだ細胞を片付けさせて、炎症を終わらせます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  hepe:["15-HEPE（マウスの結果）","亜麻仁油を与えたマウスにアレルギー性鼻炎を起こすと、鼻に集まった好酸球が15-LOXでEPAから15-HEPEを作っていました。15-HEPEを鼻に投与すると、マスト細胞のPPARγを介して脱顆粒が妨げられ、くしゃみなどの症状が減りました。ヒトのアレルギーが改善したというデータはまだありません。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  epete:["17,18-EpETE（マウスの結果）","EPAからCYPで作られます。亜麻仁油を与えたマウスでは腸で作られ、マスト細胞の脱顆粒が抑えられて、食物アレルギーによる下痢が起こりにくくなりました。好中球の受容体GPR40に働いて好中球の動きを鈍らせ、マウスとカニクイザルの接触皮膚炎を軽くしました。ヒトのアレルギーが改善したというデータはまだありません。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  pd1:["プロテクチンD1など","DHAから作られるSPMです。レゾルビン・マレシンとともに、炎症を片付けて終わらせる側に働きます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  af:["心房細動が増える","ω3の補充では心房細動が増えます。心血管アウトカムを見たRCT 7件（81,210人）のメタ解析では、補充した群の心房細動は1.25倍でした。1日1gを超える試験では1.49倍、1g以下の試験でも1.12倍で、量が多いほど増え方が大きくなりました。ω3をサプリメントや製剤で続ける人、とくに1日1gを超える人では、動悸・脈の乱れに注意します。",[[it("06-13"),"ω3と心臓・血管"],[ar("omega-3"),"記事：ω3で心血管病は減るのか？"]]],
+  bleed:["抗凝固薬・抗血小板薬","EPAは血小板凝集を抑えるので、抗凝固薬・抗血小板薬を飲んでいる人では注意します。",[[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  oxid:["酸化した油は逆効果","多価不飽和脂肪酸は二重結合が多く、酸化しやすい脂肪酸です。魚油・亜麻仁油は酸化していないものを選び、冷蔵保管し、抗酸化ビタミンと一緒に摂ります。ω3を増やすときは、ビタミンEなどの抗酸化も一緒にします。",[[it("06-03"),"二重結合は柔らかく、酸化しやすい"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  trial:["介入試験は結果が割れる","魚をよく食べる日本人では冠動脈疾患が少ないことが観察研究で示されていますが、サプリメント・製剤の介入試験は結果が割れています。REDUCE-ITでは主要複合エンドポイントが17.2%対22.0%（絶対差4.8ポイント）と減りましたが、心房細動・粗動による入院は3.1%対2.1%と増えました。RCT 15件のメタ解析では主要心血管イベントが0.95倍で、減るとしてもわずかです。魚を食べることを基本にします。",[[it("06-13"),"ω3と心臓・血管"],[ar("omega-3"),"記事：ω3で心血管病は減るのか？"]]],
+  c_cox:["COX","プロスタグランジンとトロンボキサンを作る系統です。アラキドン酸からは炎症を始めるPGE2と血小板を固めるTXA2が、EPAからは作用の穏やかな3系のPG・TXが作られます。解熱鎮痛薬（NSAIDs）やステロイドは、炎症を始める流れを止める薬です。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  c_lox:["LOX","ロイコトリエン・リポキシン・レゾルビンなどを作る系統です。アラキドン酸からは好中球を呼ぶLTB4と、炎症を収めるリポキシンA4の両方ができます。炎症の途中でどちらが作られるかが入れ替わることを、クラススイッチといいます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  c_cyp:["CYP","エポキシ体などを作る系統です。EPAからは17,18-EpETEが作られ、マウスでは食物アレルギーや接触皮膚炎を抑えましたが、ヒトのデータはまだありません。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"]]],
+  c_spm:["炎症を終わらせる物質","EPA・DHAから作られるレゾルビン・プロテクチン・マレシンをSPM（炎症収束性脂質メディエーター）と呼びます。アラキドン酸からもリポキシンA4ができます。好中球が集まるのを止め、マクロファージに片付けさせて炎症を終わらせます。ω3が足りないと、始まった炎症がうまく収まらず、慢性炎症として続きます。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[ar("chronic-inflammation"),"記事：炎症はなぜ続く？"]]],
+  c_ratio:["膜の脂肪酸を測る","膜のリン脂質にどの脂肪酸が多いかで、作られる物質が決まります。膜の脂肪酸の状態は、血液の脂肪酸分画（EPA/AA比、オメガ3/6比など）で確かめられます。現代の食事ではω6とω3の比が、望ましいとされる数対1から20対1前後まで偏っています。",[[it("06-12"),"ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"]]],
+  c_warn:["ω3を補うときの注意","ω3の補充では心房細動が増え、1日1gを超えると増え方が大きくなります。EPAは血小板凝集を抑えるので、抗凝固薬・抗血小板薬を飲んでいる人では注意します。酸化した油は逆効果なので、冷蔵保管し、抗酸化ビタミンと一緒に摂ります。心血管病を減らす効果は試験で割れているので、魚を食べることを基本にします。",[[it("06-13"),"ω3と心臓・血管"],[it("03-05"),"エイコサノイド ― 膜の脂肪酸が炎症体質を決める"],[ar("omega-3"),"記事：ω3で心血管病は減るのか？"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("eisvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+el("defs", {}).innerHTML = '<marker id="eia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="eib" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#7C69B5"/></marker>';
+// メディエーターの行（アラキドン酸・EPA・DHA）と列の区切り
+[[322,120],[452,170],[632,80]].forEach(([y, h]) => el("rect", {x: 382, y, width: 786, height: h, rx: 10, fill: "var(--c-cell)", "fill-opacity": .06, stroke: "none"}));
+[655, 922].forEach(x => el("line", {x1: x, y1: 318, x2: x, y2: 716, stroke: "#C9CED8", "stroke-dasharray": "4 4"}));
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+E.forEach(([id, a, b, cx, cy, lx, ly, lab, ch, fb]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez", "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: fb ? "fb" : "ed", "marker-end": fb ? "url(#eib)" : "url(#eia)"}, g);
+  if (lab) { const w = WS(lab); el("rect", {x: lx - w / 2, y: ly - 13, width: w, height: 26, rx: 8}, g); el("text", {x: lx - w / 2 + 9, y: ly}, g).textContent = lab; }
+});
+Object.entries(N).forEach(([id, [x, y, l, c, ch, mo]]) => {
+  const w = W(l), g = el("g", {class: "nd" + (mo ? " mo" : "") + (/h$/.test(id) && id !== "dha" ? " ch" : ""), "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+// ω6とω3の仕切り
+el("line", {x1: 185, y1: 66, x2: 185, y2: 410, class: "bar"});
+const bg = el("g", {class: "nd", "data-id": "barrier", "data-ch": ""});
+el("rect", {x: 173, y: 150, width: 24, height: 106, rx: 8, stroke: "#C0392B"}, bg);
+el("text", {x: 185, y: 203, class: "vt"}, bg).textContent = "行き来できない";
+el("text", {x: 72, y: 62, class: "sub"}).textContent = "ω3系";
+el("text", {x: 245, y: 62, class: "sub"}).textContent = "ω6系";
+el("text", {x: 34, y: 712, class: "note"}).textContent = "ω6：植物油・肉・卵";
+el("text", {x: 34, y: 730, class: "note"}).textContent = "ω3：えごま・亜麻仁・魚";
+el("text", {x: 520, y: 420, class: "nc"}).textContent = "炎症を始める";
+el("text", {x: 520, y: 575, class: "nc"}).textContent = "作用が穏やか";
+el("text", {x: 388, y: 160, class: "note"}).textContent = "NSAIDs・ステロイドが止める";
+["動脈硬化・糖尿病・脂肪肝", "アトピー・花粉症・喘息", "歯周病・うつ・認知症など"].forEach((s, i) => { el("text", {x: 962, y: 152 + i * 17, class: "note"}).textContent = s; });
+el("text", {x: 1055, y: 575, class: "nc"}).textContent = "マウスの結果";
+el("text", {x: 170, y: 856, class: "nc"}).textContent = "1日1gを超えると増え方が大きい";
+el("text", {x: 440, y: 856, class: "nc"}).textContent = "EPAは血小板凝集を抑える";
+el("text", {x: 720, y: 856, class: "nc"}).textContent = "冷蔵保管し、抗酸化ビタミンと一緒に";
+el("text", {x: 1000, y: 856, class: "nc"}).textContent = "減るとしてもわずか。魚を基本に";
+const panel = document.getElementById("eipanel");
+const show = id => { const [t, p, links] = INFO[id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>左は食事から摂る必須脂肪酸、右下は膜から切り出された脂肪酸が3系統の酵素で何になるかを、行（アラキドン酸・EPA・DHA）と列（COX・LOX・CYP）で並べたものです。右上は炎症の始まりから収束までの流れです。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("eichips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "warn" ? "warn" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/03-05.html">エイコサノイド ― 膜の脂肪酸が炎症体質を決める</a></li><li><a href="../items/06-01.html">体の脂質は3種類</a></li><li><a href="../items/06-02.html">脂肪酸の見分け方</a></li><li><a href="../items/06-03.html">二重結合は柔らかく、酸化しやすい</a></li><li><a href="../items/06-12.html">ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸</a></li><li><a href="../items/06-13.html">ω3と心臓・血管</a></li><li><a href="../items/06-14.html">ω3と脳・こころ</a></li><li><a href="../items/06-16.html">油の使い分け</a></li><li><a href="../articles/omega-3.html">記事：ω3で心血管病は減る？ 大規模試験の結果と補充で増える心房細動</a></li><li><a href="../articles/chronic-inflammation.html">記事：慢性炎症はなぜ続く？ 3つの理由と、生活からサプリまでの手当ての順番</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第3章「エイコサノイド ― 膜の脂肪酸が炎症体質を決める」、第6章「体の脂質は3種類」「脂肪酸の見分け方」「二重結合は柔らかく、酸化しやすい」「ω3とω6 ― 炎症を始める脂肪酸と終わらせる脂肪酸」「ω3と心臓・血管」「ω3と脳・こころ」「油の使い分け」と図「脂肪酸の分類」「脂質メディエーターの3系統」「炎症の始まりと収束」「ω3と心臓」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>

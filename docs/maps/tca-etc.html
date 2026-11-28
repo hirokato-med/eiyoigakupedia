@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TCA回路と電子伝達系のマップ｜栄養医学ペディア</title>
+<meta name="description" content="ブドウ糖（解糖系・PDH）と脂肪酸（カルニチンとβ酸化）がアセチルCoAになってTCA回路に入り、NADH・FADH₂が電子伝達系に電子を運んでATPができるまでを、各段階で使う栄養素と回路を止める重金属・活性酸素・飲酒とあわせて1枚にした図。ビタミンB群・鉄・マグネシウム・CoQ10・カルニチン・回路を止めるものを選ぶと関わる場所が光ります。">
+<link rel="canonical" href="https://hirokato-med.github.io/eiyoigakupedia/maps/tca-etc.html">
+<meta property="og:site_name" content="栄養医学ペディア"><meta property="og:type" content="website"><meta property="og:title" content="TCA回路と電子伝達系のマップ｜栄養医学ペディア">
+<meta property="og:description" content="ブドウ糖（解糖系・PDH）と脂肪酸（カルニチンとβ酸化）がアセチルCoAになってTCA回路に入り、NADH・FADH₂が電子伝達系に電子を運んでATPができるまでを、各段階で使う栄養素と回路を止める重金属・活性酸素・飲酒とあわせて1枚にした図。ビタミンB群・鉄・マグネシウム・CoQ10・カルニチン・回路を止めるものを選ぶと関わる場所が光ります。"><meta property="og:url" content="https://hirokato-med.github.io/eiyoigakupedia/maps/tca-etc.html"><meta property="og:image" content="https://hirokato-med.github.io/eiyoigakupedia/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Outfit:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body><header class="site-header">
+  <div class="topline" id="topline"></div>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="lmark" id="lmark" aria-hidden="true"></span><span class="lname">栄養医学<em>ペディア</em></span></a>
+    <div class="ltag"><b>基礎から臨床まで、栄養を科学する。</b><span>医療者のための分子栄養医学メディア</span></div>
+    <span class="spacer"></span>
+    <a class="hbtn" href="../index.html#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>検索</a>
+    <a class="hbtn" href="../index.html#find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</a>
+  </div>
+</header>
+<main class="page-art"><div class="wrap" style="max-width:1240px">
+  <div class="crumb"><a href="../index.html">栄養医学ペディア</a> ＞ 回路マップ</div>
+  <article class="art g-cell">
+    <div class="tags g-cell"><span class="cat">回路マップ</span></div>
+    <h1>TCA回路と電子伝達系のマップ</h1>
+    <!-- SOURCES keys=04-03,04-04,04-05,04-06,04-08,04-10 figs=ミト_TCA回路,ミト_電子伝達系,ミト_ATPができる流れ,ミト_カルニチンとβ酸化,ミト_酵素反応の3つの理由,ミト_電子が漏れる条件 -->
+<!-- TCA回路と電子伝達系のマップ（中身は教科書 4-2「ATPと酸化還元」「ブドウ糖からATPができる3段階」「TCA回路を回す栄養素と、止めるもの」「電子伝達系」「脂肪酸を燃やす」、4-3「酵素反応が落ちる3つの理由」と図「TCA回路」「電子伝達系」「ATPができる流れ」「カルニチンとβ酸化」「酵素反応の3つの理由」「電子が漏れる条件」から） -->
+<style>
+.tcamap .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.tcamap .chips button{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;cursor:pointer;border:1.5px solid var(--g);background:var(--gs);color:var(--gt,var(--g))}
+.tcamap .chips button[aria-pressed="true"]{background:var(--g);color:#fff}
+.tcamap .chips .red{--g:#C0392B;--gs:#FDE8E6;--gt:#B03A2E}
+.tcamap .board{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.tcamap .svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tcamap svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.tcamap .zone{fill-opacity:.07;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 5}
+.tcamap .zl{font-size:15px;font-weight:900}
+.tcamap .mem{fill:#8A93A3;fill-opacity:.12}
+.tcamap .meml{font-size:12.5px;font-weight:800;fill:var(--sub)}
+.tcamap .nd rect{fill:var(--card);stroke-width:2}
+.tcamap .nd text.t{font-size:14.5px;font-weight:800;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.tcamap [data-id]{cursor:pointer}
+.tcamap .ed{fill:none;stroke:#8A93A3;stroke-width:2.2}
+.tcamap .lk{fill:none;stroke:#C0392B;stroke-width:2;stroke-dasharray:6 4}
+.tcamap .ez rect,.tcamap .tg rect{fill:#fff;stroke:#C9CED8}
+.tcamap .ez text,.tcamap .tg text{font-size:12.5px;font-weight:800;fill:#3B4252;dominant-baseline:central}
+.tcamap .nut rect{stroke:#9DB7E0}
+.tcamap .nut text{fill:#1F4E9A}
+.tcamap .inh rect{stroke:#E4A9A2}
+.tcamap .inh text{fill:#B03A2E}
+.tcamap .my circle{fill:#E0A526}
+.tcamap .my text{fill:#fff;font-size:14px;font-weight:900;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.tcamap .ttl{font-size:17px;font-weight:900;text-anchor:middle}
+.tcamap .note{font-size:12.5px;fill:var(--sub)}
+.tcamap .hp{font-size:13px;font-weight:900;fill:#2F74C4;text-anchor:middle}
+.tcamap .dim{opacity:.15;transition:opacity .2s}
+.tcamap .hl rect,.tcamap .hl circle{stroke:#111;stroke-width:3}
+.tcamap .sel rect{stroke:#111 !important;stroke-width:3.5}
+.tcamap .panel{position:sticky;top:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--card)}
+.tcamap .panel h3{margin:0 0 8px;font-size:17px}
+.tcamap .panel p{margin:0 0 10px;font-size:14px;line-height:1.75}
+.tcamap .panel ul{margin:8px 0 0;padding-left:1.2em;font-size:13.5px}
+.tcamap .legend{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.tcamap .swipe{display:none;font-size:12px;color:var(--sub);margin:6px 0 0}
+@media (max-width:900px){.tcamap .board{grid-template-columns:1fr}.tcamap .panel{position:static}.tcamap svg{min-width:920px}.tcamap .swipe{display:block}}
+</style>
+<div class="tcamap">
+  <p class="lead">ブドウ糖と脂肪酸はどちらもアセチルCoAになってTCA回路に入り、回路でできたNADH・FADH₂が電子をミトコンドリアの内膜の電子伝達系に運んで、ATPの大半が作られます。各段階で使う栄養素（青）と、回路を止めるもの（赤）を1枚にした図です。物質や矢印を押すと説明と関連するページが出ます。</p>
+  <div class="chips" id="tcachips"></div>
+  <div class="board">
+    <div class="svgwrap"><svg id="tcasvg" viewBox="0 0 1200 1000" role="img" aria-label="TCA回路と電子伝達系の図"></svg><p class="swipe">図は横にスクロールできます</p></div>
+    <div class="panel" id="tcapanel" aria-live="polite"></div>
+  </div>
+  <p class="legend">図は『分子栄養医学の教科書』第4章の図「TCA回路を回す栄養素と、止めるもの」「電子伝達系」「ブドウ糖と脂肪酸からATPができる流れ」「脂肪酸はカルニチンに乗ってミトコンドリアに入る」「酵素反応が落ちる3つの理由」「電子の漏れ」を簡略化したものです。青い字は使う栄養素、赤い字は回路を止めるもの、赤い破線は電子の漏れです。黄色の「？」は、分子栄養医学の臨床で使われるが検証されていない説明です。</p>
+</div>
+<script>
+(function(){
+const R = "../";
+const it = k => R + "items/" + k + ".html", ar = s => R + "articles/" + s + ".html";
+const CH = {b:["ビタミンB群","cell"], fe:["鉄","micro"], mg:["マグネシウム","lab"], q10:["CoQ10","neuro"], carn:["カルニチンとβ酸化","macro"], stop:["回路を止めるもの","red"]};
+const ZONES = [
+  ["細胞質（酸素はいらない）",20,20,290,560,"macro"],["ミトコンドリアのマトリックス（酸素が必要）",330,20,850,620,"cell"],["ミトコンドリアの内膜：電子伝達系",20,660,1160,320,"lab"]];
+const N = {   // id: [x, y, 表示, 色, 関係するボタン]
+  glc:[120,90,"ブドウ糖","macro","b mg"], pyr:[120,215,"ピルビン酸","macro",""], lac:[120,330,"乳酸","macro",""], fa:[120,450,"脂肪酸","macro","carn"],
+  acoa:[520,250,"アセチルCoA","cell","b"], bo:[520,470,"β酸化（B2・B3）","cell","b carn"],
+  cit:[680,130,"クエン酸","cell",""], aco:[840,130,"アコニット酸","cell","fe stop"], iso:[1000,130,"イソクエン酸","cell","fe"],
+  akg:[1090,255,"α-ケトグルタル酸","cell","b mg"], scoa:[1090,385,"スクシニルCoA","cell","b mg"],
+  suc:[1000,510,"コハク酸","cell","mg"], fum:[840,510,"フマル酸","cell","b fe q10"], mal:[680,510,"リンゴ酸","cell",""], oaa:[620,320,"オキサロ酢酸","cell","b"],
+  nadh:[560,600,"NADH・FADH₂（運び屋：B3・B2）","cell","b"],
+  atp:[200,800,"ATP合成酵素","lab","mg"], c1:[470,800,"複合体Ⅰ","lab","b"], q10:[640,800,"CoQ10","lab","q10"], c3:[800,800,"複合体Ⅲ","lab","q10"],
+  cytc:[960,800,"シトクロムc","lab","fe"], c4:[1110,800,"複合体Ⅳ","lab","fe"], c2:[560,905,"複合体Ⅱ","lab","b q10 fe"],
+  o2:[1110,905,"O₂ → 水","lab",""], atpo:[200,905,"ADP → ATP","lab","mg"], ros:[800,905,"活性酸素（O₂⁻）","red","stop"], cl:[350,905,"カルジオリピン","lab",""]
+};
+const E = [   // [id, from, to, 制御点x, y, ラベルx, y, ラベル, 関係するボタン, 種類（0ふつう・1栄養素・2漏れ）]
+  ["e_gly","glc","pyr",120,152,120,152,"解糖系（2ATP）","b mg",0],
+  ["e_lac","pyr","lac",120,272,120,272,"酸素が足りないとき","",0],
+  ["e_pdh","pyr","acoa",312,236,395,240,"PDH（B1が必須）","b mg",1],
+  ["e_cs","acoa","cit",600,190,612,185,"CoAが外れる","b",0],
+  ["e_oc","oaa","cit",650,225,0,0,"","",0],
+  ["e_aco1","cit","aco",760,130,760,92,"鉄（鉄硫黄クラスター）","fe stop",1],
+  ["e_aco2","aco","iso",920,130,920,92,"鉄","fe",1],
+  ["e_idh","iso","akg",1068,160,1115,180,"B3・Mg・マンガン","b mg stop",1],
+  ["e_kgdh","akg","scoa",1090,320,955,320,"B1・B2・B3・B5・αリポ酸・Mg","b mg stop",1],
+  ["e_scs","scoa","suc",1072,468,1112,455,"Mg（GTPが1つ）","mg stop",1],
+  ["e_sdh","suc","fum",920,510,920,472,"B2・CoQ10・鉄","b fe q10 stop",1],
+  ["e_fum","fum","mal",760,510,760,550,"補酵素なし","",0],
+  ["e_mdh","mal","oaa",650,415,652,425,"B3（NAD⁺）","b",1],
+  ["e_bo","bo","acoa",520,360,0,0,"","b carn",0],
+  ["e_carn","fa","bo",300,465,385,468,"カルニチン","carn",0],
+  ["e_bon","bo","nadh",540,535,0,0,"","b",0],
+  ["e_n1","nadh","c1",505,700,0,0,"","b",0],
+  ["e_1q","c1","q10",555,800,0,0,"","q10",0],
+  ["e_2q","c2","q10",600,850,520,948,"コハク酸→フマル酸（FAD＝B2）","b q10",0],
+  ["e_q3","q10","c3",720,800,0,0,"","q10",0],
+  ["e_3c","c3","cytc",880,800,0,0,"","fe",0],
+  ["e_c4","cytc","c4",1040,800,0,0,"","fe",0],
+  ["e_o2","c4","o2",1110,852,1110,852,"電子を酸素に渡す","",0],
+  ["e_atp","atp","atpo",200,852,200,852,"H⁺が戻る力で","mg",0],
+  ["l_1","c1","ros",610,860,0,0,"","stop",2],
+  ["l_3","c3","ros",800,852,800,852,"電子が漏れる","stop",2]
+];
+const TG = [   // [説明のid, x, y, 表示, 関係するボタン, 種類（n栄養素・x止めるもの）]
+  ["e_gly",240,152,"NAD（B3）・Mg","b mg","n"],
+  ["e_pdh",438,205,"B1・B2・B3・B5・αリポ酸・Mg","b mg","n"],
+  ["e_pdh",400,283,"亜ヒ酸","stop","x"],
+  ["e_aco1",770,168,"フルオロ酢酸・Hg・As・Sb","stop","x"],
+  ["e_aco1",770,198,"活性酸素に弱い","stop","x"],
+  ["e_idh",1035,205,"Al","stop","x"],
+  ["e_kgdh",985,352,"亜ヒ酸","stop","x"],
+  ["e_scs",990,432,"Hg・As・Sb","stop","x"],
+  ["e_sdh",920,548,"活性酸素に弱い","stop","x"],
+  ["alc",420,525,"飲酒でNAD⁺が減る","stop b","x"]
+];
+const AL = {aco:"e_aco1", iso:"e_aco2", akg:"e_idh", scoa:"e_kgdh", suc:"e_scs", fum:"e_sdh", mal:"e_fum", oaa:"e_mdh", e_carn:"carn", l_1:"leak", l_3:"leak"};
+const INFO = {
+  glc:["ブドウ糖","ブドウ糖からエネルギーができる道筋は、解糖系 → TCA回路 → 電子伝達系の3段階です。解糖系はミトコンドリアの外（細胞質）で、TCA回路と電子伝達系はミトコンドリアの中で行われます。ブドウ糖1分子からできるATPは、教科書では解糖系2、TCA回路のGTP 2、酸化的リン酸化26〜28の合計30〜32とします（概算）。古い説明の「2＋2＋34＝38」は、NADHを3ATPとして数えた値です。",[[it("04-04"),"ブドウ糖からATPができる3段階"]]],
+  e_gly:["解糖系","ブドウ糖1分子が2分子のピルビン酸になり、差し引き2ATPができます。酸素はいりません。ミトコンドリアのない赤血球は解糖系だけでエネルギーを作ります。解糖系のヘキソキナーゼとホスホフルクトキナーゼ1はMgATPで働きます。",[[it("04-04"),"ブドウ糖からATPができる3段階"],[it("04-03"),"ATPと酸化還元"]]],
+  pyr:["ピルビン酸","解糖系でできたピルビン酸は、ミトコンドリアに入ってピルビン酸デヒドロゲナーゼ複合体（PDH）でアセチルCoAになります。酸素が足りないときは乳酸になります。",[[it("04-04"),"ブドウ糖からATPができる3段階"]]],
+  lac:["乳酸","酸素が足りないとき、ピルビン酸は乳酸になります（酵素はLDHで、ナイアシンが関わります）。PDHが止まったときも、行き場を失ったピルビン酸が乳酸に変わります。ヒ素中毒でピルビン酸と乳酸がたまる理由の一つはここにあります。",[[it("04-04"),"ブドウ糖からATPができる3段階"],[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  e_pdh:["PDH（ピルビン酸デヒドロゲナーゼ複合体）","ピルビン酸をアセチルCoAにする酵素で、ビタミンB1が必須です。ほかにαリポ酸、ビタミンB2・B3・B5、マグネシウムも使います。3価のヒ素（亜ヒ酸など）は還元型のαリポ酸が持つ2つのSH基に結合し、PDHを止めます。",[[it("04-04"),"ブドウ糖からATPができる3段階"],[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  acoa:["アセチルCoA","ブドウ糖からも脂肪酸からもアセチルCoAになり、TCA回路に入ります。アミノ酸は種類によって、ピルビン酸、アセチルCoA、TCA回路の中間体に入ります。TCA回路は三大栄養素の交差点で、糖から脂肪へ、アミノ酸から糖へといった行き来もここを通ります。絶食などでブドウ糖が足りなくなると、肝臓では処理しきれないアセチルCoAからケトン体が作られます。",[[it("04-04"),"ブドウ糖からATPができる3段階"],[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  e_cs:["アセチルCoA＋オキサロ酢酸 → クエン酸","クエン酸合成酵素の反応で、補酵素は必要ありません。CoA（B5）はアセチルCoAとして運び込まれ、ここで外れます。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  e_oc:["オキサロ酢酸に戻る","アセチルCoAがオキサロ酢酸と結合してクエン酸になり、回路を一周して再びオキサロ酢酸に戻ります。",[[it("04-04"),"ブドウ糖からATPができる3段階"]]],
+  cit:["クエン酸","アセチルCoAがオキサロ酢酸と結合してできます。ここから回路を一周すると、NADH 3分子、FADH₂ 1分子、ATP（GTP）1分子ができます。",[[it("04-04"),"ブドウ糖からATPができる3段階"]]],
+  e_aco1:["クエン酸 → アコニット酸（アコニターゼ）","鉄（アコニターゼの鉄硫黄クラスター）を使います。活性酸素に弱い段階です。フルオロ酢酸（体内でフルオロクエン酸になる）・水銀・ヒ素・アンチモンで阻害されます。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  e_aco2:["アコニット酸 → イソクエン酸","ここまでがアコニターゼの反応で、鉄を使います。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  e_idh:["イソクエン酸 → α-ケトグルタル酸","ビタミンB3・マグネシウム・マンガンを使います。アルミニウムで阻害されます。NAD⁺を使う段階なので、飲酒で肝臓のNADH/NAD⁺比が上がると滞ります。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  e_kgdh:["α-ケトグルタル酸デヒドロゲナーゼ","B1・B2・B3・B5・αリポ酸・マグネシウムを使います。入口のPDHと同じ型の複合体です。3価のヒ素（亜ヒ酸など）は還元型αリポ酸の2つのSH基に結合し、PDHとこの酵素の両方を止めます。ブタの心臓から精製した酵素を使った試験管内の実験でも、両方を止めたのは3価のヒ素化合物だけでした。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  e_scs:["スクシニルCoA → コハク酸","スクシニルCoA合成酵素の反応で、マグネシウムを使い、ここでGTPまたはATPが1つできます。CoA（B5）が外れます。水銀・ヒ素・アンチモンで阻害されます。奇数鎖脂肪酸の最後に残るプロピオニルCoAは、スクシニルCoAとして回路に入ります。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[it("04-04"),"ブドウ糖からATPができる3段階"]]],
+  e_sdh:["コハク酸 → フマル酸（コハク酸デヒドロゲナーゼ）","B2・CoQ10・鉄を使います。活性酸素に弱い段階です。この酵素は電子伝達系の複合体Ⅱでもあります。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  e_fum:["フマル酸 → リンゴ酸（フマラーゼ）","補酵素は必要ありません（水を付け足す反応です）。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  e_mdh:["リンゴ酸 → オキサロ酢酸","B3（NAD⁺）を使います。NAD⁺を使う段階なので、飲酒でNAD⁺が減ると滞ります。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  tca:["TCA回路（クエン酸回路）","各段階は酵素反応で、多くの段階で補酵素としてビタミンやミネラルを使います。どこか1か所でも栄養素が足りないと、そこで回路が詰まります。回路の役目は、電子伝達系にNADH・FADH₂を送ることです。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[it("04-04"),"ブドウ糖からATPができる3段階"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]],
+  fa:["脂肪酸","脂肪酸はミトコンドリアの中でβ酸化されてアセチルCoAになります。そのままでは内膜を通れないので、カルニチンと結合してアシルカルニチンになって内膜を通り、中で再びアシルCoAに戻されます。糖は供給のパイプが太く急な需要に応えられ、脂肪はパイプが細いので、安静時は主に脂肪が、運動の強さが上がるほど糖が使われます。",[[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  carn:["カルニチン","脂肪酸を内膜の内側へ運びます。リジン、メチオニン、鉄、ビタミンCなどから体内で作られ、大人並みに作れるのは15歳ごろです。果糖の摂りすぎ、インスリン抵抗性、MCT以外の脂肪で行うケトジェニックダイエットなど、カルニチンの需要が上がる状況で不足しやすくなります。甲状腺機能低下症の人への投与は注意します。L-カルニチンは甲状腺ホルモン（T3・T4）が細胞の核に入るのを妨げます。",[[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  bo:["β酸化","4段階の反応を1周として、脂肪酸の鎖を端から炭素2個ずつ切り出します。FAD（B2）による酸化、水和、NAD⁺（B3）による酸化、チオール開裂の順に進み、1周ごとにアセチルCoAとFADH₂とNADHが1つずつできます。炭素16個のパルミチン酸は7周して8分子のアセチルCoAになり、差し引き106ATPができます。B2だけでなくNAD⁺が足りなくても滞ります。",[[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  alc:["飲酒とNAD⁺","アルコールはADH（アルコール脱水素酵素）でアセトアルデヒドに、ALDH（アルデヒド脱水素酵素）で酢酸になり、どちらの反応でもNAD⁺がNADHに変わります。肝臓のNADH/NAD⁺比が上がると、β酸化の第3段階と、TCA回路でNAD⁺を使う3つの段階（イソクエン酸、α-ケトグルタル酸、リンゴ酸の脱水素）が滞ります。燃やされなかった脂肪酸が肝臓にたまるのが、飲酒で脂肪肝ができるしくみの一つです。",[[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  nadh:["NADH・FADH₂（水素と電子の運び屋）","ミトコンドリアでは脱水素酵素が栄養素から水素を奪い、NAD⁺（ナイアシン＝ビタミンB3から作られる）やFAD（リボフラビン＝ビタミンB2から作られる）に渡します。NADHやFADH₂はこの水素と電子を電子伝達系まで運びます。ATPの数は、NADH 1分子から2.5ATP、FADH₂ 1分子から1.5ATPとした概算です。",[[it("04-03"),"ATPと酸化還元"],[it("04-04"),"ブドウ糖からATPができる3段階"]]],
+  c1:["複合体Ⅰ（NADHデヒドロゲナーゼ）","NADHから電子を受け取り、プロトン（H⁺）をマトリックスから膜間腔へ汲み出します。電子が漏れて活性酸素ができる場所として複合体Ⅰと複合体Ⅲが知られ、とくに複合体Ⅰの寄与が大きいとされます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  c2:["複合体Ⅱ（コハク酸デヒドロゲナーゼ）","TCA回路の一部でもあります。FAD（ビタミンB2）を使い、CoQ10（ユビキノン）を還元します。複合体Ⅱはプロトンを汲み出しません。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"],[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  q10:["CoQ10（ユビキノン）","複合体Ⅰ・Ⅱから電子を受け取り、還元型（ユビキノール）になって複合体Ⅲへ電子を運びます。シトクロムcとともに電子を運ぶ役です。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  c3:["複合体Ⅲ","還元されたCoQ10（ユビキノール）からシトクロムcへ電子を渡し、プロトンを汲み出します。複合体Ⅰとともに、電子が漏れる場所として知られます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  cytc:["シトクロムc","複合体Ⅲから複合体Ⅳへ電子を運びます。シトクロムはヘム鉄を含みます。内膜のカルジオリピンが酸化されると、シトクロムcが内膜から離れてアポトーシスにつながります。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  c4:["複合体Ⅳ（シトクロムcオキシダーゼ）","電子を酸素に渡して水を作り、プロトンを汲み出します。シトクロムはヘム鉄を含みます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  o2:["酸素 → 水","ミトコンドリアが使う酸素の98〜99%は、複合体Ⅳで電子とプロトンを4個ずつ受け取り、水になります（O₂＋4e⁻＋4H⁺→2H₂O）。電子を1個だけ受け取った酸素は、スーパーオキシド（O₂⁻）という活性酸素に変わります。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  atp:["ATP合成酵素（酸化的リン酸化）","複合体Ⅰ・Ⅲ・Ⅳが汲み出したプロトンで膜の内外に濃度差（膜電位はおよそ150〜200mV）ができ、プロトンがATP合成酵素を通って戻る力で、水車を回すようにADPからATPが作られます。この反応にはビタミンB群（NAD・FAD）、鉄、CoQ10、酸素が欠かせません。ATPの大半は電子伝達系で作られます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  e_atp:["プロトンが戻る力","膜電位はおよそ150〜200mVにすぎませんが、厚さ数nmの内膜にかかるため、強い電場になります。プロトンがATP合成酵素を通って戻る力でATPが作られます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  atpo:["ATP（MgATP）","ATPのリン酸の結合が切れるときに大きなエネルギーが出て、筋肉の収縮も神経の情報伝達もこれで動きます。細胞の中のATPはほとんどがマグネシウムイオン（Mg²⁺）と結合したMgATPとして存在し、ATPを使う酵素が実際に基質にしているのはMgATPです。ブドウ糖1分子あたり、酸化的リン酸化で26〜28ATPができます。",[[it("04-03"),"ATPと酸化還元"],[ar("magnesium"),"記事：血清Mgが基準内なら足りている？"]]],
+  ros:["活性酸素（スーパーオキシド）","体内で最大の活性酸素の発生源はミトコンドリアです。活性酸素になる酸素の割合は「約2%」とよく説明されますが、これはATPを作らせず基質を多く与えた単離ミトコンドリアでの古い推定です。生理的な基質を与えると0.1%台に下がり、生体内では酸素消費の0.1〜0.5%前後とする見積もりがあります。活性酸素はミトコンドリアのDNAを傷つけて電子伝達の効率を落とし、さらに活性酸素が増える悪循環を生むので、抗酸化とセットで考えます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"],[it("04-07"),"活性酸素 ― できる流れと、消すしくみ"]]],
+  leak:["電子の漏れが増える2つの条件","1つは電子の流れが滞るときで、呼吸鎖が傷んだり虚血で止まったりするとNADHがたまり、複合体Ⅰから漏れやすくなります。もう1つは電子が入りすぎるときで、虚血のあとの再灌流では、たまったコハク酸から電子が一気に流れ込み、複合体Ⅰで活性酸素が大量にできます（動物実験）。培養した動脈の内皮細胞では、細胞内のブドウ糖が増えると膜電位が上がってスーパーオキシドが増えます。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  cl:["カルジオリピン","内膜に集まる特殊なリン脂質で、1分子に脂肪酸を4本持ちます。複合体Ⅰ・Ⅲ・Ⅳに結合してその働きを保ちます。哺乳類の心臓や肝臓では脂肪酸の大半がリノール酸です。リノール酸の多い油を減らすのは摂りすぎを正すためで、ゼロにするためではありません。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  lipo:["αリポ酸と解毒","αリポ酸は体内で還元されると、2つのSH基を持つジヒドロリポ酸になります。分子栄養医学の臨床ではこの性質から、αリポ酸を解毒の目的で使います。重金属を体の外に出す効果（キレート効果）はヒトでは確立しておらず、経験的な仮説（検証されていない）です。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  c_b:["ビタミンB群","B1はPDHとα-ケトグルタル酸デヒドロゲナーゼで働き、PDHには必須です。B2はFAD、B3はNAD⁺になって水素と電子を運び、B5はCoAとしてアセチルCoAを運び込みます。β酸化でもFAD（B2）とNAD⁺（B3）を1周ごとに使うので、どちらが足りなくても滞ります。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[it("04-03"),"ATPと酸化還元"],[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  c_fe:["鉄","アコニターゼ（鉄硫黄クラスター）とコハク酸デヒドロゲナーゼが鉄を使い、電子伝達系のシトクロムはヘム鉄を含みます。カルニチンの材料にも鉄が入ります。",[[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"]]],
+  c_mg:["マグネシウム","ATPは実際にはMgATPとして働き、作るのにも使うのにもマグネシウムを使います。解糖系、PDH、イソクエン酸とα-ケトグルタル酸の脱水素、スクシニルCoA合成酵素でもマグネシウムを使います。",[[it("04-03"),"ATPと酸化還元"],[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[ar("magnesium"),"記事：血清Mgが基準内なら足りている？"]]],
+  c_q10:["CoQ10","CoQ10（ユビキノン）は複合体Ⅰ・Ⅱから複合体Ⅲへ電子を運びます。コハク酸デヒドロゲナーゼ（複合体Ⅱ）の段階でも使います。",[[it("04-06"),"電子伝達系 ― ATPの大半はここで作られる"],[it("04-05"),"TCA回路を回す栄養素と、止めるもの"]]],
+  c_carn:["カルニチンとβ酸化","脂肪酸はカルニチンに乗ってミトコンドリアに入り、β酸化（B2・B3）でアセチルCoAになります。カルニチンの材料はリジン、メチオニン、鉄、ビタミンCです。果糖の摂りすぎ、インスリン抵抗性、ケトジェニックダイエットで不足しやすくなります。甲状腺機能低下症の人へのカルニチン投与は注意します。",[[it("04-08"),"脂肪酸を燃やす ― カルニチンとβ酸化"]]],
+  c_stop:["回路を止めるもの","酵素反応が落ちる理由は3つあり、補酵素（ビタミン・ミネラル）が足りない、酵素そのもの（たんぱく質）が足りない、反応を邪魔するもの（活性酸素・化学物質・重金属）がある、です。TCA回路は活性酸素と重金属に非常に弱く、水銀・ヒ素・アンチモン・フルオロ酢酸・アルミニウムがそれぞれ特定の段階を止めます。重金属による阻害は、職業や食事（大型の魚など）による曝露歴があるときに考え、疑うときは血液や尿で測ります。補酵素を補うだけでなく、反応を妨げるもの（薬・アルコール・重金属への曝露）と吸収の問題も合わせて考えます。",[[it("04-10"),"酵素反応が落ちる3つの理由"],[it("04-05"),"TCA回路を回す栄養素と、止めるもの"],[ar("mitochondria"),"記事：ミトコンドリアの働きはなぜ落ちる？"]]]
+};
+const S = "http://www.w3.org/2000/svg", svg = document.getElementById("tcasvg");
+const el = (t, a, p) => { const e = document.createElementNS(S, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+const W = s => 28 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 14.5 : 8.4), 0);
+const WS = s => 18 + [...s].reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 12.6 : 8.4), 0);
+ZONES.forEach(([l, x, y, w, h, g]) => { el("rect", {x, y, width: w, height: h, rx: 18, class: "zone", fill: `var(--c-${g})`, stroke: `var(--c-${g})`}); el("text", {x: x + 14, y: y + 24, class: "zl", fill: `var(--c-${g}-t)`}).textContent = l; });
+// 内膜の帯と膜間腔
+el("rect", {x: 40, y: 772, width: 1120, height: 56, rx: 8, class: "mem"});
+el("text", {x: 48, y: 805, class: "meml"}).textContent = "内膜";
+el("text", {x: 34, y: 706, class: "note"}).textContent = "膜間腔（プロトンがたまる）";
+el("text", {x: 34, y: 725, class: "note"}).textContent = "膜電位 およそ150〜200mV";
+[[445, "H⁺ ↑"], [835, "H⁺ ↑"], [1145, "H⁺ ↑"], [235, "H⁺ ↓"]].forEach(([x, s]) => { el("text", {x, y: 755, class: "hp"}).textContent = s; });
+el("defs", {}).innerHTML = '<marker id="tcaa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#8A93A3"/></marker><marker id="tcal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#C0392B"/></marker>';
+const box = id => { const [x, y, l] = N[id]; return {x, y, w: W(l), h: 38}; };
+const port = (P, tx, ty) => { const dx = tx - P.x, dy = ty - P.y; const k = Math.min((P.w / 2 + 5) / (Math.abs(dx) || 1e-9), (P.h / 2 + 5) / (Math.abs(dy) || 1e-9)); return [P.x + dx * k, P.y + dy * k]; };
+const lab = (g, x, y, s) => { const w = WS(s); el("rect", {x: x - w / 2, y: y - 13, width: w, height: 26, rx: 8}, g); el("text", {x: x - w / 2 + 9, y}, g).textContent = s; };
+E.forEach(([id, a, b, cx, cy, lx, ly, l, ch, k]) => {
+  const A = box(a), B = box(b), [x1, y1] = port(A, cx, cy), [x2, y2] = port(B, cx, cy);
+  const g = el("g", {class: "ez" + (k === 1 ? " nut" : k === 2 ? " inh" : ""), "data-id": id, "data-ch": ch || ""});
+  el("path", {d: `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`, class: k === 2 ? "lk" : "ed", "marker-end": k === 2 ? "url(#tcal)" : "url(#tcaa)"}, g);
+  if (l) lab(g, lx, ly, l);
+});
+TG.forEach(([id, x, y, s, ch, k]) => { const g = el("g", {class: "tg " + (k === "n" ? "nut" : "inh"), "data-id": id, "data-ch": ch}); lab(g, x, y, s); });
+Object.entries(N).forEach(([id, [x, y, l, c, ch]]) => {
+  const w = W(l), g = el("g", {class: "nd", "data-id": id, "data-ch": ch});
+  el("rect", {x: x - w / 2, y: y - 19, width: w, height: 38, rx: 12, stroke: c === "red" ? "#C0392B" : `var(--c-${c})`}, g);
+  el("text", {x, y, class: "t"}, g).textContent = l;
+});
+// 回路の名前（押すと全体の説明）
+const tg = el("g", {"data-id": "tca", "data-ch": ""});
+el("text", {x: 850, y: 248, class: "ttl", fill: "var(--c-cell-t)"}, tg).textContent = "TCA回路";
+el("text", {x: 850, y: 272, class: "note", "text-anchor": "middle"}, tg).textContent = "1周でNADH 3・FADH₂ 1・ATP（GTP）1";
+el("text", {x: 850, y: 290, class: "note", "text-anchor": "middle"}, tg).textContent = "→ 電子伝達系へ";
+// カルニチンの材料
+const cg = el("g", {"data-id": "carn", "data-ch": "carn fe"});
+el("text", {x: 34, y: 505, class: "note"}, cg).textContent = "カルニチンの材料：";
+el("text", {x: 34, y: 524, class: "note"}, cg).textContent = "リジン・メチオニン・鉄・ビタミンC";
+const myth = (id, x, y, ch) => { const g = el("g", {class: "my", "data-id": id, "data-ch": ch}); el("circle", {cx: x, cy: y, r: 12}, g); el("text", {x, y}, g).textContent = "？"; };
+myth("lipo", 833, 320, "stop");
+el("text", {x: 645, y: 968, class: "note"}).textContent = "漏れが増える：電子が滞る（呼吸鎖の傷み・虚血）／電子が入りすぎる（再灌流・高血糖）";
+const panel = document.getElementById("tcapanel");
+const show = id => { const [t, p, links] = INFO[AL[id] || id] || ["", "", []]; panel.innerHTML = `<h3>${t}</h3><p>${p}</p>` + (links.length ? `<b style="font-size:13px">関連するページ</b><ul>${links.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul>` : ""); };
+panel.innerHTML = '<h3>図の見方</h3><p>上の段がミトコンドリアのマトリックス（TCA回路）、下の段が内膜の電子伝達系です。青い字は各段階で使う栄養素で、どこか1か所でも足りないとそこで回路が詰まります。物質や矢印を押すか、上の項目を選んでください。</p>';
+const all = () => svg.querySelectorAll("[data-id]");
+svg.addEventListener("click", e => { const g = e.target.closest("[data-id]"); if (!g || !INFO[AL[g.dataset.id] || g.dataset.id]) return; all().forEach(x => x.classList.remove("sel")); g.classList.add("sel"); show(g.dataset.id); });
+const chips = document.getElementById("tcachips");
+chips.innerHTML = Object.entries(CH).map(([k, [l, g]]) => `<button type="button" class="${g === "red" ? "red" : "g-" + g}" data-c="${k}" aria-pressed="false">${l}</button>`).join("");
+chips.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const on = b.getAttribute("aria-pressed") !== "true";
+  chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false"));
+  all().forEach(x => x.classList.remove("dim", "hl"));
+  if (on) { b.setAttribute("aria-pressed", "true"); all().forEach(x => { if ((x.dataset.ch || "").split(" ").includes(b.dataset.c)) x.classList.add("hl"); else x.classList.add("dim"); }); show("c_" + b.dataset.c); }
+});
+})();
+</script>
+
+    <h2>この回路に関わる教科書の項目と記事</h2>
+    <ul><li><a href="../items/04-03.html">ATPと酸化還元</a></li><li><a href="../items/04-04.html">ブドウ糖からATPができる3段階</a></li><li><a href="../items/04-05.html">TCA回路を回す栄養素と、止めるもの</a></li><li><a href="../items/04-06.html">電子伝達系 ― ATPの大半はここで作られる</a></li><li><a href="../items/04-07.html">活性酸素 ― できる流れと、消すしくみ</a></li><li><a href="../items/04-08.html">脂肪酸を燃やす ― カルニチンとβ酸化</a></li><li><a href="../items/04-10.html">酵素反応が落ちる3つの理由</a></li><li><a href="../articles/mitochondria.html">記事：ミトコンドリアの働きはなぜ落ちる？ 6つの要因と栄養素・抗酸化サプリ</a></li><li><a href="../articles/magnesium.html">記事：血清Mgが基準内なら足りている？ Mg不足の原因と見つけ方、補い方</a></li></ul>
+    <p class="srcline">この図は『分子栄養医学の教科書』第4章「ATPと酸化還元」「ブドウ糖からATPができる3段階」「TCA回路を回す栄養素と、止めるもの」「電子伝達系 ― ATPの大半はここで作られる」「脂肪酸を燃やす ― カルニチンとβ酸化」「酵素反応が落ちる3つの理由」と図「TCA回路」「電子伝達系」「ATPができる流れ」「カルニチンとβ酸化」「酵素反応の3つの理由」「電子が漏れる条件」をもとに作っています。</p>
+  </article>
+</div></main>
+<footer class="site-footer" id="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><b style="font-size:17px">栄養医学ペディア</b><p style="margin:8px 0 0;color:var(--sub)">『分子栄養医学の教科書』（加藤浩晃 著、医学新社）をもとに、医療者のための分子栄養医学メディア。基礎から臨床まで、記事ごとに根拠の強さを示しています。</p></div>
+      <div><h3>探す</h3><ul class="foot-links"><li><a href="../index.html#find">だれの栄養から</a></li><li><a href="../index.html#find">体の部位・不調から</a></li><li><a href="../index.html#find">栄養素から</a></li></ul></div>
+      <div><h3>このサイトについて</h3><ul><li><a href="../about.html">このサイトについて</a></li><li><a href="../about.html#evidence">根拠の4つの区分</a></li><li><a href="../about.html#policy">編集方針</a></li></ul></div>
+    </div>
+    <div class="stripe" id="stripe"></div>
+    <div class="fb">© 2026 栄養医学ペディア</div>
+  </div>
+</footer><script>
+(function(){var G=["base","cell","macro","micro","gut","lab","endo","neuro","skin"],h=G.map(function(g){return '<i class="g-'+g+'"></i>'}).join("");
+["topline","stripe","lmark"].forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=h;});})();
+</script>
+</body></html>
