@@ -522,5 +522,23 @@ h1.hx-catch span.q::before{content:'';position:absolute;left:0;right:0;bottom:.0
 .maplink{background:var(--c-neuro-s)!important;border-color:var(--c-neuro)!important} .art .maplink{display:block;margin:16px 0;padding:14px 18px;border-radius:12px;border:1.5px solid;font-weight:800}
 .maplink small{display:block;font-size:12px;color:var(--c-neuro-t);margin-bottom:2px}
 
+.lablink{background:var(--c-lab-s)!important;border-color:var(--c-lab)!important} .lablink small{color:var(--c-lab-t)!important}
+.labpage .rng{display:grid;gap:10px;margin:14px 0 22px}
+.labpage .rng div{border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--card)}
+.labpage .rng div.emp{border-style:dashed;background:var(--c-micro-s)}
+.labpage .rng b{display:block;font-size:13px;color:var(--sub);margin-bottom:4px}
+.labpage .case{border:1.5px solid var(--g);border-radius:16px;padding:16px 20px;margin:0 0 18px;background:var(--card)}
+.labpage .case h2{margin:0 0 6px;border:0;padding:0;font-size:20px}
+.labpage .case .sum{margin:0 0 12px;color:var(--sub)}
+.labpage .case h3{font-size:14.5px;margin:14px 0 6px}
+.labpage .case ul{margin:0;padding-left:1.3em}
+.labpage .case li{margin:4px 0;line-height:1.7}
+.labpage .case .urg{background:#FDE8E6;border-radius:10px;padding:10px 14px;margin-top:12px}
+.labpage .case .urg h3{color:#B03A2E;margin-top:0}
+.labpage .case .urg.ref{background:#FFF4D2}
+.labpage .case .urg.ref h3{color:#8A5A00}
+.labpage .cau{background:var(--bg-2);border-radius:12px;padding:12px 16px}
+.labpage .rel a{display:inline-block;margin:4px 8px 4px 0}
+
 .mlist .mdesc{display:block;margin-top:6px;font-size:12.5px;font-weight:400;color:var(--sub);line-height:1.6}
 .mapsec .relcards a{min-height:84px}
